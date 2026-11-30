@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-11-21. 191 people.
+Generated 2026-11-30. 192 people.
 
 ---
 
@@ -193,6 +193,23 @@ Andrew Murray was born in 1828 in Graaff-Reinet, Cape Colony, son of a Scottish-
 Ordained in 1848, Murray became the first minister of the newly formed congregation at Bloemfontein at just twenty. He went on to pastor at Worcester, at Cape Town’s Groote Kerk, and finally at Wellington for thirty-five years, and was a central figure in South Africa’s 1860 revival. He founded the Huguenot Seminary for women and helped begin what became the South African General Mission, and wrote more than two hundred books and devotional works — among them Abide in Christ, With Christ in the School of Prayer, and Waiting on God — pressing believers toward daily surrender to Christ and constant, dependent prayer.
 
 Murray’s own testimony ran through everything he taught: religious upbringing, ministerial office, and disciplined habit are not the same as new life in Christ. What saves is not a minister’s son doing a minister’s duties, but a sinner brought, by grace through faith, to abide in Christ — the message he pressed on others for seventy years because he had first needed it himself.
+
+---
+
+## André Trocmé (1901–1971)
+
+URL: https://livesoffaith.org/person.html?id=andre-trocme
+Wikipedia: https://en.wikipedia.org/wiki/Andr%C3%A9_and_Magda_Trocm%C3%A9
+Nationality: French · Tradition: French Reformed · Region: Europe · Era: 20th Century
+Topics: courage, persecution, conscience, nonresistance, compassion, love
+
+André Trocmé was born in 1901 in Saint-Quentin, northern France, into a Protestant family. When German troops occupied his town in the First World War, the teenager came to see enemy soldiers as fellow human beings. In 1916 Pastor Jacques Kaltenbach confirmed him and drew him into a Christian young men's group where, by his own account, he learned to voice his desire to serve God. After studying theology in Paris and at Union Theological Seminary in New York, he became a convinced Christian pacifist.
+
+In the 1930s he became pastor at Le Chambon-sur-Lignon, a Protestant mountain village in south-central France. On 23 June 1940, the day after France surrendered, he told his congregation that the duty of Christians was to resist violence against their consciences with "the weapons of the Spirit": to love, forgive and do good to their adversaries, while refusing any submission contrary to the Gospel.
+
+With his wife Magda and fellow pastor Édouard Theis, he led the surrounding villages in hiding Jewish refugees, many of them children: at least 2,000, by recent research. Asked by Vichy officials for a list of the town's Jews, he replied, "We do not know what a Jew is. We only know men." Arrested in 1943, he refused to sign a pledge of obedience to the regime.
+
+Le Chambon's open door is a picture of the gospel: Christ receives the hunted and the helpless not for anything in them, but freely, by grace.
 
 ---
 

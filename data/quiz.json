@@ -3367,5 +3367,17 @@
     "answer": "Moody Bible Institute",
     "person_id": "bonnie-witherall",
     "difficulty": 5
+  },
+  {
+    "question": "What French mountain village did pastor André Trocmé lead in sheltering Jewish refugees during the Second World War?",
+    "answer": "Le Chambon-sur-Lignon",
+    "person_id": "andre-trocme",
+    "difficulty": 5
+  },
+  {
+    "question": "Which French pastor, asked by Vichy officials for a list of his town's Jews, replied, \"We do not know what a Jew is. We only know men\"?",
+    "answer": "André Trocmé",
+    "person_id": "andre-trocme",
+    "difficulty": 5
   }
 ]

@@ -4279,5 +4279,46 @@
     "cover_image_url": "",
     "cover_image_source": "",
     "fb_summary": ""
+  },
+  {
+    "id": "jesus-and-the-nonviolent-revolution",
+    "person_id": "andre-trocme",
+    "title": "Jesus and the Nonviolent Revolution",
+    "year": "1961",
+    "format": "",
+    "isbn": "978-0-87486-593-6",
+    "edition_note": "Plough Publishing House, 2014 edition, edited by Charles E. Moore. Original French edition, Jésus-Christ et la révolution non violente, Labor et Fides, 1961.",
+    "source": "https://openlibrary.org/books/OL34320796M",
+    "cover_image_url": "",
+    "cover_image_source": "",
+    "fb_summary": "André Trocmé, the Reformed pastor of Le Chambon-sur-Lignon who led his village in sheltering Jewish refugees during the Second World War, set out in this book the convictions that shaped his ministry: that the life and teaching of Jesus Christ call his followers to answer evil with love rather than violence. First published in French in 1961, a decade before his death, it remains his best-known work. An English edition followed in 1973."
+  },
+  {
+    "id": "memoirs-of-andre-trocme",
+    "person_id": "andre-trocme",
+    "title": "The Memoirs of André Trocmé: The Pastor Who Rescued Jews",
+    "year": "2020",
+    "format": "",
+    "isbn": "978-1-63608-159-5",
+    "edition_note": "Plough Publishing House, 2025, English translation by Patrick Henry and Mary Anne O'Neil. Edited by Patrick Cabanel; first published in French as Mémoires (Labor et Fides, 2020). Written by Trocmé for his children in the 1950s.",
+    "source": "https://openlibrary.org/books/OL57595871M",
+    "cover_image_url": "",
+    "cover_image_source": "",
+    "fb_summary": "André Trocmé wrote these memoirs for his four children in the 1950s, and they were first published in French only in 2020. He traces his life from a privileged Protestant childhood in Saint-Quentin, through theological study in Paris and New York and pastoral work in a war-scarred northern town, to Le Chambon-sur-Lignon, where his congregation sheltered Jewish refugees under Nazi occupation. The account runs on to his post-war peace work and ends with his advocacy for peace in Algeria in the mid-1950s."
+  },
+  {
+    "id": "a-portrait-of-pacifists-unsworth",
+    "kind": "biography",
+    "person_id": "andre-trocme",
+    "title": "A Portrait of Pacifists: Le Chambon, the Holocaust, and the Lives of André and Magda Trocmé",
+    "author": "Richard P. Unsworth",
+    "year": "2012",
+    "format": "",
+    "isbn": "978-0-8156-0970-4",
+    "edition_note": "Syracuse University Press, 2012, with a foreword by Peter I. Rose.",
+    "source": "https://openlibrary.org/books/OL25238168M",
+    "cover_image_url": "",
+    "cover_image_source": "",
+    "fb_summary": ""
   }
 ]

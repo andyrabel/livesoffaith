@@ -15660,5 +15660,103 @@
       "reviewed_by": "",
       "reviewed_date": ""
     }
+  },
+  {
+    "id": "andre-trocme",
+    "name": "André Trocmé",
+    "born": 1901,
+    "born_approximate": false,
+    "died": 1971,
+    "significant_dates": [
+      {
+        "date": "Apr 7, 1901",
+        "event": "birth",
+        "details": "Born in Saint-Quentin, northern France, into a Protestant family"
+      },
+      {
+        "date": "Jun 23, 1940",
+        "event": "other",
+        "details": "Preached his \"weapons of the Spirit\" sermon at Le Chambon, the day after France's surrender"
+      },
+      {
+        "date": "Feb 13, 1943",
+        "event": "other",
+        "details": "Arrested with Édouard Theis and Roger Darcissac; interned four weeks at Saint-Paul-d'Eyjeaux"
+      },
+      {
+        "date": "Jan 5, 1971",
+        "event": "other",
+        "details": "Recognised by Yad Vashem as Righteous Among the Nations"
+      },
+      {
+        "date": "Jun 5, 1971",
+        "event": "death",
+        "details": "Died in Geneva, Switzerland, aged 70"
+      }
+    ],
+    "nationality": "French",
+    "era": "20th Century",
+    "region": "Europe",
+    "tradition": "French Reformed",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "courage",
+      "persecution",
+      "conscience",
+      "nonresistance",
+      "compassion",
+      "love"
+    ],
+    "hymns": [],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Andr%C3%A9_and_Magda_Trocm%C3%A9",
+    "source_summary": "André Trocmé (1901–1971) was a French Reformed pastor and Christian pacifist. Confirmed in 1916 by Pastor Jacques Kaltenbach, he studied theology in Paris and at Union Theological Seminary, New York. As pastor of Le Chambon-sur-Lignon from the 1930s, he preached nonviolent spiritual resistance from June 1940 and, with his wife Magda and pastor Édouard Theis, led the plateau's communities in sheltering Jewish refugees (at least 2,000 per Muriel Rosenberg's 2021 research; earlier estimates 3,000–5,000). Arrested February 1943, interned four weeks, then went underground. Later IFOR secretary for Europe and pastor of Saint-Gervais, Geneva (1960–1970). Named Righteous Among the Nations January 1971; died in Geneva June 1971. Sources: English and French Wikipedia.",
+    "adult_story": "André Trocmé was born in 1901 in Saint-Quentin, northern France, into a Protestant family. When German troops occupied his town in the First World War, the teenager came to see enemy soldiers as fellow human beings. In 1916 Pastor Jacques Kaltenbach confirmed him and drew him into a Christian young men's group where, by his own account, he learned to voice his desire to serve God. After studying theology in Paris and at Union Theological Seminary in New York, he became a convinced Christian pacifist.\n\nIn the 1930s he became pastor at Le Chambon-sur-Lignon, a Protestant mountain village in south-central France. On 23 June 1940, the day after France surrendered, he told his congregation that the duty of Christians was to resist violence against their consciences with \"the weapons of the Spirit\": to love, forgive and do good to their adversaries, while refusing any submission contrary to the Gospel.\n\nWith his wife Magda and fellow pastor Édouard Theis, he led the surrounding villages in hiding Jewish refugees, many of them children: at least 2,000, by recent research. Asked by Vichy officials for a list of the town's Jews, he replied, \"We do not know what a Jew is. We only know men.\" Arrested in 1943, he refused to sign a pledge of obedience to the regime.\n\nLe Chambon's open door is a picture of the gospel: Christ receives the hunted and the helpless not for anything in them, but freely, by grace.",
+    "family_story": "André Trocmé was a French pastor who loved Jesus and believed Christians should answer evil with love, not violence.\n\nDuring the Second World War, he led his mountain village, Le Chambon-sur-Lignon, in brave and dangerous work: hiding Jewish families from the Nazis. Farmers, teachers and church members took in refugees, many of them children, and gave them food, schooling and new names to keep them safe.\n\nWhen officials demanded a list of the Jews in the town, André answered, \"We do not know what a Jew is. We only know men.\" He was arrested, but he would not promise to obey orders that went against the Gospel.\n\nLike that village, Jesus welcomes everyone who comes to Him: freely, by grace.",
+    "image": {
+      "file": "andre-trocme.jpg",
+      "prompt_used": "Portrait of André Trocmé, French Reformed pastor, circa 1941, round wire-rimmed spectacles, short moustache, receding short hair, dark pastor's robe with white Geneva bands, calm and resolute expression, historically accurate",
+      "prompt_image_source": "https://commons.wikimedia.org/wiki/File:Pasteur_Andr%C3%A9_Trocm%C3%A9.jpg — public domain per Commons (anonymous photograph, c. 1941); cropped to head and shoulders",
+      "caption": "AI-generated image — no copyright claimed",
+      "redistribution_safe": false,
+      "redistribution_note": "Anonymous French photograph c. 1941, tagged public domain on Commons, but US copyright may have been restored under the URAA (not yet PD in France in 1996). Also only 239×350 px."
+    },
+    "memorials": [
+      {
+        "type": "church",
+        "name": "Temple du Chambon-sur-Lignon (Reformed church where he was pastor)",
+        "address": "Le Temple, centre of Le Chambon-sur-Lignon, 43400 Haute-Loire, France",
+        "lat": 45.0589,
+        "lng": 4.3007
+      },
+      {
+        "type": "museum",
+        "name": "Lieu de Mémoire au Chambon-sur-Lignon",
+        "address": "23 Route du Mazet, 43400 Le Chambon-sur-Lignon, France",
+        "lat": 45.059,
+        "lng": 4.3016,
+        "open_to_public": true
+      },
+      {
+        "type": "church",
+        "name": "Temple de Saint-Gervais, Geneva (where he was pastor 1960–1970)",
+        "address": "12 Rue des Terreaux-du-Temple, 1201 Genève, Switzerland",
+        "lat": 46.2065,
+        "lng": 6.141
+      },
+      {
+        "type": "archive",
+        "name": "Papers of André Trocmé — Swarthmore College Peace Collection (André Trocmé and Magda Trocmé Papers, DG 107)",
+        "address": "McCabe Library, 500 College Avenue, Swarthmore, PA 19081, USA",
+        "lat": 39.9029,
+        "lng": -75.3552,
+        "open_to_public": false
+      }
+    ],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
   }
 ]
