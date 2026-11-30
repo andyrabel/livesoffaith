@@ -15758,5 +15758,109 @@
       "reviewed_by": "",
       "reviewed_date": ""
     }
+  },
+  {
+    "id": "robert-moffat",
+    "name": "Robert Moffat",
+    "born": 1795,
+    "died": 1883,
+    "significant_dates": [
+      {
+        "date": "Dec 21, 1795",
+        "event": "birth",
+        "details": "Born in Ormiston, East Lothian, Scotland"
+      },
+      {
+        "date": "1816",
+        "event": "ordained",
+        "details": "Commissioned as an LMS missionary at Surrey Chapel, London, the same day as John Williams"
+      },
+      {
+        "date": "Dec 27, 1819",
+        "event": "marriage",
+        "details": "Married Mary Smith at St George's Church, Cape Town"
+      },
+      {
+        "date": "1857",
+        "event": "published",
+        "details": "Complete Setswana Bible printed on the Kuruman mission press, the first complete Bible printed in Africa"
+      },
+      {
+        "date": "Aug 9, 1883",
+        "event": "death",
+        "details": "Died at Leigh, near Tunbridge Wells, Kent, aged 87"
+      }
+    ],
+    "nationality": "Scottish",
+    "era": "19th Century",
+    "region": "Africa",
+    "tradition": "Congregationalist / London Missionary Society",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "missions",
+      "Scripture",
+      "translation",
+      "perseverance",
+      "grace",
+      "conversion"
+    ],
+    "hymns": [],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Moffat_(missionary)",
+    "source_summary": "Robert Moffat (1795–1883) was a Scottish Congregationalist missionary of the London Missionary Society in southern Africa from 1817 to 1870. Born in Ormiston, he worked as a gardener, came under Methodist influence in Cheshire, and was commissioned at Surrey Chapel in 1816. He married Mary Smith in Cape Town on 27 December 1819. Based at Kuruman among the Batswana from the 1820s, he learned Setswana, translated the whole Bible and The Pilgrim's Progress into it, and printed the complete Bible on the Kuruman press in 1857, the first complete Bible printed in Africa. He taught the outlaw chief Jager Afrikaner, whose transformed life became famous. His daughter Mary married David Livingstone. He returned to Britain in 1870, died at Leigh, Kent, on 9 August 1883, and is buried at West Norwood Cemetery. Sources: Wikipedia articles on Robert Moffat, Mary Moffat, the Kuruman Moffat Mission and Jager Afrikaner.",
+    "adult_story": "Robert Moffat was born in 1795 in Ormiston, East Lothian, to a family of humble means, and had only patchy schooling. He trained as a gardener, and while working in Cheshire he was drawn to the Methodists. After his conversion, at about twenty, he resolved to become a missionary. In 1816 the London Missionary Society commissioned him at Surrey Chapel, London (on the same day as [[John Williams|john-williams]]), and sent him to South Africa. Mary Smith followed in 1819, and they married in Cape Town.\n\nFrom 1820 the Moffats worked among the Batswana, settling at Kuruman. Moffat preached, taught reading and built a church. He also set himself to learn Setswana, a language with no written form and no words for \"book\" or \"reading\", which he had to coin. He translated Luke's Gospel by 1829, then the New Testament. In 1857 the whole Bible came off the mission's own iron press at Kuruman: the first complete Bible printed in Africa. His daughter Mary later married [[David Livingstone|david-livingstone]].\n\nEarly in his ministry Moffat taught Jager Afrikaner, an outlaw chief whose raids had terrorised the region and who had recently professed faith. The feared raider became a religious teacher of his own people, and his story was told across Britain. It showed what Moffat spent over fifty years proclaiming: no one is beyond the reach of grace, for salvation is God's free gift in Christ.",
+    "family_story": "Robert Moffat was a Scottish gardener who became a missionary to southern Africa. He and his wife Mary lived among the Batswana people at Kuruman for about fifty years.\n\nThe Batswana language had never been written down. It had no words for \"book\" or \"reading\". So Robert learned the language, made up the new words he needed, and translated the whole Bible into it. In 1857 it was printed on his own small iron press: the first complete Bible ever printed in Africa.\n\nEarly on, Robert taught Jager Afrikaner, a feared outlaw chief. God changed Jager's heart, and he became a teacher of his own people. No one is too far gone for Jesus to save.",
+    "image": {
+      "file": "robert-moffat.jpg",
+      "prompt_used": "Portrait of Robert Moffat, Scottish missionary to southern Africa, elderly, circa 1870s, long full white beard, thick unruly white hair, dark Victorian coat, kindly and steady expression, historically accurate",
+      "prompt_image_source": "https://commons.wikimedia.org/wiki/File:Robert_Moffat.jpg — public domain (PD-US), photograph published in John Smith Moffat, The Lives of Robert and Mary Moffat (1885); cropped to head and shoulders",
+      "caption": "AI-generated image — no copyright claimed",
+      "redistribution_safe": true,
+      "redistribution_note": "Published 1885 — clear public-domain claim, no caveat. Only 629×906 px."
+    },
+    "memorials": [
+      {
+        "type": "gravestone",
+        "name": "Grave of Robert and Mary Moffat — West Norwood Cemetery",
+        "address": "West Norwood Cemetery, Norwood Road, London SE27 9JU, England",
+        "lat": 51.4335,
+        "lng": -0.1005
+      },
+      {
+        "type": "monument",
+        "name": "Moffat's Monument, Ormiston (granite obelisk at his birthplace, 1885)",
+        "address": "Main Street, Ormiston, East Lothian EH35 5HQ, Scotland",
+        "lat": 55.9136,
+        "lng": -2.9354
+      },
+      {
+        "type": "church",
+        "name": "Moffat Church, Kuruman Moffat Mission (the church he built, completed 1838)",
+        "address": "Kuruman Moffat Mission, Seodin, Kuruman, Northern Cape, South Africa",
+        "lat": -27.4217,
+        "lng": 23.4283
+      },
+      {
+        "type": "archive",
+        "name": "Papers of Robert Moffat — SOAS Library, London (Council for World Mission / LMS archives)",
+        "address": "SOAS Library, Thornhaugh Street, Russell Square, London WC1H 0XG, England",
+        "lat": 51.5222,
+        "lng": -0.129,
+        "open_to_public": false
+      },
+      {
+        "type": "archive",
+        "name": "Papers of Robert Moffat — University of Edinburgh, Centre for Research Collections (Coll-220)",
+        "address": "University of Edinburgh Main Library, 30 George Square, Edinburgh EH8 9LJ, Scotland",
+        "lat": 55.9427,
+        "lng": -3.1891,
+        "open_to_public": false
+      }
+    ],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
   }
 ]

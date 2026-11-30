@@ -3379,5 +3379,23 @@
     "answer": "André Trocmé",
     "person_id": "andre-trocme",
     "difficulty": 5
+  },
+  {
+    "question": "Into which African language did missionary Robert Moffat translate the whole Bible?",
+    "answer": "Setswana (Sechuana)",
+    "person_id": "robert-moffat",
+    "difficulty": 5
+  },
+  {
+    "question": "Which famous missionary explorer married Robert Moffat's daughter Mary?",
+    "answer": "David Livingstone",
+    "person_id": "robert-moffat",
+    "difficulty": 5
+  },
+  {
+    "question": "At which South African mission station did Robert Moffat print the first complete Bible in Africa in 1857?",
+    "answer": "Kuruman",
+    "person_id": "robert-moffat",
+    "difficulty": 5
   }
 ]

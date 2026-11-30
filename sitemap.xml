@@ -1773,6 +1773,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://livesoffaith.org/person.html?id=robert-moffat</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://livesoffaith.org/images/portraits/robert-moffat.jpg</image:loc>
+      <image:caption>Portrait of Robert Moffat</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://livesoffaith.org/hymn.html?id=amazing-grace</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>

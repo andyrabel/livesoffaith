@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-11-30. 192 people.
+Generated 2026-11-30. 193 people.
 
 ---
 
@@ -2549,6 +2549,21 @@ Robert Lowry was born in 1826 in Philadelphia. Ordained into Baptist ministry in
 Though not formally trained in music, Lowry composed several of the era's most enduring gospel hymn tunes. In 1864, reflecting on the river of life described in the book of Revelation, he wrote 'Shall We Gather at the River' — a hymn he later dismissed, with characteristic modesty, as 'brass band music,' even as congregations everywhere kept singing it. In 1876 he wrote both words and music for 'Nothing But the Blood of Jesus,' a hymn built entirely around a single, unadorned gospel claim: that sinners are cleansed not by their own effort but solely by what Christ accomplished on the cross.
 
 Lowry also encouraged fellow hymn writers, including Fanny Crosby, for whom he composed tunes, and Annie Hawks, whose words he set to music for 'I Need Thee Every Hour.' He died in 1899, having spent a working life reminding ordinary congregations, in the simplest possible language, that nothing recommends a sinner to God except the blood of Christ, received by faith.
+
+---
+
+## Robert Moffat (1795–1883)
+
+URL: https://livesoffaith.org/person.html?id=robert-moffat
+Wikipedia: https://en.wikipedia.org/wiki/Robert_Moffat_(missionary)
+Nationality: Scottish · Tradition: Congregationalist / London Missionary Society · Region: Africa · Era: 19th Century
+Topics: missions, Scripture, translation, perseverance, grace, conversion
+
+Robert Moffat was born in 1795 in Ormiston, East Lothian, to a family of humble means, and had only patchy schooling. He trained as a gardener, and while working in Cheshire he was drawn to the Methodists. After his conversion, at about twenty, he resolved to become a missionary. In 1816 the London Missionary Society commissioned him at Surrey Chapel, London (on the same day as John Williams), and sent him to South Africa. Mary Smith followed in 1819, and they married in Cape Town.
+
+From 1820 the Moffats worked among the Batswana, settling at Kuruman. Moffat preached, taught reading and built a church. He also set himself to learn Setswana, a language with no written form and no words for "book" or "reading", which he had to coin. He translated Luke's Gospel by 1829, then the New Testament. In 1857 the whole Bible came off the mission's own iron press at Kuruman: the first complete Bible printed in Africa. His daughter Mary later married David Livingstone.
+
+Early in his ministry Moffat taught Jager Afrikaner, an outlaw chief whose raids had terrorised the region and who had recently professed faith. The feared raider became a religious teacher of his own people, and his story was told across Britain. It showed what Moffat spent over fifty years proclaiming: no one is beyond the reach of grace, for salvation is God's free gift in Christ.
 
 ---
 

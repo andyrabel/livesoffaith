@@ -684,5 +684,19 @@
     "label": "named his Bible-translation training camp after",
     "type": "influence",
     "mutual": false
+  },
+  {
+    "from": "robert-moffat",
+    "to": "david-livingstone",
+    "label": "was the father-in-law of (Livingstone married Moffat's daughter Mary)",
+    "type": "family",
+    "mutual": false
+  },
+  {
+    "from": "robert-moffat",
+    "to": "john-williams",
+    "label": "was commissioned as a London Missionary Society missionary at Surrey Chapel on the same day (1816) as",
+    "type": "milieu",
+    "mutual": true
   }
 ]
