@@ -3416,5 +3416,23 @@
     "answer": "Crusade",
     "person_id": "timothy-dudley-smith",
     "difficulty": 5
+  },
+  {
+    "question": "What pen name did the hymn writer Anne Steele publish under?",
+    "answer": "Theodosia",
+    "person_id": "anne-steele",
+    "difficulty": 5
+  },
+  {
+    "question": "Who wrote the hymn \"Father of Mercies, in Thy Word\"?",
+    "answer": "Anne Steele",
+    "person_id": "anne-steele",
+    "difficulty": 5
+  },
+  {
+    "question": "In which Hampshire village did hymn writer Anne Steele spend her life?",
+    "answer": "Broughton",
+    "person_id": "anne-steele",
+    "difficulty": 5
   }
 ]

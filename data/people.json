@@ -15940,5 +15940,85 @@
       "reviewed_by": "",
       "reviewed_date": ""
     }
+  },
+  {
+    "id": "anne-steele",
+    "name": "Anne Steele",
+    "born": 1717,
+    "born_approximate": false,
+    "died": 1778,
+    "significant_dates": [
+      {
+        "date": "1717",
+        "event": "birth",
+        "details": "Born in Broughton, Hampshire, England."
+      },
+      {
+        "date": "Nov 29, 1757",
+        "event": "other",
+        "details": "Sent some of her compositions to London to be printed, per her father's diary."
+      },
+      {
+        "date": "1760",
+        "event": "published",
+        "details": "Published Poems on Subjects Chiefly Devotional under the pen name \"Theodosia.\""
+      },
+      {
+        "date": "1769",
+        "event": "published",
+        "details": "Dozens of her hymns appeared in the Ash and Evans Bristol Baptist collection."
+      },
+      {
+        "date": "Nov 11, 1778",
+        "event": "death",
+        "details": "Died in Broughton, Hampshire, aged 61."
+      }
+    ],
+    "nationality": "English",
+    "era": "18th Century",
+    "region": "UK/Ireland",
+    "tradition": "Particular Baptist",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "suffering",
+      "hymn writing",
+      "perseverance",
+      "cross",
+      "grace"
+    ],
+    "hymns": [
+      "Father of Mercies, in Thy Word",
+      "Dear Refuge of My Weary Soul",
+      "Father, Whate'er of Earthly Bliss"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Anne_Steele",
+    "hymnary_url": "https://hymnary.org/person/Steele_A",
+    "source_summary": "Anne Steele (1717-1778) was an English Particular Baptist hymn writer from Broughton, Hampshire, daughter of the Baptist pastor William Steele. A lifelong invalid after a childhood accident, she published Poems on Subjects Chiefly Devotional (1760) as \"Theodosia\"; her collected works contain 144 hymns, and for a century after her death she had more hymns in British and American hymnals than any other woman. The story of a fiancé drowned on her wedding day is refuted by modern research; she declined proposals, including Benjamin Beddome's, and never married. No portrait of her was ever made.",
+    "adult_story": "Anne Steele was born in 1717 in the Hampshire village of Broughton, into a family of Puritan descent. Her father, William Steele, served the village's Baptist congregation, and Anne became a member of his church at fourteen. A childhood accident left her an invalid for life, and for long stretches she was confined to her room.\n\nOut of those years of weakness came a remarkable body of devotional verse. She shrank from publicity, and only in 1760, under the pen name \"Theodosia,\" did she publish Poems on Subjects Chiefly Devotional. Her collected works hold 144 hymns and 34 metrical psalms, and for a century after her death she filled a larger place in British and American hymnals than any other woman. Among the best known are \"Father of Mercies, in Thy Word,\" \"Dear Refuge of My Weary Soul,\" and \"Father, Whate'er of Earthly Bliss.\"\n\nA popular story claims her fiancé drowned on their wedding day, but modern research has refuted its details; she in fact declined marriage proposals, including one from the Baptist pastor Benjamin Beddome, and remained single. What shaped her hymns was not romance but the cross. She wrote again and again of her \"bleeding, dying Lord,\" and gave the profits of her books to Christian and charitable work. A frail, often bedridden woman taught generations of believers to rest not on their own strength but on the finished work of Christ, the true refuge of the weary soul.",
+    "family_story": "Anne Steele grew up in a small English village called Broughton, where her father was pastor of the Baptist church. When she was a child, an accident left her weak and often ill for the rest of her life, and she spent many days in her room.\n\nBut Anne used that time to write poems and hymns about Jesus. She was shy, so she published them under a pen name, \"Theodosia.\" She wrote 144 hymns, including \"Dear Refuge of My Weary Soul.\"\n\nAnne knew she wasn't strong. Her hymns point to Jesus, who suffered and died for sinners, as the safe place for every tired heart. Anyone who trusts Him finds rest there, too.",
+    "image": null,
+    "memorials": [
+      {
+        "type": "gravestone",
+        "name": "Steele family tombchests (Grade II listed), St Mary's Churchyard, Broughton",
+        "address": "St Mary's Church, Broughton, near Stockbridge, Hampshire, England",
+        "lat": 51.0946,
+        "lng": -1.56
+      },
+      {
+        "type": "archive",
+        "name": "Papers of Anne Steele — Angus Library and Archive, Regent's Park College, Oxford (Steele Collection)",
+        "address": "Regent's Park College, Pusey Street, Oxford OX1 2LB, England",
+        "lat": 51.7567,
+        "lng": -1.2614,
+        "open_to_public": false
+      }
+    ],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
   }
 ]
