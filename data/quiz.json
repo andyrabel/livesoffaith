@@ -3434,5 +3434,23 @@
     "answer": "Broughton",
     "person_id": "anne-steele",
     "difficulty": 5
+  },
+  {
+    "question": "What Christian conference centre in the California mountains did Henrietta Mears buy in 1937?",
+    "answer": "Forest Home",
+    "person_id": "henrietta-mears",
+    "difficulty": 5
+  },
+  {
+    "question": "Which book by Henrietta Mears, a survey of the whole Bible, has sold over three million copies?",
+    "answer": "What the Bible Is All About",
+    "person_id": "henrietta-mears",
+    "difficulty": 5
+  },
+  {
+    "question": "What simple name did Henrietta Mears's students at Hollywood's First Presbyterian Church call her?",
+    "answer": "Teacher",
+    "person_id": "henrietta-mears",
+    "difficulty": 5
   }
 ]

@@ -4387,5 +4387,33 @@
     "cover_image_url": "",
     "cover_image_source": "",
     "fb_summary": ""
+  },
+  {
+    "id": "what-the-bible-is-all-about",
+    "person_id": "henrietta-mears",
+    "title": "What the Bible Is All About",
+    "year": "1953",
+    "format": "Paperback",
+    "isbn": "978-0-8307-3085-8",
+    "edition_note": "Regal Books (Gospel Light), 2002 Bible Handbook edition; first published 1953.",
+    "source": "https://openlibrary.org/books/OL8184312M",
+    "cover_image_url": "",
+    "cover_image_source": "",
+    "fb_summary": "Henrietta Mears's survey of the whole Bible, book by book, grew out of the teaching she gave as Director of Christian Education at the First Presbyterian Church of Hollywood. Written to help ordinary readers and Sunday school teachers grasp the story and message of Scripture from Genesis to Revelation, it has sold over three million copies and remains in print. It reflects her lifelong conviction that every part of the Bible should be taught clearly, so that its readers would come to know the Christ to whom all Scripture points."
+  },
+  {
+    "id": "mother-of-modern-evangelicalism-migliazzo",
+    "kind": "biography",
+    "person_id": "henrietta-mears",
+    "title": "Mother of Modern Evangelicalism: The Life and Legacy of Henrietta Mears",
+    "author": "Arlin C. Migliazzo",
+    "year": "2020",
+    "format": "Paperback",
+    "isbn": "978-0-8028-7792-5",
+    "edition_note": "Wm. B. Eerdmans, Library of Religious Biography series, 2020; foreword by Kristin Kobes Du Mez. Some retailers list it as Mother of American Evangelicalism under the same ISBN.",
+    "source": "https://www.publishersweekly.com/978-0-8028-7792-5",
+    "cover_image_url": "",
+    "cover_image_source": "",
+    "fb_summary": ""
   }
 ]

@@ -705,5 +705,19 @@
     "label": "edited Crusade, the magazine launched after the 1954 London mission of",
     "type": "milieu",
     "mutual": false
+  },
+  {
+    "from": "henrietta-mears",
+    "to": "bill-bright",
+    "label": "led to faith in Christ",
+    "type": "conversion",
+    "mutual": false
+  },
+  {
+    "from": "henrietta-mears",
+    "to": "billy-graham",
+    "label": "hosted the 1947 Forest Home conference that became a turning point in the faith of",
+    "type": "influence",
+    "mutual": false
   }
 ]

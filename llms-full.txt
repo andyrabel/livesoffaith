@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-11-30. 195 people.
+Generated 2026-11-30. 196 people.
 
 ---
 
@@ -1189,6 +1189,21 @@ Helen Roseveare was born in England in 1925 and came to faith in Christ in 1945 
 At Ibambi, and later at a former leprosy camp called Nebobongo, she built a hospital and training school from nothing, training generations of Congolese paramedics. In 1964, during the violent Simba Rebellion, Roseveare was taken prisoner by rebel soldiers and held for months, suffering brutal assault. She later said her survival owed much to villagers she had previously cared for, who intervened on her behalf. Remarkably, she returned to Congo in 1966 to found another medical centre at Nyankunde, serving until 1973, and then spent decades travelling and writing about what she had learned of God in the midst of suffering.
 
 One story she told often: a Congolese girl named Ruth prayed simply and specifically for a hot water bottle and a doll, to comfort a dying baby and its grieving young sister — and both arrived, unexpectedly, in a parcel that same day. Roseveare’s whole life testified to that same childlike confidence: that grace, not our strength or worthiness, is what God delights to give those who simply ask.
+
+---
+
+## Henrietta Mears (1890–1963)
+
+URL: https://livesoffaith.org/person.html?id=henrietta-mears
+Wikipedia: https://en.wikipedia.org/wiki/Henrietta_Mears
+Nationality: American · Tradition: Presbyterian (raised Baptist) · Region: North America · Era: 20th Century
+Topics: Scripture, teaching, education, discipleship, evangelism, gospel
+
+Henrietta Cornelia Mears was born in 1890 in Fargo, North Dakota, and grew up in Minneapolis, where she joined the First Baptist Church at the age of seven. Despite lifelong poor eyesight, which doctors feared university study might worsen, she graduated from the University of Minnesota in 1913 and taught high school. In 1928 she became Director of Christian Education at the First Presbyterian Church of Hollywood, California, a post she held until her death.
+
+Mears became one of the most influential Bible teachers of twentieth-century evangelicalism. She built a graded curriculum running from the nursery to adults, and within two years Sunday school attendance grew from about 450 to more than 4,000 a week. She founded Gospel Light to publish her teaching materials, and her Bible survey, What the Bible Is All About (1953), has sold over three million copies. In 1937 she bought Forest Home, a mountain resort, as a Christian conference centre. Her college class shaped Bill Bright and many future ministers.
+
+In 1947, after seeing the hardship of post-war Europe, Mears gathered some 600 students at Forest Home, and a little-known young preacher, Billy Graham, was invited to speak. Graham later named his time at Forest Home as a turning point in his faith. Known to her students simply as "Teacher," Mears pressed Scripture and a clear gospel on every generation she taught: salvation is God's gift through faith in Christ, never something earned.
 
 ---
 
