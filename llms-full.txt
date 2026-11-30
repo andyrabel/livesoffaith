@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-11-30. 193 people.
+Generated 2026-11-30. 194 people.
 
 ---
 
@@ -2857,6 +2857,22 @@ Watson died suddenly while in prayer at Barnston, Essex in 1686. He was Reformed
 
 ---
 
+## Timothy Dudley-Smith (1926–2024)
+
+URL: https://livesoffaith.org/person.html?id=timothy-dudley-smith
+Wikipedia: https://en.wikipedia.org/wiki/Timothy_Dudley-Smith
+Nationality: English · Tradition: Anglican evangelical · Region: UK/Ireland · Era: 20th Century
+Topics: hymn writing, praise, worship, grace, Scripture, faithfulness
+Hymns: Tell Out, My Soul, Lord, for the Years
+
+Timothy Dudley-Smith was born in Manchester on 26 December 1926, the son of a schoolteacher who loved poetry. His father died when Timothy was eleven, and soon afterwards the boy began to sense a call to the ministry. After Pembroke College, Cambridge, and training at Ridley Hall, he was ordained in 1950. He edited Crusade, the magazine launched after Billy Graham's 1954 London mission, worked for the Church Pastoral Aid Society, and became Archdeacon of Norwich and, in 1981, Bishop of Thetford.
+
+Yet he is remembered above all as a hymn writer, a leading voice in Britain's post-war "hymn explosion." He wrote around 400 hymns, including "Tell Out, My Soul" and "Lord, for the Years." He wrote only the words, leaving the tunes to others.
+
+His first and best-known hymn came in May 1961, soon after he and his wife moved into their first home in Blackheath. Reading Mary's song, the Magnificat, in the New English Bible, he was struck by its opening line: "Tell out, my soul, the greatness of the Lord." The hymn that grew from it keeps Mary's theme: she rejoices in God as her Saviour, who shows mercy to the lowly rather than rewarding the proud. Salvation is not earned but received as a gift, through the Son she would bear.
+
+---
+
 ## Tiyo Soga (c. 1829–1871)
 
 URL: https://livesoffaith.org/person.html?id=tiyo-soga
@@ -3121,7 +3137,7 @@ His faith was not incidental to his political work — it was its source. His li
 
 # Hymn Stories
 
-The documented history behind 82 individual hymns — who wrote them, when, and the Scripture that shaped them.
+The documented history behind 83 individual hymns — who wrote them, when, and the Scripture that shaped them.
 
 ---
 
@@ -4260,6 +4276,22 @@ Fanny Crosby and composer John R. Sweney wrote “Tell Me the Story of Jesus” 
 The hymn is structured as a request repeated stanza by stanza, walking through Christ’s life in order: His birth (“sweet was the story... angels announcing His birth,” recalling Luke 2:8-14), His earthly ministry and temptation (Luke 4:1-14), His suffering as the prophesied “Man of Sorrows” (Isaiah 53:3-4), and His homelessness (“foxes have holes... the Son of Man hath not where to lay His head,” Matthew 8:20). Each stanza closes with the same plea: “write on my heart every word.”
 
 Unlike hymns built around a single moment of testimony, this one is deliberately catechetical — meant to fix the gospel narrative itself in a singer’s memory, verse by verse, from manger to cross. Crosby wrote it for exactly the audience she and Sweney served at Ocean Grove: children and new believers who needed the story, not just its conclusion, told plainly and remembered well.
+
+---
+
+## Tell Out, My Soul (1961)
+
+URL: https://livesoffaith.org/hymn.html?id=tell-out-my-soul
+Writer: Timothy Dudley-Smith (https://livesoffaith.org/person.html?id=timothy-dudley-smith)
+Scripture basis: Luke 1:46-55
+Wikipedia: https://en.wikipedia.org/wiki/Tell_Out,_My_Soul
+Topics: praise, worship, grace, Scripture
+
+Timothy Dudley-Smith wrote "Tell Out, My Soul" in May 1961, when he and his wife had just moved into their first house in Blackheath, London. Reading the Magnificat (Luke 1:46–55) in the New English Bible, he found that the modern translation opened with the words "Tell out, my soul, the greatness of the Lord." That phrase became the first line of his hymn, a paraphrase of the whole song.
+
+The Magnificat is Mary's response to the news that she will bear the promised Messiah. She rejoices in God her Saviour, marvels that he has looked on her lowliness, and praises the God who brings down the proud, lifts up the humble and remembers his promise of mercy to Abraham's children. Dudley-Smith's hymn keeps that shape. Its heart is grace: God's salvation comes not to those who think themselves deserving, but to the lowly, as his gift in Christ.
+
+The hymn was first published in the Anglican Hymn Book in 1965, set to William Llewellyn's tune Tidings. Today it is usually sung to Walter Greatorex's Woodlands (1916). It was the first of Dudley-Smith's roughly 400 hymns, and in 2013 it was voted joint 51st in the BBC Songs of Praise poll of the UK's favourite hymns.
 
 ---
 

@@ -15862,5 +15862,83 @@
       "reviewed_by": "",
       "reviewed_date": ""
     }
+  },
+  {
+    "id": "timothy-dudley-smith",
+    "name": "Timothy Dudley-Smith",
+    "born": 1926,
+    "died": 2024,
+    "significant_dates": [
+      {
+        "date": "Dec 26, 1926",
+        "event": "birth",
+        "details": "Born in Manchester, England"
+      },
+      {
+        "date": "1950",
+        "event": "ordained",
+        "details": "Ordained deacon by Christopher Chavasse, Bishop of Rochester; priested in 1951"
+      },
+      {
+        "date": "May 1961",
+        "event": "published",
+        "details": "Wrote \"Tell Out, My Soul\" at Blackheath, London, from the Magnificat"
+      },
+      {
+        "date": "1981",
+        "event": "other",
+        "details": "Became Bishop of Thetford in the Diocese of Norwich"
+      },
+      {
+        "date": "Aug 12, 2024",
+        "event": "death",
+        "details": "Died in Cambridge, England, aged 97"
+      }
+    ],
+    "nationality": "English",
+    "era": "20th Century",
+    "region": "UK/Ireland",
+    "tradition": "Anglican evangelical",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "hymn writing",
+      "praise",
+      "worship",
+      "grace",
+      "Scripture",
+      "faithfulness"
+    ],
+    "hymns": [
+      "Tell Out, My Soul",
+      "Lord, for the Years"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Timothy_Dudley-Smith",
+    "source_summary": "Timothy Dudley-Smith (1926–2024) was an English evangelical Anglican bishop and hymn writer. Born in Manchester on 26 December 1926, the son of a schoolteacher who gave him a love of poetry, he felt called to the ministry after his father's death when he was eleven. Educated at Tonbridge School and Pembroke College, Cambridge, he trained at Ridley Hall and was ordained in 1950/1951. He edited Crusade magazine, launched after Billy Graham's 1954 London mission, worked for the Church Pastoral Aid Society (general secretary 1965–1973), and was Archdeacon of Norwich (1973–1981) and Bishop of Thetford (from 1981). He was president of the Evangelical Alliance (1987–1992). He wrote around 400 hymns, beginning with \"Tell Out, My Soul\" (May 1961, from the New English Bible's Magnificat) and including \"Lord, for the Years\" (1967), writing words only. He married Arlette MacDonald in 1959; she died in 2007. Appointed OBE in 2003 for services to hymnody, he died in Cambridge on 12 August 2024. Sources: Wikipedia articles on Timothy Dudley-Smith and \"Tell Out, My Soul\"; The Living Church obituary (2024).",
+    "adult_story": "Timothy Dudley-Smith was born in Manchester on 26 December 1926, the son of a schoolteacher who loved poetry. His father died when Timothy was eleven, and soon afterwards the boy began to sense a call to the ministry. After Pembroke College, Cambridge, and training at Ridley Hall, he was ordained in 1950. He edited Crusade, the magazine launched after [[Billy Graham|billy-graham]]'s 1954 London mission, worked for the Church Pastoral Aid Society, and became Archdeacon of Norwich and, in 1981, Bishop of Thetford.\n\nYet he is remembered above all as a hymn writer, a leading voice in Britain's post-war \"hymn explosion.\" He wrote around 400 hymns, including \"Tell Out, My Soul\" and \"Lord, for the Years.\" He wrote only the words, leaving the tunes to others.\n\nHis first and best-known hymn came in May 1961, soon after he and his wife moved into their first home in Blackheath. Reading Mary's song, the Magnificat, in the New English Bible, he was struck by its opening line: \"Tell out, my soul, the greatness of the Lord.\" The hymn that grew from it keeps Mary's theme: she rejoices in God as her Saviour, who shows mercy to the lowly rather than rewarding the proud. Salvation is not earned but received as a gift, through the Son she would bear.",
+    "family_story": "Timothy Dudley-Smith was an English bishop who loved poetry. When he was eleven his father died, and soon afterwards Timothy felt God calling him to serve as a minister.\n\nHe became a bishop, but he is best remembered for writing around 400 hymns. He wrote the words, and musicians wrote the tunes.\n\nIn 1961 he was reading Mary's song in the Bible, which she sang after learning she would be the mother of Jesus. In his Bible it began, \"Tell out, my soul, the greatness of the Lord.\" Those words became his most famous hymn. Like Mary, we can praise God, who shows mercy to humble people and sent Jesus to be our Saviour.",
+    "image": null,
+    "memorials": [
+      {
+        "type": "church",
+        "name": "St Paul's Church, Northumberland Heath (his first curacy, 1950–1953)",
+        "address": "Mill Road, Northumberland Heath, Erith DA8 1HN, England",
+        "lat": 51.4733,
+        "lng": 0.1596
+      },
+      {
+        "type": "archive",
+        "name": "Papers of Timothy Dudley-Smith — Durham University Library, Archives and Special Collections (Bishop Timothy Dudley-Smith Papers)",
+        "address": "Palace Green Library, Palace Green, Durham DH1 3RN, England",
+        "lat": 54.7746,
+        "lng": -1.5765,
+        "open_to_public": false
+      }
+    ],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
   }
 ]

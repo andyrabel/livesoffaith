@@ -3397,5 +3397,24 @@
     "answer": "Kuruman",
     "person_id": "robert-moffat",
     "difficulty": 5
+  },
+  {
+    "question": "Which hymn by Timothy Dudley-Smith paraphrases Mary's song, the Magnificat?",
+    "answer": "Tell Out, My Soul",
+    "person_id": "timothy-dudley-smith",
+    "hymn_id": "tell-out-my-soul",
+    "difficulty": 5
+  },
+  {
+    "question": "Hymn writer Timothy Dudley-Smith became bishop of which Norfolk town's suffragan see in 1981?",
+    "answer": "Thetford",
+    "person_id": "timothy-dudley-smith",
+    "difficulty": 5
+  },
+  {
+    "question": "Which magazine, launched after Billy Graham's 1954 London mission, did Timothy Dudley-Smith edit?",
+    "answer": "Crusade",
+    "person_id": "timothy-dudley-smith",
+    "difficulty": 5
   }
 ]

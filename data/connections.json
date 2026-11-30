@@ -698,5 +698,12 @@
     "label": "was commissioned as a London Missionary Society missionary at Surrey Chapel on the same day (1816) as",
     "type": "milieu",
     "mutual": true
+  },
+  {
+    "from": "timothy-dudley-smith",
+    "to": "billy-graham",
+    "label": "edited Crusade, the magazine launched after the 1954 London mission of",
+    "type": "milieu",
+    "mutual": false
   }
 ]
