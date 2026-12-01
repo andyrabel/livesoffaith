@@ -3452,5 +3452,23 @@
     "answer": "Teacher",
     "person_id": "henrietta-mears",
     "difficulty": 5
+  },
+  {
+    "question": "What nickname was Samuel Zwemer given for his lifelong missionary work among Muslims?",
+    "answer": "The Apostle to Islam",
+    "person_id": "samuel-zwemer",
+    "difficulty": 5
+  },
+  {
+    "question": "Which quarterly journal did Samuel Zwemer found in 1911 and edit until 1947?",
+    "answer": "The Moslem World",
+    "person_id": "samuel-zwemer",
+    "difficulty": 5
+  },
+  {
+    "question": "In which Persian Gulf country did Samuel Zwemer found the American Mission Hospital?",
+    "answer": "Bahrain",
+    "person_id": "samuel-zwemer",
+    "difficulty": 5
   }
 ]

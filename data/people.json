@@ -16094,5 +16094,88 @@
       "reviewed_by": "",
       "reviewed_date": ""
     }
+  },
+  {
+    "id": "samuel-zwemer",
+    "name": "Samuel Zwemer",
+    "born": 1867,
+    "born_approximate": false,
+    "died": 1952,
+    "significant_dates": [
+      {
+        "date": "Apr 12, 1867",
+        "event": "birth",
+        "details": "Born in Vriesland, Michigan."
+      },
+      {
+        "date": "1889",
+        "event": "founded",
+        "details": "Co-founded the American Arabian Mission with James Cantine while at seminary."
+      },
+      {
+        "date": "May 18, 1896",
+        "event": "marriage",
+        "details": "Married Amy Elizabeth Wilkes."
+      },
+      {
+        "date": "1911",
+        "event": "founded",
+        "details": "Founded the quarterly The Moslem World, which he edited until 1947."
+      },
+      {
+        "date": "Apr 2, 1952",
+        "event": "death",
+        "details": "Died in New York City, aged 84."
+      }
+    ],
+    "nationality": "American",
+    "era": "20th Century",
+    "region": "Asia",
+    "tradition": "Reformed Church in America",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "missions",
+      "evangelism",
+      "perseverance",
+      "suffering",
+      "cross",
+      "sovereignty of God"
+    ],
+    "hymns": [],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Samuel_Marinus_Zwemer",
+    "source_summary": "Samuel Marinus Zwemer (April 12, 1867 – April 2, 1952), 'The Apostle to Islam', was an American missionary, traveller and scholar, born at Vriesland, Michigan. A.B. Hope College 1887; M.A. New Brunswick Theological Seminary 1890. With James Cantine he co-founded the American Arabian Mission at seminary in 1889; ordained by the Pella, Iowa Classis of the Reformed Church in 1890; missionary at Basra, Bahrain and elsewhere in Arabia 1891–1905; founder of the American Mission Hospital in Bahrain. Married Amy Elizabeth Wilkes May 18, 1896. Founded The Moslem World quarterly in 1911 (after Edinburgh 1910), editing it until 1947; settled in Cairo 1912 with the Nile Mission Press; served in Egypt to 1929; Professor of History of Religion and Christian Missions at Princeton Theological Seminary from 1929/1930 until 1937. Travelling speaker for the Student Volunteer Movement. Ruth Tucker: converts 'probably less than a dozen'. Theology: conservative Calvinism; 'The chief end of missions is not the salvation of men but the glory of God'; cherished incarnation and atonement (The Glory of the Cross). Lost a brother and two daughters (Amy Katherina 1897–1904, Ruth 1900–1904) in the field. Borden's Wikipedia article: Zwemer impressed William Borden at the 1906 SVM convention in Nashville. Supplementary (not Wikipedia): The Gospel Coalition (Keesee, 2019) and the Zwemer Center (Larson) both report the daughters died within a week of each other in July 1904 and were buried together in Bahrain, with the epitaph 'Worthy is the Lamb that was slain to receive riches' (Zwemer Center gives a slightly shorter wording). The sources disagree on the older girl's name, Ruth's age and the cause of death, so those details are omitted.",
+    "adult_story": "Samuel Marinus Zwemer was born in 1867 in Vriesland, Michigan, into a Dutch Reformed family, and his father taught him the Heidelberg Catechism as a boy. While studying at New Brunswick Theological Seminary, he and fellow student James Cantine founded the American Arabian Mission in 1889. Ordained in 1890, Zwemer sailed for Arabia, where he worked in Basra, Bahrain and beyond until 1905 and founded the American Mission Hospital in Bahrain.\n\nRemembered as \"the Apostle to Islam,\" Zwemer wrote almost a book a year for half a century. He founded the quarterly The Moslem World in 1911 and edited it until 1947, worked with a Christian press in Cairo from 1912, and later taught missions at Princeton Theological Seminary. His own converts probably numbered fewer than a dozen, yet his preaching moved thousands of students towards the Muslim world, among them [[William Borden|william-borden]], who heard him at a 1906 Student Volunteer convention.\n\nZwemer did not measure faithfulness by results. \"The chief end of missions,\" he wrote, \"is not the salvation of men but the glory of God.\" In July 1904 two of his little daughters died in Bahrain within a week of each other. Their gravestone carries words from Revelation: \"Worthy is the Lamb that was slain to receive riches.\" To Zwemer, the cross was the message Muslims most needed to hear: Christ crucified for sinners, received by faith alone.",
+    "family_story": "Samuel Zwemer grew up in Michigan in a Dutch family that loved the Bible. As a young man he chose one of the hardest places to be a missionary: Arabia, where hardly anyone had heard about Jesus. He handed out Bibles, talked with people about Christ, and started a hospital in Bahrain that still cares for people today. Very few people became Christians while he was there, and two of his little daughters died in Bahrain. Yet Samuel never gave up. He believed Jesus was worth everything, because Jesus died on the cross to save sinners who trust in him, not people who try to earn their way to God.",
+    "image": {
+      "file": "samuel-zwemer.jpg",
+      "prompt_used": "Portrait of Samuel Zwemer (1867–1952), American Reformed missionary to Arabia, circa 1911, clean-shaven man in his forties with short side-parted dark hair, wearing a dark suit, high rounded white collar and dark tie, steady serious expression",
+      "prompt_image_source": "https://commons.wikimedia.org/wiki/File:Daylight_in_the_Harem_picture_3.jpg — public domain, published 1911 (Daylight in the Harem, plate captioned 'Rev. S. M. Zwemer, D.D., F.R.G.S.')",
+      "caption": "AI-generated image — no copyright claimed",
+      "redistribution_safe": true,
+      "redistribution_note": "Published 1911 — clear public-domain claim on Commons, no caveat."
+    },
+    "memorials": [
+      {
+        "type": "other",
+        "name": "American Mission Hospital, Manama, which Zwemer founded",
+        "address": "Isa Al Kabeer Avenue, Hoora, Manama, Bahrain",
+        "lat": 26.2314,
+        "lng": 50.5826
+      },
+      {
+        "type": "archive",
+        "name": "Papers of Samuel M. Zwemer — Hope College Archives and Special Collections (Zwemer, Samuel M. Papers, 1867–2019)",
+        "address": "Van Wylen Library, 53 Graves Place, Holland, MI 49423, USA",
+        "lat": 42.7881,
+        "lng": -86.1048,
+        "open_to_public": false
+      }
+    ],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
   }
 ]

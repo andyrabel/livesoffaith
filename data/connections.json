@@ -719,5 +719,12 @@
     "label": "hosted the 1947 Forest Home conference that became a turning point in the faith of",
     "type": "influence",
     "mutual": false
+  },
+  {
+    "from": "samuel-zwemer",
+    "to": "william-borden",
+    "label": "inspired, at a 1906 Student Volunteer convention, to set his sights on the Muslim world",
+    "type": "influence",
+    "mutual": false
   }
 ]

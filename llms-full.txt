@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-11-30. 196 people.
+Generated 2026-11-30. 197 people.
 
 ---
 
@@ -2774,6 +2774,21 @@ Samuel Rutherford was born around 1600 in the Scottish Borders and rose to becom
 In 1636 he was formally barred from ministry and banished to Aberdeen “during the King's pleasure” — an open-ended exile for nonconformity. It was there, cut off from his congregation, that he wrote most of the devotional Letters for which he is remembered: intimate, Christ-absorbed reflections on suffering that Charles Spurgeon later called “the nearest thing to inspiration...in all the writings of mere men.” Restored to ministry after 1638, he went on to represent Scotland at the Westminster Assembly and to write Lex, Rex (1644), a defense of constitutional government that was publicly burned after the Restoration.
 
 Cited to face a charge of treason for that book, Rutherford died in St Andrews in 1661 before the case could proceed, reportedly answering the summons: “I have got a summons already before a superior Judge, and I behove to answer my first summons.” His life's whole direction, like his last recorded words, turned away from his own record toward Christ alone — “Acquainted with Emmanuel's love” is carved on his grave.
+
+---
+
+## Samuel Zwemer (1867–1952)
+
+URL: https://livesoffaith.org/person.html?id=samuel-zwemer
+Wikipedia: https://en.wikipedia.org/wiki/Samuel_Marinus_Zwemer
+Nationality: American · Tradition: Reformed Church in America · Region: Asia · Era: 20th Century
+Topics: missions, evangelism, perseverance, suffering, cross, sovereignty of God
+
+Samuel Marinus Zwemer was born in 1867 in Vriesland, Michigan, into a Dutch Reformed family, and his father taught him the Heidelberg Catechism as a boy. While studying at New Brunswick Theological Seminary, he and fellow student James Cantine founded the American Arabian Mission in 1889. Ordained in 1890, Zwemer sailed for Arabia, where he worked in Basra, Bahrain and beyond until 1905 and founded the American Mission Hospital in Bahrain.
+
+Remembered as "the Apostle to Islam," Zwemer wrote almost a book a year for half a century. He founded the quarterly The Moslem World in 1911 and edited it until 1947, worked with a Christian press in Cairo from 1912, and later taught missions at Princeton Theological Seminary. His own converts probably numbered fewer than a dozen, yet his preaching moved thousands of students towards the Muslim world, among them William Borden, who heard him at a 1906 Student Volunteer convention.
+
+Zwemer did not measure faithfulness by results. "The chief end of missions," he wrote, "is not the salvation of men but the glory of God." In July 1904 two of his little daughters died in Bahrain within a week of each other. Their gravestone carries words from Revelation: "Worthy is the Lamb that was slain to receive riches." To Zwemer, the cross was the message Muslims most needed to hear: Christ crucified for sinners, received by faith alone.
 
 ---
 
