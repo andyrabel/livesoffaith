@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-11-30. 197 people.
+Generated 2026-11-30. 198 people.
 
 ---
 
@@ -2836,6 +2836,21 @@ In circumstances of poverty, Samuel's imprisonment for debt, and a fire that des
 The fruit is visible. John Wesley became the founder of Methodism; Charles Wesley became the most prolific hymn writer in the English language. Both explicitly credited their mother as the primary influence on their faith and ministry.
 
 Susanna published very little. But her invisible faithfulness shaped what may be the most significant renewal movement in 18th-century Christianity.
+
+---
+
+## Temple Gairdner (1873–1928)
+
+URL: https://livesoffaith.org/person.html?id=temple-gairdner
+Wikipedia: https://en.wikipedia.org/wiki/William_Henry_Temple_Gairdner
+Nationality: Scottish · Tradition: Anglican (Church Missionary Society) · Region: Africa · Era: 20th Century
+Topics: missions, evangelism, perseverance, faithfulness, Scripture, service
+
+William Henry Temple Gairdner was born in 1873 in Ardrossan, Scotland, the son of a Glasgow professor of medicine. At Trinity College, Oxford, he stayed on the fringe of the Christian Union until March 1893, when he experienced what his biographer called "the overwhelming embrace of Christ" and responded in faith. After a spell as a travelling secretary for the student Christian movement, he was ordained, and in 1899 the Church Missionary Society sent him to Cairo with his close friend Douglas Thornton.
+
+The two men opened their home, Beit Arabi Pasha, to educated Muslims for lectures and study groups, and in 1905 they launched an Arabic–English magazine, Orient and Occident, which answered Muslim questions about the Bible and the Christian faith. A fine Arabic scholar, Gairdner wrote grammars, Arabic commentaries on Galatians, Hebrews and Philippians, and articles for Samuel Zwemer's journal The Moslem World. He also turned Bible stories into dramas.
+
+Thornton died in 1907, and Gairdner carried on, often short of help, for twenty more years. He could have made a name among scholars. Instead he gave himself to the small Arabic-speaking Anglican church in Cairo and cared more about its growth than about his own books. His great message to Muslim friends was the triune God who became man in Christ and made atonement for sin, offering salvation as a free gift received by faith. He died in 1928.
 
 ---
 

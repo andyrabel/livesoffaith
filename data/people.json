@@ -16177,5 +16177,77 @@
       "reviewed_by": "",
       "reviewed_date": ""
     }
+  },
+  {
+    "id": "temple-gairdner",
+    "name": "Temple Gairdner",
+    "born": 1873,
+    "born_approximate": false,
+    "died": 1928,
+    "significant_dates": [
+      {
+        "date": "Jul 31, 1873",
+        "event": "birth",
+        "details": "Born in Ardrossan, Ayrshire, Scotland."
+      },
+      {
+        "date": "Mar 1893",
+        "event": "saved",
+        "details": "Came to faith in Christ at Oxford through the Christian Union."
+      },
+      {
+        "date": "1899",
+        "event": "missionary travel",
+        "details": "Sent to Cairo by the Church Missionary Society with Douglas Thornton."
+      },
+      {
+        "date": "Oct 16, 1902",
+        "event": "marriage",
+        "details": "Married Margaret Mitchell at Christ Church, Nazareth."
+      },
+      {
+        "date": "Jan 1905",
+        "event": "published",
+        "details": "Launched the Anglo-Arabic magazine Orient and Occident with Douglas Thornton."
+      },
+      {
+        "date": "May 22, 1928",
+        "event": "death",
+        "details": "Died aged 54, after nearly thirty years of service in Cairo."
+      }
+    ],
+    "nationality": "Scottish",
+    "era": "20th Century",
+    "region": "Africa",
+    "tradition": "Anglican (Church Missionary Society)",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "missions",
+      "evangelism",
+      "perseverance",
+      "faithfulness",
+      "Scripture",
+      "service"
+    ],
+    "hymns": [],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/William_Henry_Temple_Gairdner",
+    "source_summary": "William Henry Temple Gairdner (31 July 1873 – 22 May 1928) was a British missionary with the Church Missionary Society in Cairo. Born in Ardrossan, Ayrshire, son of Sir William Tennant Gairdner (Glasgow professor of medicine) and Helen Bridget Wright; educated at St Ninian's, Moffat, Rossall School and Trinity College, Oxford (from 1892). On the fringe of the OICCU until March 1893, when he 'experienced the overwhelming embrace of Christ, and responded in faith'. Travelling secretary for the Student Christian Movement until 1899, then ordained and sent by CMS to Cairo with Douglas Thornton. They held meetings for educated Muslims at their home, Beit Arabi Pasha, and launched the Anglo-Arabic magazine Orient and Occident in January 1905. Married Margaret Mitchell 16 October 1902 at Christ Church, Nazareth; five children. Thornton died 1907; Gairdner continued, often short of help. Study leave 1910–11 (Potsdam, Hartford under D. B. Macdonald, Goldziher). Later mission secretary; Bible dramas 1921–25 (stopped by CMS, which favoured establishing an Arabic Anglican church, in which Gairdner delighted). Works include The Reproach of Islam (1909; retitled The Rebuke of Islam in its 1920 fifth edition), God as Triune, Creator Incarnate, Atoner (1916), Moslem World articles, Arabic grammars and phonetics, and Arabic commentaries on Galatians, Hebrews and Philippians. BU School of Theology missionary biography: he 'came to evangelical faith and missionary vocation at Oxford'; Cairo was his sphere 1899–1928; the Church of Jesus, Light of the World in Old Cairo was dedicated to his memory (location not confirmed, so no memorial pin). Place of death and burial not stated in sources consulted.",
+    "adult_story": "William Henry Temple Gairdner was born in 1873 in Ardrossan, Scotland, the son of a Glasgow professor of medicine. At Trinity College, Oxford, he stayed on the fringe of the Christian Union until March 1893, when he experienced what his biographer called \"the overwhelming embrace of Christ\" and responded in faith. After a spell as a travelling secretary for the student Christian movement, he was ordained, and in 1899 the Church Missionary Society sent him to Cairo with his close friend Douglas Thornton.\n\nThe two men opened their home, Beit Arabi Pasha, to educated Muslims for lectures and study groups, and in 1905 they launched an Arabic–English magazine, Orient and Occident, which answered Muslim questions about the Bible and the Christian faith. A fine Arabic scholar, Gairdner wrote grammars, Arabic commentaries on Galatians, Hebrews and Philippians, and articles for [[Samuel Zwemer|samuel-zwemer]]'s journal The Moslem World. He also turned Bible stories into dramas.\n\nThornton died in 1907, and Gairdner carried on, often short of help, for twenty more years. He could have made a name among scholars. Instead he gave himself to the small Arabic-speaking Anglican church in Cairo and cared more about its growth than about his own books. His great message to Muslim friends was the triune God who became man in Christ and made atonement for sin, offering salvation as a free gift received by faith. He died in 1928.",
+    "family_story": "Temple Gairdner grew up in Scotland and went to university at Oxford. There, in 1893, he put his trust in Jesus, and soon he decided to spend his life telling others about him. In 1899 he sailed to Cairo, Egypt, with his best friend, Douglas Thornton. They opened their home to Muslim students and talked with them about the Bible. When Douglas died, Temple was heartbroken, but he kept going for twenty more years. He learned Arabic so well that he wrote books to help others learn it, and he even turned Bible stories into plays. He wanted everyone to know that Jesus died for sinners and that God's forgiveness is a free gift.",
+    "image": {
+      "file": "temple-gairdner.jpg",
+      "prompt_used": "Portrait of Temple Gairdner (1873–1928), Scottish Anglican missionary in Cairo, clean-shaven man in his early fifties, left-facing profile, rimless pince-nez spectacles, full dark brown side-parted hair, no beard, white clerical collar and black clerical coat, thoughtful expression",
+      "prompt_image_source": "https://archive.org/details/templegairdnerof0000padw — frontispiece ('Temple Gairdner, Aged 53') of Constance E. Padwick, Temple Gairdner of Cairo (London: SPCK, 1929); published before 1931, public domain in the US; photographer not credited",
+      "caption": "AI-generated image — no copyright claimed",
+      "redistribution_safe": false,
+      "redistribution_note": "Book frontispiece on archive.org, not a Commons file; photographer uncredited, UK status unconfirmed — reference only."
+    },
+    "memorials": [],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
   }
 ]

@@ -1811,6 +1811,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://livesoffaith.org/person.html?id=temple-gairdner</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://livesoffaith.org/images/portraits/temple-gairdner.jpg</image:loc>
+      <image:caption>Portrait of Temple Gairdner</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://livesoffaith.org/hymn.html?id=amazing-grace</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>

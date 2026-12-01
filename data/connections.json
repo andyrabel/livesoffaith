@@ -726,5 +726,12 @@
     "label": "inspired, at a 1906 Student Volunteer convention, to set his sights on the Muslim world",
     "type": "influence",
     "mutual": false
+  },
+  {
+    "from": "temple-gairdner",
+    "to": "samuel-zwemer",
+    "label": "wrote articles on Islam for The Moslem World, the journal founded and edited by",
+    "type": "collaboration",
+    "mutual": false
   }
 ]

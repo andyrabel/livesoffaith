@@ -3470,5 +3470,23 @@
     "answer": "Bahrain",
     "person_id": "samuel-zwemer",
     "difficulty": 5
+  },
+  {
+    "question": "In which city did Temple Gairdner serve as a missionary for nearly thirty years?",
+    "answer": "Cairo",
+    "person_id": "temple-gairdner",
+    "difficulty": 5
+  },
+  {
+    "question": "What Anglo-Arabic magazine did Temple Gairdner and Douglas Thornton launch in 1905?",
+    "answer": "Orient and Occident",
+    "person_id": "temple-gairdner",
+    "difficulty": 5
+  },
+  {
+    "question": "Which missionary society sent Temple Gairdner to Egypt in 1899?",
+    "answer": "The Church Missionary Society",
+    "person_id": "temple-gairdner",
+    "difficulty": 5
   }
 ]
