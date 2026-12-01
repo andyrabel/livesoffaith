@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-12-01. 200 people.
+Generated 2026-12-01. 201 people.
 
 ---
 
@@ -1188,6 +1188,21 @@ By sixteen he was a full-time Salvation Army preacher delivering four hundred se
 In 1929 he was called to pastor Moody Church in Chicago — the church built in the tradition of Dwight L. Moody — where he served for nineteen years, filling its four-thousand-seat auditorium Sunday after Sunday. He served as president of the Africa Inland Mission from 1942.
 
 Ironside published more than a hundred books, commentaries on virtually every book of the Bible, written with the clarity of a man who had left school after the eighth grade but never stopped learning from Scripture. He died in New Zealand in January 1951, still mid-tour, still bearing witness.
+
+---
+
+## Haik Hovsepian Mehr (1945–1994)
+
+URL: https://livesoffaith.org/person.html?id=haik-hovsepian-mehr
+Wikipedia: https://en.wikipedia.org/wiki/Haik_Hovsepian_Mehr
+Nationality: Iranian Armenian · Tradition: Assemblies of God / Pentecostal · Region: Asia · Era: 20th Century
+Topics: martyrdom, persecution, courage, faithfulness, evangelism, pastoral ministry
+
+Haik Hovsepian Mehr was born in Tehran on 6 January 1945 into an Armenian Apostolic family. At fifteen he joined the Assemblies of God, and in 1967 he took his first pastorate, in Tehran's Majidieh suburb, later planting a house church in Gorgan. After the 1979 revolution he worked to draw Iran's evangelical churches together, serving as bishop of the Jama'at-e Rabbani (Assemblies of God) church and chairman of the Council of Protestant Ministers of Iran.
+
+He is remembered as a preacher, evangelist, apologist and musician who would not close the church's doors. In 1993, when church leaders were pressed to sign a declaration barring Muslims and converts from Islam from their congregations, he was one of only two who refused, and he defied government directives restricting worship, declaring his churches open to all. His stand flowed from the gospel itself: salvation belongs to no nation or birthright, but is God's free gift to everyone who believes in Christ.
+
+When his friend and fellow pastor Mehdi Dibaj was sentenced to death for leaving Islam, Hovsepian campaigned for him before the world, and Dibaj was freed on 16 January 1994. Three days later Hovsepian vanished in Tehran; on 30 January his family was told he was dead. He is generally believed to have been killed by the state for his faith. Like Paul, he did not count his life dear, if only he might testify to the gospel of the grace of God (Acts 20:24).
 
 ---
 

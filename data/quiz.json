@@ -3524,5 +3524,17 @@
     "answer": "His wife, Annie",
     "person_id": "b-b-warfield",
     "difficulty": 5
+  },
+  {
+    "question": "Which Iranian pastor, sentenced to death for leaving Islam, was freed in January 1994 after a campaign led by Haik Hovsepian Mehr?",
+    "answer": "Mehdi Dibaj",
+    "person_id": "haik-hovsepian-mehr",
+    "difficulty": 5
+  },
+  {
+    "question": "In 1993, what kind of declaration did Iranian church leader Haik Hovsepian Mehr refuse to sign?",
+    "answer": "One barring Muslims and converts from Islam from churches",
+    "person_id": "haik-hovsepian-mehr",
+    "difficulty": 5
   }
 ]
