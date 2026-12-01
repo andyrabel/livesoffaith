@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-11-30. 198 people.
+Generated 2026-11-30. 199 people.
 
 ---
 
@@ -750,6 +750,21 @@ He directed an illegal seminary at Finkenwalde from 1935 until the Gestapo close
 He was arrested in April 1943 and executed at Flossenbürg concentration camp on 9 April 1945, three weeks before Germany's surrender. The camp doctor who witnessed his death wrote that he had never seen anyone die so entirely submissive to the will of God.
 
 "When Christ calls a man," he wrote, "he bids him come and die."
+
+---
+
+## Ditt (c. 1843–?)
+
+URL: https://livesoffaith.org/person.html?id=ditt
+Wikipedia: https://archive.org/details/ourindiamissions00gord
+Nationality: Punjabi (British India) · Tradition: United Presbyterian · Region: Asia · Era: 19th Century
+Topics: evangelism, conversion, persecution, faithfulness, grace, revival
+
+Ditt was a Chuhra, from one of the most despised low castes of the Punjab, living near Mirali in Sialkot District. Small, lame in one leg and unable to read, he scraped a living buying and selling hides. A convert named Nattu told him about Christ, and in June 1873, aged about thirty, Ditt went to Sialkot to be baptised by the United Presbyterian missionary Samuel Martin. Martin hesitated over a man he barely knew, but Ditt clearly trusted in Christ, and Martin could find no Scripture ground for refusing him.
+
+Ditt is remembered as the first convert of the Chuhra movement in the Punjab. Earlier converts had usually moved near the mission; Ditt went straight home. His relatives cut him off, yet he would not deny Christ. Three months later he limped thirty miles back to Sialkot with his wife, his daughter and two neighbours to be baptised, and in February 1874 he brought four more men. By 1884 the mission was receiving more than five hundred Chuhras a year.
+
+Ditt never asked the mission for money, and he would not bring inquirers who seemed to want worldly gain. Because of him, the missionaries stopped testing converts' motives and asked simply whether they knew Christ and believed in him. The message Ditt carried from village to village was the one that had saved him: sinners of any caste are saved not by rank or merit, but by grace, through faith in Christ.
 
 ---
 

@@ -79,7 +79,7 @@ function getInitials(name) {
 function formatYears(person) {
   if (!person.born) return person.died ? `d. ${person.died}` : 'dates unknown';
   const born = person.born_approximate ? `c. ${person.born}` : String(person.born);
-  const died = person.died ? String(person.died) : 'present';
+  const died = person.died ? String(person.died) : (person.died_unknown ? '?' : 'present');
   return `${born}–${died}`;
 }
 
@@ -1765,7 +1765,7 @@ function injectPersonSeo(person) {
   const pageUrl = `${SITE_URL}/person.html?id=${encodeURIComponent(person.id)}`;
   const born = person.born ? (person.born_approximate ? `c. ${person.born}` : String(person.born)) : undefined;
   const died = person.died ? String(person.died) : undefined;
-  const dates = born ? (died ? `${born}–${died}` : `b. ${born}`) : (died ? `d. ${died}` : 'dates unknown');
+  const dates = born ? (died ? `${born}–${died}` : (person.died_unknown ? `${born}–?` : `b. ${born}`)) : (died ? `d. ${died}` : 'dates unknown');
 
   // Description: use source_summary snippet if available, else generic fallback
   const summarySnippet = person.source_summary
@@ -3977,6 +3977,14 @@ function timelineFilteredPeople() {
   });
 }
 
+// Lifespan bar end: death year; for a person whose death date is unrecorded
+// (`died_unknown`), the last year a source shows them alive; else the present.
+function timelineEndYear(p) {
+  if (typeof p.died === 'number') return p.died;
+  if (p.died_unknown) return typeof p.last_known_alive === 'number' ? p.last_known_alive : p.born;
+  return TIMELINE_PRESENT_YEAR;
+}
+
 // Greedy interval-scheduling lane assignment: sort by birth year, place each
 // person in the first lane whose previous occupant has already "ended", so
 // overlapping lifespans stack into separate rows instead of colliding.
@@ -3985,7 +3993,7 @@ function assignTimelineLanes(people) {
   const laneEnds = [];
   const placed = sorted.map(p => {
     const start = p.born;
-    const end = typeof p.died === 'number' ? p.died : TIMELINE_PRESENT_YEAR;
+    const end = timelineEndYear(p);
     let lane = laneEnds.findIndex(endYear => endYear <= start);
     if (lane === -1) {
       lane = laneEnds.length;
@@ -4021,7 +4029,7 @@ function renderTimeline() {
   const events = timelineFilterState.showEvents ? allHistoricalEvents : [];
 
   const born = people.map(p => p.born);
-  const died = people.map(p => typeof p.died === 'number' ? p.died : TIMELINE_PRESENT_YEAR);
+  const died = people.map(timelineEndYear);
   const allYears = born.concat(died);
 
   const minYear = Math.min(...allYears) - 5;
@@ -4055,7 +4063,7 @@ function renderTimeline() {
     const w = Math.max(yearToX(end) - x, 4);
     const top = lane * TIMELINE_ROW_HEIGHT + (TIMELINE_ROW_HEIGHT - TIMELINE_BAR_HEIGHT) / 2;
     const color = timelineRegionColor(p.region);
-    const alive = typeof p.died !== 'number';
+    const alive = typeof p.died !== 'number' && !p.died_unknown;
     const tooltip = `${p.name} — ${formatYears(p)} — ${p.region}, ${p.era}`;
     const showLabel = w >= 46;
     barsHtml += `

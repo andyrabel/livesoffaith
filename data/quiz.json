@@ -3488,5 +3488,23 @@
     "answer": "The Church Missionary Society",
     "person_id": "temple-gairdner",
     "difficulty": 5
+  },
+  {
+    "question": "Which lame, illiterate hide-dealer, baptised at Sialkot in 1873, was the first convert of the Chuhra movement in the Punjab?",
+    "answer": "Ditt",
+    "person_id": "ditt",
+    "difficulty": 5
+  },
+  {
+    "question": "Which missionary baptised Ditt at Sialkot in 1873?",
+    "answer": "Samuel Martin",
+    "person_id": "ditt",
+    "difficulty": 5
+  },
+  {
+    "question": "Three months after his own baptism, whom did Ditt bring thirty miles on foot to Sialkot to be baptised?",
+    "answer": "His wife, his daughter and two neighbours",
+    "person_id": "ditt",
+    "difficulty": 5
   }
 ]
