@@ -733,5 +733,12 @@
     "label": "wrote articles on Islam for The Moslem World, the journal founded and edited by",
     "type": "collaboration",
     "mutual": false
+  },
+  {
+    "from": "b-b-warfield",
+    "to": "j-gresham-machen",
+    "label": "deeply influenced his younger Princeton colleague",
+    "type": "influence",
+    "mutual": false
   }
 ]

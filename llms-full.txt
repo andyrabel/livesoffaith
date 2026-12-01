@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-11-30. 199 people.
+Generated 2026-12-01. 200 people.
 
 ---
 
@@ -305,6 +305,21 @@ A convinced Calvinist, Toplady engaged in sharp controversy with John Wesley, so
 He is remembered not for his controversies but for one hymn, written in 1763 and published in 1776: Rock of Ages. It sweeps away every form of self-justification: "Nothing in my hand I bring, simply to thy cross I cling." Nothing is brought but need; nothing is received but Christ.
 
 Toplady died of tuberculosis in 1778 at the age of thirty-seven. Though he wrote many hymns and theological works, Rock of Ages has endured for nearly 250 years, reminding generations of believers that their only refuge from sin and judgment is the finished work of Christ alone.
+
+---
+
+## B. B. Warfield (1851–1921)
+
+URL: https://livesoffaith.org/person.html?id=b-b-warfield
+Wikipedia: https://en.wikipedia.org/wiki/B._B._Warfield
+Nationality: American · Tradition: Presbyterian (Old Princeton) · Region: North America · Era: 19th Century
+Topics: Scripture, grace, doctrine, faithfulness, sovereignty of God
+
+Benjamin Breckinridge Warfield was born in 1851 near Lexington, Kentucky, into a wealthy family with deep Presbyterian roots. He studied mathematics and science at Princeton, then surprised even close friends by turning to theology. After Princeton Seminary, he was ordained in 1879, and in 1887 he returned to the seminary to teach theology, remaining there until his death in 1921.
+
+Warfield became the foremost defender of the Bible's inspiration in his day. He argued that the Holy Spirit so guided the human writers that Scripture is truly God's word, without erasing their own minds and styles. That view still shapes evangelical teaching, including the Chicago Statement on Biblical Inerrancy. Holding to the Westminster Confession, he insisted that salvation is wholly God's gracious work in Christ, received by faith and never earned. He also denounced racial segregation as a "wicked caste system." His younger colleague J. Gresham Machen called him the greatest man he had ever met.
+
+Soon after their wedding in 1876, Warfield and his wife, Annie, were caught in a fierce thunderstorm in Germany. The experience so shattered her that she never fully recovered. For nearly forty years, until her death in 1915, he cared for her at home, fitting his teaching and writing around her needs. The theologian of sovereign grace showed that grace in quiet, faithful love.
 
 ---
 

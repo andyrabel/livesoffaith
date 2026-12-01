@@ -3506,5 +3506,23 @@
     "answer": "His wife, his daughter and two neighbours",
     "person_id": "ditt",
     "difficulty": 5
+  },
+  {
+    "question": "At which seminary did B. B. Warfield teach theology from 1887 until his death in 1921?",
+    "answer": "Princeton Theological Seminary",
+    "person_id": "b-b-warfield",
+    "difficulty": 5
+  },
+  {
+    "question": "Which younger Princeton colleague called B. B. Warfield the greatest man he had ever met?",
+    "answer": "J. Gresham Machen",
+    "person_id": "b-b-warfield",
+    "difficulty": 5
+  },
+  {
+    "question": "For nearly forty years, B. B. Warfield cared for which person, after a storm left her an invalid?",
+    "answer": "His wife, Annie",
+    "person_id": "b-b-warfield",
+    "difficulty": 5
   }
 ]

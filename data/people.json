@@ -16307,5 +16307,94 @@
       "reviewed_by": "",
       "reviewed_date": ""
     }
+  },
+  {
+    "id": "b-b-warfield",
+    "name": "B. B. Warfield",
+    "born": 1851,
+    "born_approximate": false,
+    "died": 1921,
+    "significant_dates": [
+      {
+        "date": "Nov 5, 1851",
+        "event": "birth",
+        "details": "Born near Lexington, Kentucky."
+      },
+      {
+        "date": "Aug 1876",
+        "event": "marriage",
+        "details": "Married Annie Pierce Kinkead."
+      },
+      {
+        "date": "Apr 26, 1879",
+        "event": "ordained",
+        "details": "Ordained to the Presbyterian ministry."
+      },
+      {
+        "date": "1887",
+        "event": "other",
+        "details": "Appointed to the Charles Hodge Chair of theology at Princeton Seminary."
+      },
+      {
+        "date": "Feb 16, 1921",
+        "event": "death",
+        "details": "Died in Princeton, New Jersey, aged 69."
+      }
+    ],
+    "nationality": "American",
+    "era": "19th Century",
+    "region": "North America",
+    "tradition": "Presbyterian (Old Princeton)",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "Scripture",
+      "grace",
+      "doctrine",
+      "faithfulness",
+      "sovereignty of God"
+    ],
+    "hymns": [],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/B._B._Warfield",
+    "source_summary": "Benjamin Breckinridge Warfield (November 5, 1851 – February 16, 1921) was an American Reformed theologian, professor at Princeton Theological Seminary 1887–1921 and its last principal (1886–1902). Born near Lexington, Kentucky; grandson of Presbyterian preacher Robert Jefferson Breckinridge. Princeton University 1868–71 (mathematics and science), then a surprise turn to theology; Princeton Seminary 1873–76; studied in Leipzig under Luthardt and Delitzsch. Married Annie Pierce Kinkead in August 1876; a fierce thunderstorm in Germany so shattered her that she remained a functional invalid until her death in 1915, cared for by Warfield; no children. Assistant pastor of First Presbyterian Church, Baltimore; taught at Western Theological Seminary; ordained April 26, 1879. 1881 article with A. A. Hodge on inspiration; leading defender of verbal plenary inspiration and inerrancy; influence seen in the Chicago Statement on Biblical Inerrancy. Appointed to the Charles Hodge Chair in 1887. Westminster Confession Calvinist; critic of revivalist perfectionism; cessationist (Counterfeit Miracles, 1918). Open to evolution as compatible with Scripture (Livingstone & Noll; disputed by Zaspel). Opposed racial segregation, calling it a 'wicked caste system'. Buried in Princeton Cemetery beside Annie. J. Gresham Machen described him as the greatest man he had ever met (Machen's Wikipedia article).",
+    "adult_story": "Benjamin Breckinridge Warfield was born in 1851 near Lexington, Kentucky, into a wealthy family with deep Presbyterian roots. He studied mathematics and science at Princeton, then surprised even close friends by turning to theology. After Princeton Seminary, he was ordained in 1879, and in 1887 he returned to the seminary to teach theology, remaining there until his death in 1921.\n\nWarfield became the foremost defender of the Bible's inspiration in his day. He argued that the Holy Spirit so guided the human writers that Scripture is truly God's word, without erasing their own minds and styles. That view still shapes evangelical teaching, including the Chicago Statement on Biblical Inerrancy. Holding to the Westminster Confession, he insisted that salvation is wholly God's gracious work in Christ, received by faith and never earned. He also denounced racial segregation as a \"wicked caste system.\" His younger colleague [[J. Gresham Machen|j-gresham-machen]] called him the greatest man he had ever met.\n\nSoon after their wedding in 1876, Warfield and his wife, Annie, were caught in a fierce thunderstorm in Germany. The experience so shattered her that she never fully recovered. For nearly forty years, until her death in 1915, he cared for her at home, fitting his teaching and writing around her needs. The theologian of sovereign grace showed that grace in quiet, faithful love.",
+    "family_story": "B. B. Warfield grew up in Kentucky and became a teacher at Princeton Seminary, where he trained future pastors for more than thirty years. He loved the Bible and wrote many books showing that it is truly God's Word. He taught that no one can earn their way to God: salvation is a free gift, received by trusting in Jesus.\n\nSoon after Warfield married, he and his wife, Annie, were caught in a terrible storm. Annie was so shaken that she was never well again. For almost forty years he lovingly looked after her at home while he kept teaching and writing. In caring for her, he showed the same kindness God had shown him.",
+    "image": {
+      "file": "b-b-warfield.jpg",
+      "prompt_used": "Portrait of B. B. Warfield (1851–1921), American Presbyterian theologian at Princeton Seminary, elderly man in his sixties, short swept-back grey hair, full white moustache and beard, three-quarter view facing right, dark academic gown over white clerical collar, calm scholarly expression",
+      "prompt_image_source": "https://commons.wikimedia.org/wiki/File:Benjamin_Breckinridge_Warfield.jpg — public domain (Commons tag PD-Japan-oldphoto; photograph taken during Warfield's lifetime, before 1921), scanned from a Japanese translation of Heslam's book on Abraham Kuyper",
+      "caption": "AI-generated image — no copyright claimed",
+      "redistribution_safe": false,
+      "redistribution_note": "Commons file is tagged PD-Japan-oldphoto although it is an American photograph, with no photographer or original publication recorded — provenance too weak to confirm as an unambiguous public-domain source."
+    },
+    "memorials": [
+      {
+        "type": "gravestone",
+        "name": "Grave of B. B. Warfield",
+        "address": "Princeton Cemetery, 29 Greenview Ave, Princeton, NJ 08542, USA",
+        "lat": 40.355,
+        "lng": -74.66
+      },
+      {
+        "type": "church",
+        "name": "First Presbyterian Church, Baltimore — where Warfield served as assistant pastor",
+        "address": "210 W Madison St, Baltimore, MD 21201, USA",
+        "lat": 39.2987,
+        "lng": -76.6187
+      },
+      {
+        "type": "archive",
+        "name": "Papers of B. B. Warfield — Princeton Theological Seminary (Benjamin Breckinridge Warfield Manuscript Collection)",
+        "address": "Wright Library, Princeton Theological Seminary, 25 Library Place, Princeton, NJ 08540, USA",
+        "lat": 40.3488,
+        "lng": -74.6614,
+        "open_to_public": false
+      }
+    ],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
   }
 ]
