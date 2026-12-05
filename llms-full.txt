@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-12-01. 201 people.
+Generated 2026-12-04. 202 people.
 
 ---
 
@@ -2290,6 +2290,21 @@ His great work was his Exposition of the Old and New Testaments — a commentary
 His approach has endured for three centuries: Scripture speaks to the heart, not merely the intellect; every part of the Bible speaks of Christ; and the aim of Bible study is not to master the text but to be mastered by it. He wrote as a pastor who loved the souls before him.
 
 The discovery that drove his life was simple: the grace of God in Christ is the beginning and end of all Scripture.
+
+---
+
+## Mehdi Dibaj (c. 1935–1994)
+
+URL: https://livesoffaith.org/person.html?id=mehdi-dibaj
+Wikipedia: https://en.wikipedia.org/wiki/Mehdi_Dibaj
+Nationality: Iranian · Tradition: Assemblies of God / Pentecostal · Region: Asia · Era: 20th Century
+Topics: martyrdom, persecution, suffering, courage, faithfulness, conversion, evangelism
+
+Mehdi Dibaj was born in Iran around 1935 and raised a Muslim. As a young man he came to faith in Christ, joining first a Presbyterian church and later the Iranian Assemblies of God, where he served as an evangelist. At his trial he explained that for many years he had no religion until, after searching and studying, he believed in the Lord Jesus Christ "in order to receive eternal life."
+
+He is remembered as a convert from Islam who would not deny his Lord. Arrested in 1983, he was held without trial in Sari for nearly ten years, tortured, and kept for two years in solitary confinement in a tiny unlit cell. On 3 December 1993 an Islamic court tried him for apostasy, and that month he was sentenced to death. His written defence called himself "a sinner who believes Jesus has died for my sins on the cross," made righteous by Christ's resurrection. The British journalist Bernard Levin printed it in The Times in place of his own column.
+
+After a worldwide outcry led by his friend Haik Hovsepian Mehr, Dibaj was freed in January 1994, though the death sentence was never lifted. On 24 June 1994 Dibaj himself was abducted, and on 5 July his body was found in a Tehran park. He had already told the court he was ready "to give my life for the sake of Jesus my Lord."
 
 ---
 

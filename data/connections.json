@@ -740,5 +740,12 @@
     "label": "deeply influenced his younger Princeton colleague",
     "type": "influence",
     "mutual": false
+  },
+  {
+    "from": "haik-hovsepian-mehr",
+    "to": "mehdi-dibaj",
+    "label": "led the worldwide campaign that freed his friend",
+    "type": "collaboration",
+    "mutual": false
   }
 ]

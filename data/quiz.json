@@ -3536,5 +3536,23 @@
     "answer": "One barring Muslims and converts from Islam from churches",
     "person_id": "haik-hovsepian-mehr",
     "difficulty": 5
+  },
+  {
+    "question": "What charge was Iranian pastor Mehdi Dibaj sentenced to death for in 1993?",
+    "answer": "Apostasy (leaving Islam)",
+    "person_id": "mehdi-dibaj",
+    "difficulty": 5
+  },
+  {
+    "question": "In which Iranian town was Mehdi Dibaj imprisoned for nearly ten years?",
+    "answer": "Sari",
+    "person_id": "mehdi-dibaj",
+    "difficulty": 5
+  },
+  {
+    "question": "Which British journalist printed Mehdi Dibaj's courtroom defence in The Times in place of his own column?",
+    "answer": "Bernard Levin",
+    "person_id": "mehdi-dibaj",
+    "difficulty": 5
   }
 ]
