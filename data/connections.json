@@ -747,5 +747,12 @@
     "label": "led the worldwide campaign that freed his friend",
     "type": "collaboration",
     "mutual": false
+  },
+  {
+    "from": "clarence-jones",
+    "to": "jim-elliot",
+    "label": "announced over HCJB the disappearance of",
+    "type": "milieu",
+    "mutual": false
   }
 ]

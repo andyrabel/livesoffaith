@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-12-04. 202 people.
+Generated 2026-12-06. 203 people.
 
 ---
 
@@ -648,6 +648,21 @@ Charles 'Chuck' Colson was born in 1931 in Boston, Massachusetts, and rose to be
 When the Watergate scandal broke, Colson was named among the 'Watergate Seven' and faced prosecution. Shortly before he was due to appear in court, a friend gave him a copy of C.S. Lewis's Mere Christianity. Reading it, Colson broke down and gave his life to Christ. In June 1974 he pleaded guilty to obstruction of justice and served seven months in federal prison. His conversion was so unexpected that commentators later remarked it was proof Watergate had really happened — no one, they said, could have invented a story in which even Colson turned to Christ.
 
 After his release, Colson founded Prison Fellowship in 1976, and it grew into the world's largest ministry to prisoners and their families. He spent the rest of his life writing, broadcasting, and advocating for those the world had written off — the same grace that had reached him in disgrace, offered freely to men and women in cells much like the one he had occupied. Colson was always careful to say that nothing he built afterward had earned his forgiveness; it had only followed it.
+
+---
+
+## Clarence W. Jones (dates unknown)
+
+URL: https://livesoffaith.org/person.html?id=clarence-jones
+Wikipedia: https://en.wikipedia.org/wiki/HCJB
+Nationality: American · Tradition: Interdenominational evangelical · Region: Latin America · Era: 20th Century
+Topics: missions, evangelism, gospel, faith, perseverance
+
+Clarence Wesley Jones was the son of a Salvation Army minister and a musician by training. After graduating from Moody Bible Institute he joined the founding staff of evangelist Paul Rader's Chicago Gospel Tabernacle, leading music, working with young people and overseeing Rader's weekly radio broadcast. Seeing how radio carried the gospel into homes no preacher could enter, he became convinced it could do the same on the mission field.
+
+In 1928 he spent seven weeks touring Venezuela, Colombia, Panama and Cuba for a station site, but no government would grant a permit. Back in Chicago, Christian and Missionary Alliance missionaries home from Ecuador, among them Reuben Larson, urged him to try Ecuador, and in August 1930 its Congress granted him a licence. On Christmas Day 1931, from the living room of his and his wife Katherine's home in Quito, HCJB went on air for thirty minutes on a 200-watt transmitter, when perhaps six radios in the country could receive it. It was the world's first Christian missionary radio station.
+
+Its call letters were a confession: Heralding Christ Jesus' Blessings. In January 1956 it was Jones who announced over HCJB that Jim Elliot and four fellow missionaries were missing, and who then broadcast an address on their deaths titled "Ready to Be Offered", Paul's words in 2 Timothy 4:6. The station never pointed to the man at the microphone, but to the Saviour whose blessings are freely given and received by faith.
 
 ---
 

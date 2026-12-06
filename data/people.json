@@ -16517,5 +16517,65 @@
       "reviewed_by": "",
       "reviewed_date": ""
     }
+  },
+  {
+    "id": "clarence-jones",
+    "name": "Clarence W. Jones",
+    "born": null,
+    "died": null,
+    "died_unknown": true,
+    "last_known_alive": 1956,
+    "significant_dates": [
+      {
+        "date": "1928",
+        "event": "missionary travel",
+        "details": "Spent seven weeks in Venezuela, Colombia, Panama and Cuba seeking a radio station site."
+      },
+      {
+        "date": "Mar 9, 1931",
+        "event": "founded",
+        "details": "Incorporated the World Radio Missionary Fellowship and became its first president."
+      },
+      {
+        "date": "Dec 25, 1931",
+        "event": "founded",
+        "details": "HCJB's first broadcast from Quito, Ecuador, the world's first missionary radio station."
+      }
+    ],
+    "nationality": "American",
+    "era": "20th Century",
+    "region": "Latin America",
+    "tradition": "Interdenominational evangelical",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "missions",
+      "evangelism",
+      "gospel",
+      "faith",
+      "perseverance"
+    ],
+    "hymns": [],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/HCJB",
+    "source_label": "Wikipedia (HCJB)",
+    "source_summary": "Clarence Wesley Jones, a musician, Moody Bible Institute graduate and son of a Salvation Army minister, worked under Paul Rader at the Chicago Gospel Tabernacle, overseeing its radio ministry. After a fruitless 1928 search for a station site in Venezuela, Colombia, Panama and Cuba, he was pointed to Ecuador by C&MA missionaries including Reuben Larson; Ecuador's Congress granted him a 25-year contract on August 15, 1930. He incorporated the World Radio Missionary Fellowship on March 9, 1931 as its first president, and HCJB ('Heralding Christ Jesus' Blessings'), the world's first Christian missionary radio station, first broadcast on Christmas Day 1931 from the Joneses' living room in Quito. SOURCES: Jones has no Wikipedia article of his own (his name redirects to HCJB); the facts above come from Wikipedia's HCJB and World Radio Missionary Fellowship articles. Andrew approved (2026-12-06) supplementing with Wheaton College Archives sources: the 'From the Vault' blog (Oct 1, 2022) for his wife Katherine and his papers (Collection 349), and the 'To Carry the Light Further' exhibit items obj_0083/obj_0087 for his January 9 and January 21, 1956 HCJB broadcasts on the five missionaries killed in Ecuador. Birth and death dates are commonly given as 1900-1986 but could not be confirmed from a readable source (the Wheaton finding aid and SNAC record block automated access), so they are left blank; last_known_alive is set from the 1956 broadcasts.",
+    "adult_story": "Clarence Wesley Jones was the son of a Salvation Army minister and a musician by training. After graduating from Moody Bible Institute he joined the founding staff of evangelist Paul Rader's Chicago Gospel Tabernacle, leading music, working with young people and overseeing Rader's weekly radio broadcast. Seeing how radio carried the gospel into homes no preacher could enter, he became convinced it could do the same on the mission field.\n\nIn 1928 he spent seven weeks touring Venezuela, Colombia, Panama and Cuba for a station site, but no government would grant a permit. Back in Chicago, Christian and Missionary Alliance missionaries home from Ecuador, among them Reuben Larson, urged him to try Ecuador, and in August 1930 its Congress granted him a licence. On Christmas Day 1931, from the living room of his and his wife Katherine's home in Quito, HCJB went on air for thirty minutes on a 200-watt transmitter, when perhaps six radios in the country could receive it. It was the world's first Christian missionary radio station.\n\nIts call letters were a confession: Heralding Christ Jesus' Blessings. In January 1956 it was Jones who announced over HCJB that [[Jim Elliot|jim-elliot]] and four fellow missionaries were missing, and who then broadcast an address on their deaths titled \"Ready to Be Offered\", Paul's words in 2 Timothy 4:6. The station never pointed to the man at the microphone, but to the Saviour whose blessings are freely given and received by faith.",
+    "family_story": "Clarence Jones was a musician who helped run a church radio programme in Chicago. He saw how radio could carry the good news about Jesus into people's homes, and he wanted to do the same in South America.\n\nFor years no country would let him build a station. At last Ecuador said yes. On Christmas Day 1931, he and his friends broadcast from his living room in Quito, even though only about six radios in the whole country could hear it.\n\nThey named the station HCJB: Heralding Christ Jesus' Blessings. It was the first missionary radio station in the world, and it went on telling people that Jesus saves all who trust him.",
+    "image": null,
+    "memorials": [
+      {
+        "type": "archive",
+        "name": "Papers of Clarence W. Jones — Wheaton College Archives & Special Collections (Billy Graham Center Archives, Collection 349)",
+        "address": "501 College Ave, Wheaton, IL 60187, USA",
+        "lat": 41.8661,
+        "lng": -88.1067,
+        "open_to_public": false
+      }
+    ],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
   }
 ]

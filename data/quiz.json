@@ -3554,5 +3554,23 @@
     "answer": "Bernard Levin",
     "person_id": "mehdi-dibaj",
     "difficulty": 5
+  },
+  {
+    "question": "What do the call letters of the missionary radio station HCJB stand for?",
+    "answer": "Heralding Christ Jesus' Blessings",
+    "person_id": "clarence-jones",
+    "difficulty": 5
+  },
+  {
+    "question": "In which city did Clarence Jones help launch HCJB, the world's first Christian missionary radio station?",
+    "answer": "Quito, Ecuador",
+    "person_id": "clarence-jones",
+    "difficulty": 5
+  },
+  {
+    "question": "On what day of the year did HCJB make its first broadcast in 1931?",
+    "answer": "Christmas Day",
+    "person_id": "clarence-jones",
+    "difficulty": 5
   }
 ]
