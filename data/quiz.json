@@ -3572,5 +3572,23 @@
     "answer": "Christmas Day",
     "person_id": "clarence-jones",
     "difficulty": 5
+  },
+  {
+    "question": "Which Les Sillars book tells the story of Radha Manickam's survival under the Khmer Rouge?",
+    "answer": "Intended for Evil",
+    "person_id": "radha-manickam",
+    "difficulty": 5
+  },
+  {
+    "question": "Through what free classes at a Phnom Penh church did Radha Manickam come to faith in Christ?",
+    "answer": "English classes",
+    "person_id": "radha-manickam",
+    "difficulty": 5
+  },
+  {
+    "question": "In which country did Radha Manickam survive the Khmer Rouge's killing fields?",
+    "answer": "Cambodia",
+    "person_id": "radha-manickam",
+    "difficulty": 5
   }
 ]

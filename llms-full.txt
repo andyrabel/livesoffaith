@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-12-06. 203 people.
+Generated 2026-12-07. 204 people.
 
 ---
 
@@ -2528,6 +2528,21 @@ R.C. Sproul was born in 1939 in Pittsburgh, Pennsylvania. As a student at Westmi
 After theological study, including under G.C. Berkouwer in the Netherlands, Sproul devoted himself to teaching ordinary Christians the doctrines that had gripped him: the holiness and sovereignty of God, the authority of Scripture, and justification by faith alone. In 1971 he founded a small study centre in rural Pennsylvania that grew into Ligonier Ministries, reaching a global audience through books, radio, and recorded teaching. His best-known book, The Holiness of God (1985), retold his own realization that a right view of who God is exposes exactly how little any person could ever deserve God's favour.
 
 In 1978 Sproul helped draft the Chicago Statement on Biblical Inerrancy, defending the trustworthiness of Scripture as the foundation for knowing Christ rightly at all. Until his death in 2017, he insisted that sinners are not saved by their own goodness, however sincere, but by grace alone, through faith alone, in Christ alone — the same conviction that had taken hold of him as a young student decades before.
+
+---
+
+## Radha Manickam (b. c. 1953)
+
+URL: https://livesoffaith.org/person.html?id=radha-manickam
+Wikipedia: https://www.missionsdoor.org/sowing-in-cambodias-killing-fields/
+Nationality: Cambodian-American · Tradition: Evangelical (Christian and Missionary Alliance) · Region: Asia · Era: 20th Century
+Topics: suffering, persecution, perseverance, providence, faithfulness, conversion
+
+Radha Manickam was born around 1953 in Phnom Penh, Cambodia, the eldest son of a family of Indian descent. In 1973 he began attending free English classes at a church in the city, and there he received Christ. After his baptism his father put him out of the house for a time.
+
+Two years later the Khmer Rouge seized Phnom Penh. Radha was driven into forced labour, made to dig graves on rice-and-water soup, and kept his faith hidden; most of his eight brothers and sisters died. The regime forced its prisoners into arranged marriages, and Radha begged the Lord not to be unequally yoked with an unbeliever. The woman who at last accepted him, Samen, was a leading pastor's daughter. After Vietnam drove out Pol Pot, the couple fled through the jungle to the Thai border, Samen seven months pregnant, and later settled in America, where Radha pastored Cambodian churches.
+
+In 1989 he returned to Phnom Penh to press the government to recognise the country's Christians: "We are not Muslims or Buddhists. We are Cambodian Christians." Les Sillars's biography of him takes its title from Joseph's words in Genesis 50:20 — what others intended for evil, God intended for good. Radha's testimony points not to his own endurance but to the unchanging God who saves and keeps by grace: "God is a God we can trust, depend on and lean on. And He never changes!"
 
 ---
 
