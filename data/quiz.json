@@ -3590,5 +3590,23 @@
     "answer": "Cambodia",
     "person_id": "radha-manickam",
     "difficulty": 5
+  },
+  {
+    "question": "What autobiography did Haralan Popov write about his years in Bulgarian communist prisons?",
+    "answer": "Tortured for His Faith",
+    "person_id": "haralan-popov",
+    "difficulty": 5
+  },
+  {
+    "question": "Roughly how many years did Bulgarian pastor Haralan Popov spend in communist prisons?",
+    "answer": "Thirteen (13 years and two months)",
+    "person_id": "haralan-popov",
+    "difficulty": 5
+  },
+  {
+    "question": "What ministry did Haralan Popov found in 1972 to bring Bibles and relief to people in oppressive countries?",
+    "answer": "Evangelism to Communist Lands (now Door of Hope International)",
+    "person_id": "haralan-popov",
+    "difficulty": 5
   }
 ]

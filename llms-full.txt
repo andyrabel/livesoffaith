@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-12-07. 204 people.
+Generated 2026-12-07. 205 people.
 
 ---
 
@@ -1218,6 +1218,21 @@ Haik Hovsepian Mehr was born in Tehran on 6 January 1945 into an Armenian Aposto
 He is remembered as a preacher, evangelist, apologist and musician who would not close the church's doors. In 1993, when church leaders were pressed to sign a declaration barring Muslims and converts from Islam from their congregations, he was one of only two who refused, and he defied government directives restricting worship, declaring his churches open to all. His stand flowed from the gospel itself: salvation belongs to no nation or birthright, but is God's free gift to everyone who believes in Christ.
 
 When his friend and fellow pastor Mehdi Dibaj was sentenced to death for leaving Islam, Hovsepian campaigned for him before the world, and Dibaj was freed on 16 January 1994. Three days later Hovsepian vanished in Tehran; on 30 January his family was told he was dead. He is generally believed to have been killed by the state for his faith. Like Paul, he did not count his life dear, if only he might testify to the gospel of the grace of God (Acts 20:24).
+
+---
+
+## Haralan Popov (1907–1988)
+
+URL: https://livesoffaith.org/person.html?id=haralan-popov
+Wikipedia: https://en.wikipedia.org/wiki/Haralan_Popov
+Nationality: Bulgarian · Tradition: Pentecostal · Region: Europe · Era: 20th Century
+Topics: persecution, suffering, perseverance, faithfulness, missions, conversion
+
+Haralan Popov was born on 7 March 1907 in the Bulgarian village of Krasno Gradishte. An atheist in his youth, he came to faith in Christ as a teenager, and in 1929 he was accepted as a pastor in the Bulgarian Pentecostal Church. He later studied at a Bible school in London, married a Swedish woman, Ruth, and returned to Bulgaria before the Second World War.
+
+He is remembered as one of the pastors who suffered under Bulgaria's communist government. In 1948 he was arrested in Sofia and charged with spying against the state. After eight months he and other arrested ministers were driven to a cruel, forced confession, and Popov was sentenced to fifteen years. He served thirteen years and two months before his release on 25 September 1961, and a year later he joined his family in Sweden. His autobiography, Tortured for His Faith, records what he endured.
+
+After moving to the United States in 1970, he founded Evangelism to Communist Lands in 1972, now Door of Hope International, to carry Bibles and relief to people living under oppression, as he once had. In October 1988, during glasnost, he was allowed back to the church he had pastored in Bulgaria for the first time in 26 years. He died the following month. His life bore witness that the word of God is not chained: prison could not take from him the salvation Christ had freely given.
 
 ---
 
