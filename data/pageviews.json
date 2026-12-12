@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T15:00:14+00:00",
+  "generated_at": "2026-12-12T15:00:06+00:00",
   "views": {
     "philip-bliss": 28,
-    "tiyo-soga": 21,
+    "tiyo-soga": 24,
     "rudolf-bosshardt": 20,
     "billy-sunday": 19,
     "bill-bright": 17,
@@ -37,6 +37,7 @@
     "rosetta-sherwood-hall": 10,
     "augustus-toplady": 9,
     "john-bunyan": 9,
+    "samuel-ajayi-crowther": 9,
     "thomas-watson": 9,
     "william-wilberforce": 9,
     "fanny-crosby": 8,
@@ -48,7 +49,6 @@
     "james-montgomery": 7,
     "john-stam": 7,
     "patrick-johnstone": 7,
-    "samuel-ajayi-crowther": 7,
     "alexander-cruden": 6,
     "john-nelson-darby": 6,
     "lord-shaftesbury": 6,
@@ -128,7 +128,7 @@
     "wang-ming-dao": 1
   },
   "hymn_views": {
-    "draw-me-nearer": 47,
+    "draw-me-nearer": 48,
     "there-is-a-green-hill-far-away": 41,
     "oh-lord-youre-beautiful": 35,
     "redeemed": 32,
