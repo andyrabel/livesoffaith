@@ -800,7 +800,8 @@
     "question": "Who wrote the hymn \"Rock of Ages\"?",
     "answer": "Augustus Toplady",
     "person_id": "augustus-toplady",
-    "difficulty": 5
+    "difficulty": 5,
+    "hymn_id": "rock-of-ages"
   },
   {
     "question": "Who wrote the hymn \"Glorious Things of Thee Are Spoken\"?",
@@ -813,7 +814,8 @@
     "question": "Who wrote the hymn \"How Sweet the Name of Jesus Sounds\"?",
     "answer": "John Newton",
     "person_id": "john-newton",
-    "difficulty": 3
+    "difficulty": 3,
+    "hymn_id": "how-sweet-the-name-of-jesus-sounds"
   },
   {
     "question": "Who wrote the hymn \"Great God of Wonders\"?",
@@ -1065,7 +1067,8 @@
     "question": "Who wrote the hymn \"I Will Sing of My Redeemer\"?",
     "answer": "Philip Bliss",
     "person_id": "philip-bliss",
-    "difficulty": 5
+    "difficulty": 5,
+    "hymn_id": "i-will-sing-of-my-redeemer"
   },
   {
     "question": "Who wrote the hymn \"Jesus Loves Even Me\"?",
@@ -1077,7 +1080,8 @@
     "question": "Who wrote the hymn \"I Heard the Voice of Jesus Say\"?",
     "answer": "Horatius Bonar",
     "person_id": "horatius-bonar",
-    "difficulty": 3
+    "difficulty": 3,
+    "hymn_id": "i-heard-the-voice-of-jesus-say"
   },
   {
     "question": "Who wrote the hymn \"I Was a Wandering Sheep\"?",
@@ -1203,10 +1207,11 @@
     "difficulty": 5
   },
   {
-    "question": "Who wrote the hymn \"There Is a Redeemer\"?",
-    "answer": "Keith Green",
+    "question": "Who wrote the song \"There Is a Redeemer,\" to which her husband Keith Green added the final verse?",
+    "answer": "Melody Green",
     "person_id": "keith-green",
-    "difficulty": 3
+    "difficulty": 3,
+    "hymn_id": "there-is-a-redeemer"
   },
   {
     "question": "Who wrote the hymn \"Your Love Broke Through\"?",
@@ -1281,7 +1286,8 @@
     "question": "Who wrote the hymn \"Nothing But the Blood of Jesus\"?",
     "answer": "Robert Lowry",
     "person_id": "robert-lowry",
-    "difficulty": 5
+    "difficulty": 5,
+    "hymn_id": "nothing-but-the-blood-of-jesus"
   },
   {
     "question": "Who wrote the hymn \"Christ Arose! (Low in the Grave He Lay)\"?",
@@ -1321,13 +1327,15 @@
     "question": "Who wrote the hymn \"Take Your Burden to the Lord and Leave It There\"?",
     "answer": "Charles Albert Tindley",
     "person_id": "charles-albert-tindley",
-    "difficulty": 5
+    "difficulty": 5,
+    "hymn_id": "take-your-burden-to-the-lord"
   },
   {
     "question": "Who wrote the hymn \"What Are They Doing in Heaven?\"?",
     "answer": "Charles Albert Tindley",
     "person_id": "charles-albert-tindley",
-    "difficulty": 5
+    "difficulty": 5,
+    "hymn_id": "what-are-they-doing-in-heaven"
   },
   {
     "question": "Who wrote the hymn \"Move On Up a Little Higher\"?",
@@ -3354,7 +3362,8 @@
     "question": "Lu Xiaomin's best-known hymn is a dawn prayer for her nation. What is it called?",
     "answer": "Five O'Clock in the Morning in China",
     "person_id": "lu-xiaomin",
-    "difficulty": 5
+    "difficulty": 5,
+    "hymn_id": "five-oclock-in-the-morning-in-china"
   },
   {
     "question": "In which Lebanese port city was missionary Bonnie Witherall serving at a prenatal clinic when she was killed in 2002?",

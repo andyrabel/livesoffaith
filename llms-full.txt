@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-12-26. 212 people.
+Generated 2026-12-27. 212 people.
 
 ---
 
@@ -622,7 +622,7 @@ URL: https://livesoffaith.org/person.html?id=charles-wesley
 Wikipedia: https://en.wikipedia.org/wiki/Charles_Wesley
 Nationality: English · Tradition: Methodist · Region: UK/Ireland · Era: 18th Century
 Topics: grace, conversion, praise, worship, gospel
-Hymns: Love Divine, All Loves Excelling, Christ the Lord Is Risen Today, Amazing Love (And Can It Be), Come, Thou Long-Expected Jesus, Hark, the Herald Angels Sing, Oh, for a Thousand Tongues to Sing, Rejoice, the Lord Is King
+Hymns: Love Divine, All Loves Excelling, Christ the Lord Is Risen Today, Amazing Love (And Can It Be), Come, Thou Long-Expected Jesus, Hark, the Herald Angels Sing, Oh, for a Thousand Tongues to Sing, Rejoice, the Lord Is King, Soldiers of Christ, Arise, Jesus, Lover of My Soul
 
 Charles Wesley was born in Epworth, Lincolnshire in 1707, the eighteenth of nineteen children. At Oxford he co-founded the Holy Club with his brother John — disciplined and earnest, but not yet living faith.
 
@@ -2330,7 +2330,7 @@ URL: https://livesoffaith.org/person.html?id=martin-luther
 Wikipedia: https://en.wikipedia.org/wiki/Martin_Luther
 Nationality: German · Tradition: Lutheran · Region: Europe · Era: Reformation
 Topics: Reformation, grace, Scripture, faith, suffering, gospel
-Hymns: A Mighty Fortress Is Our God
+Hymns: A Mighty Fortress Is Our God, From Heaven Above to Earth I Come
 Note: Luther’s later writings, especially On the Jews and Their Lies (1543), contain virulent antisemitic rhetoric that has no biblical warrant and has caused immense historical harm. These writings stand in stark contradiction to his theology of grace and represent a serious moral failure. They are condemned by Lutheran churches worldwide. His central theological contributions — sola fide, sola gratia, sola scriptura — remain foundational to Protestant Christianity.
 
 Martin Luther was born in 1483 in Eisleben, Saxony, the son of a copper miner who sent him to study law. During a violent thunderstorm in 1505, fearing sudden death, Luther vowed to become a monk. He entered an Augustinian monastery and pursued holiness with terrifying intensity — yet found only despair. However exhaustive his penance, he could not silence the voice that told him God was against him.
@@ -3409,7 +3409,7 @@ His faith was not incidental to his political work — it was its source. His li
 
 # Hymn Stories
 
-The documented history behind 83 individual hymns — who wrote them, when, and the Scripture that shaped them.
+The documented history behind 96 individual hymns — who wrote them, when, and the Scripture that shaped them.
 
 ---
 
@@ -3589,6 +3589,22 @@ Crosby wrote more than 8,000 hymn texts across her long life, many for the expre
 
 ---
 
+## Brightest and Best (1811)
+
+URL: https://livesoffaith.org/hymn.html?id=brightest-and-best
+Writer: Reginald Heber (https://livesoffaith.org/person.html?id=reginald-heber)
+Scripture basis: Matthew 2:1-12
+Wikipedia: https://en.wikipedia.org/wiki/Brightest_and_Best
+Topics: worship, praise, grace
+
+Reginald Heber was a young country rector when "Brightest and Best of the Sons of the Morning" appeared in the Christian Observer in November 1811. He wrote it for Epiphany, the feast that remembers the wise men's journey to Christ. After his death his widow included it in the collection of his hymns published in 1827.
+
+Not everyone liked the opening. "Son of the morning" is also a title given to Lucifer in Isaiah 14, so some later editors changed "sons" to "stars." In America a version with an added first verse, by an unknown writer, passed into the shape-note songbooks, and the Kentucky folk singer Jean Ritchie remembered her grandmother singing it quietly by the fire on Twelfth Night.
+
+Heber leads the singer to a manger where the child asleep among the animals is "Maker and Monarch and Saviour of all." Then he asks what we could possibly give him. Should it be the wise men's gold and spices, or gems from the sea? His answer is that such gifts cannot buy God's favour: "Vainly we offer each ample oblation, vainly with gifts would his favour secure." What pleases God is a heart that adores his Son, and "the prayers of the poor." The King in the manger came to give salvation, not to sell it.
+
+---
+
 ## By Gracious Powers (December 1944)
 
 URL: https://livesoffaith.org/hymn.html?id=by-gracious-powers
@@ -3685,6 +3701,24 @@ Crosby wrote more than 8,000 hymns despite total blindness, always crediting her
 
 ---
 
+## Five O'Clock in the Morning in China (Early 1990s)
+
+URL: https://livesoffaith.org/hymn.html?id=five-oclock-in-the-morning-in-china
+Writer: Lu Xiaomin 吕小敏 (https://livesoffaith.org/person.html?id=lu-xiaomin)
+Scripture basis: 1 Timothy 2:1-2 (thematic)
+Wikipedia: https://en.wikipedia.org/wiki/Lu_Xiaomin
+Topics: prayer, revival, faithfulness
+
+Lu Xiaomin 吕小敏 is a Chinese farmer's daughter with no formal training in music. She began writing hymns in 1990, soon after coming to faith in Christ, and "Five O'Clock in the Morning in China" followed in the early 1990s. According to a report of her own testimony, it came to her while she was praying.
+
+The scene is drawn from life. In China's house churches many believers have met to pray before dawn, and Lu has kept the same habit for more than thirty years. At five each morning she kneels, sings, reads Scripture and prays. The hymn imagines the sound of such prayers rising across the country, over lakes and mountains, bringing revival and peace and softening cold hearts.
+
+The Canaan Hymns, as her songs are called, spread through the house churches by cassette tape and travelling preachers. Lu herself was held in detention for 67 days in 1992. Yet this hymn is not a protest. It asks for God's blessing on the nation.
+
+Its hope is not in early rising, as though disciplined prayer could earn God's favour. Christians may come to the Father at any hour because Christ has opened the way by his death and resurrection. They pray because he is gracious, and because only he can change a heart.
+
+---
+
 ## From Greenland's Icy Mountains (1819)
 
 URL: https://livesoffaith.org/hymn.html?id=from-greenlands-icy-mountains
@@ -3698,6 +3732,22 @@ In 1819 a royal letter authorised collections in English churches for the Societ
 Its plea is the Great Commission: "Salvation! O salvation! The joyful sound proclaim, till each remotest nation has learnt Messiah's name." It ends looking to the return of "the Lamb for sinners slain, Redeemer, King, Creator." The gospel it sends out is not human merit but Christ's sacrifice.
 
 The hymn was widely sung until the later twentieth century, but its second verse ("every prospect pleases, and only man is vile"; "the heathen in his blindness bows down to wood and stone") is now often judged patronising. Gandhi objected to it publicly in Calcutta in 1925, and many hymnals have dropped it. Heber himself did not stay at home: four years later he sailed for India, and died there in 1826.
+
+---
+
+## From Heaven Above to Earth I Come (1534/1535)
+
+URL: https://livesoffaith.org/hymn.html?id=from-heaven-above-to-earth-i-come
+Writer: Martin Luther (https://livesoffaith.org/person.html?id=martin-luther)
+Scripture basis: Luke 2:8-18
+Wikipedia: https://en.wikipedia.org/wiki/Vom_Himmel_hoch,_da_komm_ich_her
+Topics: worship, children, gospel
+
+Martin Luther's Christmas hymn "Vom Himmel hoch, da komm ich her" was printed in 1535 under the heading "A children's song on the Nativity of Christ." It is usually dated to 1534. A tradition that he wrote it for his own family's Christmas is not confirmed by sources from the time, though he probably did have some kind of acted scene in mind.
+
+The fifteen short verses retell Luke 2. In the first five an angel brings good news to the shepherds; then the singers follow them to the manger to welcome the child. Luther first borrowed the tune of a popular secular song. In 1539 the hymn received the melody still used today, probably his own. Johann Sebastian Bach later used that melody three times in his Christmas Oratorio. The best-known English version is Catherine Winkworth's, published in 1855.
+
+Luther gave children the heart of the gospel. The angel does not bring instructions for reaching God; he announces that God has come to us, as a Saviour who will free his people from their sins. The right response is to receive him. In Winkworth's words, "Ah, dearest Jesus, holy Child, make thee a bed, soft, undefiled, within my heart."
 
 ---
 
@@ -3845,6 +3895,24 @@ Heber wrote when the Church of England still frowned on hymns other than metrica
 
 ---
 
+## How Sweet the Name of Jesus Sounds (1779)
+
+URL: https://livesoffaith.org/hymn.html?id=how-sweet-the-name-of-jesus-sounds
+Writer: John Newton (https://livesoffaith.org/person.html?id=john-newton)
+Scripture basis: Song of Solomon 1:3
+Wikipedia: https://en.wikipedia.org/wiki/How_sweet_the_name_of_Jesus_sounds
+Topics: worship, praise, grace
+
+John Newton published this hymn in Olney Hymns in 1779, with the heading "The name of Jesus." He placed it among the hymns on particular Bible passages, under Song of Solomon 1:3: "thy name is as ointment poured forth."
+
+The idea had been with him for years. His diary records that he preached on that verse at Olney on Sunday 3 March 1765, to "large congregations." In his sermon notes he explained that the name of Christ includes everything revealed about him: who he is, what he has done, his love and his power. To someone taught by God's Spirit, he wrote, its very sound is "sweeter than music to the ears."
+
+The hymn follows that thought. Like a healing ointment, the name of Jesus soothes sorrow and heals wounds. Newton then heaps up titles: Shepherd, Husband, Friend, Prophet, Priest and King. A verse that is often left out explains how a sinner can pray at all: it is through Jesus that such prayers are accepted.
+
+Newton, once a slave trader, never treated that welcome as something he deserved. He admits that even his praise falls short: "Weak is the effort of my heart, and cold my warmest thought." His confidence is in the Saviour, whose name he hopes will refresh his soul in death.
+
+---
+
 ## I Bind Unto Myself Today (St Patrick's Breastplate) (1889)
 
 URL: https://livesoffaith.org/hymn.html?id=i-bind-unto-myself-today
@@ -3858,6 +3926,24 @@ Cecil Frances Alexander wrote "I Bind Unto Myself Today," commonly known as "St 
 Alexander's version keeps the ancient prayer's structure: an invocation of the Trinity, a recitation of Christ's incarnation, baptism, crucifixion, burial, resurrection, and ascension as the ground of the singer's faith, and a plea for Christ's protection — "Christ with me, Christ before me, Christ behind me... Christ in the heart of every man who thinks of me." Rather than asking for protection through charms or private merit, the hymn roots all safety in the historic facts of Christ's saving work and in the Trinity's presence with the believer.
 
 Set to music by Charles Villiers Stanford in 1902 using two traditional Irish melodies, "St Patrick" and "Gartan," the hymn remains sung at Saint Patrick's Day and Trinity Sunday services across many denominations — a nineteenth-century woman's translation carrying a fifteen-hundred-year-old prayer of protection grounded entirely in who Christ is and what he has done.
+
+---
+
+## I Heard the Voice of Jesus Say (c. 1845 (published by 1850))
+
+URL: https://livesoffaith.org/hymn.html?id=i-heard-the-voice-of-jesus-say
+Writer: Horatius Bonar (https://livesoffaith.org/person.html?id=horatius-bonar)
+Scripture basis: Matthew 11:28; John 4:14; John 8:12; John 1:16
+Wikipedia: https://en.wikipedia.org/wiki/Horatius_Bonar
+Topics: grace, conversion, gospel
+
+Horatius Bonar drafted "I Heard the Voice of Jesus Say" in pencil in a notebook around 1845, while he was a minister at Kelso in the Scottish Borders. His son later published a picture of the page and noted that the hymn was almost complete in that first draft. He added that his father held it back for several years. It is often said to have been printed in 1846, but the earliest surviving copy is dated 1850.
+
+There it stood under John 1:16: "Of his fullness have all we received, and grace for grace." Each verse begins with an invitation from Jesus in the Gospels: come to me and rest, drink the living water, look to me as the light of the world. Each then ends with a believer's answer: "I came to Jesus as I was, weary and worn and sad; I found in him a resting place, and he has made me glad."
+
+"As I was" is the gospel in three words. The singer does not first become less weary or more worthy. Christ speaks, the sinner comes, and everything needed is found in him.
+
+Bonar's own church tradition sang only psalms and a few Scripture paraphrases in public worship, so his congregations seldom, if ever, sang his hymns on Sundays.
 
 ---
 
@@ -3906,6 +3992,22 @@ Annie Sherwood Hawks wrote the verses of "I Need Thee Every Hour" in 1872, descr
 The hymn deliberately avoids treating need for God as something felt only in emergencies: "in joy or pain," in temptation, in "the tempted hour," it insists the same dependence holds. This differs from many hymns of crisis or deathbed testimony; Hawks wrote it, by her own account, on an ordinary day, making its claim broader -- need for Christ as the normal condition of the Christian life, not an exception to it.
 
 Hawks later said the hymn's meaning deepened for her only years afterward, when she experienced real grief and found the words she had written in ordinary contentment now carried her through genuine sorrow.
+
+---
+
+## I Will Sing of My Redeemer (1876 (published 1877))
+
+URL: https://livesoffaith.org/hymn.html?id=i-will-sing-of-my-redeemer
+Writer: Philip Bliss (https://livesoffaith.org/person.html?id=philip-bliss)
+Scripture basis: Galatians 3:13
+Wikipedia: https://en.wikipedia.org/wiki/Philip_Bliss
+Topics: redemption, cross, praise
+
+On 29 December 1876 Philip Bliss and his wife Lucy were travelling by train to Chicago when a bridge collapsed at Ashtabula, Ohio. Both died. In Bliss's trunk, which survived, was a manuscript with the words of a hymn: "I Will Sing of My Redeemer."
+
+Accounts differ on how the trunk was saved, and nobody knows exactly when Bliss wrote the words. Of his well-known gospel songs, it is the only one for which he did not write the tune. James McGranahan, who took his place as songwriter and singer beside the evangelist Daniel W. Whittle, supplied the music, and the hymn was published in 1877. It is also remembered as one of the first songs recorded on Edison's new phonograph.
+
+The story is moving, but Bliss wrote about a different death. "On the cruel cross he suffered, from the curse to set me free" echoes Galatians 3:13, where Christ redeems us from the law's curse by bearing it himself. In the refrain, Christ has "sealed my pardon, paid the debt, and made me free." The debt is not partly paid, with the rest left to us. It is paid. Bliss's last well-known hymn left the church singing about his Redeemer rather than about him.
 
 ---
 
@@ -4002,6 +4104,24 @@ Topics: missions, worship, praise
 The hymn pictures Christ's name being praised in "every land," with "prayer... made for him unceasingly," language that later made it a favourite hymn of the modern missionary movement -- sung at commissioning services for missionaries departing for regions of the world where Christ was not yet known or worshipped. It envisions the reach of the gospel as global from the outset, in an era when most English Christians had little contact with the wider world.
 
 Set traditionally to the tune "Truro," the hymn closes with every creature rising "to bless his name," a vision Watts grounded not in any nation's power but in Christ's own reign, secured once for all at the cross and consummated at his return.
+
+---
+
+## Jesus, Lover of My Soul (1740)
+
+URL: https://livesoffaith.org/hymn.html?id=jesus-lover-of-my-soul
+Writer: Charles Wesley (https://livesoffaith.org/person.html?id=charles-wesley)
+Scripture basis: Psalm 107:30; Psalm 91:4; Psalm 36:9
+Wikipedia: https://en.wikipedia.org/wiki/Charles_Wesley
+Topics: prayer, grace, faith
+
+Charles Wesley came to assurance of faith in May 1738, and "Jesus, Lover of My Soul" was probably written not long afterwards. It was published in 1740 in Hymns and Sacred Poems, under the heading "In Temptation."
+
+Several stories have grown up about its origin, including one that links its rolling waters to the Wesleys' stormy voyage to America in 1736. None of them is confirmed. Its images can be traced more securely to the Bible: the safe haven of Psalm 107, the sheltering wing of Psalm 91 and the fountain of life of Psalm 36.
+
+The tenderness of the first line has made some people uneasy. John Wesley left the hymn out of his great Methodist collection of 1780, and it was added only in 1797, after his death. Scholars have often supposed that he disliked such intimate language, though not all agree.
+
+The intimacy is the point of the hymn. A helpless person flees to Christ and finds that he is enough: "Thou, O Christ, art all I want; more than all in thee I find." Wesley brings no merit of his own. He confesses, "False and full of sin I am, thou art full of truth and grace," and finds in Christ "grace to cover all my sin."
 
 ---
 
@@ -4229,6 +4349,22 @@ The hymn names "a place of quiet rest," "a place of comfort sweet," and "a place
 
 ---
 
+## Nothing But the Blood of Jesus (1876)
+
+URL: https://livesoffaith.org/hymn.html?id=nothing-but-the-blood-of-jesus
+Writer: Robert Lowry (https://livesoffaith.org/person.html?id=robert-lowry)
+Scripture basis: Hebrews 9:22
+Wikipedia: https://en.wikipedia.org/wiki/Nothing_but_the_Blood_of_Jesus
+Topics: cross, redemption, grace
+
+Robert Lowry wrote both the words and the music of "Nothing But the Blood of Jesus" in 1876, while pastor of Park Avenue Baptist Church in Plainfield, New Jersey. It first became popular at a camp meeting in Ocean Grove, on the New Jersey coast.
+
+The hymn is built for a crowd to learn quickly. It asks a question, "What can wash away my sin?", and gives the answer, "Nothing but the blood of Jesus." Then it asks another, and the answer does not change. Verse by verse Lowry sets aside every other hope, including "naught of good that I have done," until only Christ is left.
+
+Behind it stands Hebrews 9, which compares the sacrifices of the old covenant with the death of Christ and declares that "without shedding of blood is no remission." Those sacrifices were repeated year after year. Christ offered himself once, and his offering was enough. The hymn's repetition therefore makes a serious point. Pardon, cleansing, peace and righteousness do not come from different places, some from Christ and some from our own efforts. They all come from him, and they are received by faith.
+
+---
+
 ## O God of Bethel (c. 1736 (posthumous 1755; revised 1781))
 
 URL: https://livesoffaith.org/hymn.html?id=o-god-of-bethel
@@ -4437,6 +4573,22 @@ Set to music by William Doane within days of Crosby's writing it, the hymn becam
 
 ---
 
+## Rock of Ages (1775/1776)
+
+URL: https://livesoffaith.org/hymn.html?id=rock-of-ages
+Writer: Augustus Toplady (https://livesoffaith.org/person.html?id=augustus-toplady)
+Scripture basis: John 19:34; 1 Corinthians 10:4
+Wikipedia: https://en.wikipedia.org/wiki/Rock_of_Ages_(Christian_hymn)
+Topics: grace, cross, redemption
+
+Some accounts say "Rock of Ages" was written in 1763, but its opening lines first appeared in The Gospel Magazine in October 1775. Augustus Toplady, a Church of England minister, published the full hymn there in March 1776, then revised it slightly for his own hymnal that July.
+
+A well-loved story says Toplady wrote it while sheltering from a storm in a cleft of rock at Burrington Combe, Somerset. That account surfaced in print only in 1898, more than a century later, and most hymnologists do not accept it. A likelier starting point is a 1673 sermon by Daniel Brevint on the Lord's Supper, part of which Charles Wesley had printed in the preface to a hymn collection of 1745. Its wording is strikingly close to Toplady's.
+
+The hymn needs no thunderstorm to explain it. Its shelter is Christ himself, and its cleft is his wounded side, from which flowed "the water and the blood." There the sinner asks to be cleansed from both sin's "guilt and power." Nothing else will serve: not tears, not zeal, not "the labours of my hands." Toplady's plea is that of a person with nothing to offer: "Nothing in my hand I bring, simply to thy cross I cling." It is among the plainest statements in English hymnody that salvation is received by faith, and never earned.
+
+---
+
 ## Safe in the Arms of Jesus (1868)
 
 URL: https://livesoffaith.org/hymn.html?id=safe-in-the-arms-of-jesus
@@ -4487,6 +4639,22 @@ In 2005, viewers of the BBC's Songs of Praise voted it the tenth favourite hymn 
 
 ---
 
+## Soldiers of Christ, Arise (1747/1749)
+
+URL: https://livesoffaith.org/hymn.html?id=soldiers-of-christ-arise
+Writer: Charles Wesley (https://livesoffaith.org/person.html?id=charles-wesley)
+Scripture basis: Ephesians 6:10-18
+Wikipedia: https://en.wikipedia.org/wiki/Soldiers_of_Christ,_Arise
+Topics: perseverance, faith, prayer
+
+Charles Wesley first wrote this hymn as a poem in 1747, with the title "The Whole Armour of God, Ephesians VI." Methodists were facing fierce criticism in Britain, and both Charles and his brother John Wesley had been physically attacked during their preaching. In 1749 Charles published it in Hymns and Sacred Poems, with sixteen long verses. Most hymnals now print only a few of them.
+
+It has been called "the Christian's bugle blast," but the battle it describes is not against people. Following Paul, Wesley sees the enemy as spiritual, and the armour as God's own gift: truth, righteousness, faith, salvation and the word of God. His call to "pray without ceasing" comes from the same passage, and those verses are sometimes sung as a separate hymn.
+
+The opening verse guards against a mistake. Christian soldiers are not told to find courage in themselves. They are to be "strong in the strength which God supplies through his eternal Son." Later they are told that they may "o'ercome through Christ alone, and stand entire at last." Believers do not fight to win God's acceptance. Christ has already secured that by his cross. They stand firm because they belong to him, and because the victory is his.
+
+---
+
 ## Surely, God Is Able (c. 1949-1950)
 
 URL: https://livesoffaith.org/hymn.html?id=surely-god-is-able
@@ -4532,6 +4700,24 @@ Frances Ridley Havergal wrote "Take My Life, and Let It Be" on 4 February 1874, 
 Structured as a series of short petitions, the hymn offers each part of the worshipper's life to God in turn -- hands, feet, voice, lips, silver and gold, intellect, will, heart, and finally "myself" -- echoing Paul's call in Romans 12:1 to present the whole self as "a living sacrifice." Havergal does not ask God to accept these offerings because they are impressive; she simply gives them, verse by verse, as an act of grateful response to grace already received.
 
 Havergal died just five years later, in 1879, aged forty-two; her hymn remains one of the most used consecration hymns in evangelical worship.
+
+---
+
+## Take Your Burden to the Lord and Leave It There (1916)
+
+URL: https://livesoffaith.org/hymn.html?id=take-your-burden-to-the-lord
+Writer: Charles Albert Tindley (https://livesoffaith.org/person.html?id=charles-albert-tindley)
+Scripture basis: Psalm 55:22; Matthew 11:28-30
+Wikipedia: https://en.wikipedia.org/wiki/Leave_It_There
+Topics: faith, suffering, prayer
+
+Charles Albert Tindley composed "Take Your Burden to the Lord and Leave It There" in 1916, while pastor of a large Methodist congregation in Philadelphia. It is also known simply as "Leave It There."
+
+Tindley, whose father had been enslaved, knew hardship at first hand, and the hymn names real troubles: poverty, failing health, enemies, old age. Its counsel comes from Psalm 55:22, "Cast thy burden upon the LORD, and he shall sustain thee," and it echoes Jesus' invitation to the weary in Matthew 11. The God who feeds the birds, Tindley reminds the poor, will not forget his children. The hymn does not promise that trouble will vanish. It promises a Lord strong enough to carry it.
+
+The song travelled far beyond his church. Washington Phillips recorded it in 1927 and Blind Willie Johnson in 1929, and so many others followed that it was often labelled "traditional," or credited to the performers instead of to Tindley.
+
+The words "leave it there" are the hardest part. We are quick to pick our burdens up again, as though everything depended on us. Tindley points us to the One who has already borne the heaviest burden, our sin, and who can be trusted with the rest.
 
 ---
 
@@ -4679,6 +4865,22 @@ Written for congregational singing rather than performance, the hymn functions a
 
 ---
 
+## There Is a Redeemer (1977/1982)
+
+URL: https://livesoffaith.org/hymn.html?id=there-is-a-redeemer
+Writer: Keith Green (https://livesoffaith.org/person.html?id=keith-green)
+Scripture basis: Job 19:25; John 1:29
+Wikipedia: https://en.wikipedia.org/wiki/There_Is_a_Redeemer
+Topics: redemption, worship, praise
+
+Although "There Is a Redeemer" is closely linked with Keith Green, it began with his wife. Melody Green wrote the song in 1977, and Keith later added the final verse. It appeared in 1982 on Songs for the Shepherd, the last of his albums released before his death.
+
+The song is a simple act of thanksgiving. It names Jesus with titles drawn from across the Bible: Redeemer, the word Job used when he said, "I know that my redeemer liveth"; Lamb of God, the words of John the Baptist; Messiah; Holy One. The refrain thanks the Father for giving his Son and for leaving his Spirit with his people, so that the whole song is addressed to the triune God.
+
+Keith's added verse looks ahead to standing in glory and seeing Christ face to face. On 28 July 1982 he died in a plane crash in Texas, aged twenty-eight. The verse was not written as a farewell, but many who sing it know what followed. Its confidence does not rest on Keith's ministry or devotion. It rests on the Redeemer, the Lamb who was slain for sinners, and it belongs equally to everyone who trusts in him. The song now appears in some twenty hymnals.
+
+---
+
 ## To God Be the Glory (1875)
 
 URL: https://livesoffaith.org/hymn.html?id=to-god-be-the-glory
@@ -4692,6 +4894,24 @@ Fanny Crosby wrote "To God Be the Glory" in 1875, setting it to a tune by her fr
 Crosby's hymn was popular in America for a time but fell out of common use for decades. It found new life nearly a century later when the evangelist Cliff Barrows introduced it at Billy Graham's 1954 London crusade, where British congregations, unfamiliar with the tune, embraced it so warmly that it became a staple of Graham's crusades on both sides of the Atlantic from then on.
 
 Its refrain repeats a single conviction three times over: that "the vilest offender who truly believes, that moment from Jesus a pardon receives" -- that forgiveness is given the instant it is trusted for, not earned by any process of self-improvement. Crosby, blind since infancy and reliant on others her whole life for so much, wrote often of a grace that needed no merit of her own, only faith in the Son given at Calvary.
+
+---
+
+## What Are They Doing in Heaven? (1901)
+
+URL: https://livesoffaith.org/hymn.html?id=what-are-they-doing-in-heaven
+Writer: Charles Albert Tindley (https://livesoffaith.org/person.html?id=charles-albert-tindley)
+Scripture basis: Revelation 21:4
+Wikipedia: https://en.wikipedia.org/wiki/What_Are_They_Doing_in_Heaven%3F
+Topics: hope, suffering, faith
+
+Charles Albert Tindley wrote "What Are They Doing in Heaven?" in 1901. Its first line sets the scene: "I am thinking of friends whom I used to know." One by one he remembers people who were weighed down by care, worn out by disease, or trapped in poverty, and he wonders what they are doing now.
+
+The verses leave the question open. Tindley does not claim to know the details of heaven, and he does not invent them. What the song does say is that sin and sorrow are gone there. That is the promise of Revelation 21:4, where God wipes away every tear, and "there shall be no more death, neither sorrow, nor crying."
+
+Washington Phillips made the first known recording in 1928. Many gospel, blues and bluegrass singers have recorded it since, sometimes crediting it to Phillips or to no one, and it has appeared in at least sixteen hymnals.
+
+Tindley's father had been enslaved, and Tindley knew the kind of people he was singing about. Yet suffering does not earn anyone a place in heaven. Scripture gives that hope to those who trust in Christ, who died for sinners and rose again. Because he lives, Christians can remember those who died trusting him with grief, and also with hope.
 
 ---
 
