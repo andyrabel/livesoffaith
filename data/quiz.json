@@ -3608,5 +3608,95 @@
     "answer": "Evangelism to Communist Lands (now Door of Hope International)",
     "person_id": "haralan-popov",
     "difficulty": 5
+  },
+  {
+    "question": "Which Strasbourg reformer and pastor's wife took 80 refugees from Kentzingen into her home in 1524?",
+    "answer": "Katharina Zell",
+    "person_id": "katharina-zell",
+    "difficulty": 5
+  },
+  {
+    "question": "In which city did the Reformation writer Katharina Zell live and serve?",
+    "answer": "Strasbourg",
+    "person_id": "katharina-zell",
+    "difficulty": 5
+  },
+  {
+    "question": "Which Bavarian noblewoman wrote to the University of Ingolstadt in 1523 to defend a young Protestant teacher?",
+    "answer": "Argula von Grumbach",
+    "person_id": "argula-von-grumbach",
+    "difficulty": 5
+  },
+  {
+    "question": "What gift did Argula von Grumbach receive from her father when she was ten?",
+    "answer": "A German Bible",
+    "person_id": "argula-von-grumbach",
+    "difficulty": 5
+  },
+  {
+    "question": "What did the Countess of Huntingdon sell to pay for her chapel at Brighton?",
+    "answer": "Her jewels",
+    "person_id": "selina-hastings",
+    "difficulty": 5
+  },
+  {
+    "question": "What college did Selina, Countess of Huntingdon, found in Wales in 1768 to train preachers?",
+    "answer": "Trevecca College",
+    "person_id": "selina-hastings",
+    "difficulty": 5
+  },
+  {
+    "question": "Which former London playwright wrote the Cheap Repository Tracts and opened Sunday schools around Cheddar?",
+    "answer": "Hannah More",
+    "person_id": "hannah-more",
+    "difficulty": 5
+  },
+  {
+    "question": "What was the subject of the poem Hannah More published in 1788, the year after she befriended William Wilberforce?",
+    "answer": "Slavery",
+    "person_id": "hannah-more",
+    "difficulty": 5
+  },
+  {
+    "question": "Who was known as the “Mother of The Salvation Army”?",
+    "answer": "Catherine Booth",
+    "person_id": "catherine-booth",
+    "difficulty": 5
+  },
+  {
+    "question": "How many times is Catherine Booth said to have read the Bible through before she was twelve?",
+    "answer": "Eight",
+    "person_id": "catherine-booth",
+    "difficulty": 5
+  },
+  {
+    "question": "Who was the first writer in England's North American colonies to be published?",
+    "answer": "Anne Bradstreet",
+    "person_id": "anne-bradstreet",
+    "difficulty": 5
+  },
+  {
+    "question": "What disaster in 1666 led Anne Bradstreet to write a poem about her eternal home in heaven?",
+    "answer": "Her house burned down",
+    "person_id": "anne-bradstreet",
+    "difficulty": 5
+  },
+  {
+    "question": "Which German composer wrote the St Matthew Passion?",
+    "answer": "Johann Sebastian Bach",
+    "person_id": "johann-sebastian-bach",
+    "difficulty": 1
+  },
+  {
+    "question": "In which German city did Johann Sebastian Bach direct church music from 1723?",
+    "answer": "Leipzig",
+    "person_id": "johann-sebastian-bach",
+    "difficulty": 3
+  },
+  {
+    "question": "Which reformer's Small Catechism did Johann Sebastian Bach teach in Leipzig?",
+    "answer": "Martin Luther",
+    "person_id": "johann-sebastian-bach",
+    "difficulty": 5
   }
 ]

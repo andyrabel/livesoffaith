@@ -754,5 +754,103 @@
     "label": "announced over HCJB the disappearance of",
     "type": "milieu",
     "mutual": false
+  },
+  {
+    "from": "martin-luther",
+    "to": "katharina-zell",
+    "label": "brought to assurance of salvation, through his teaching as preached in Strasbourg,",
+    "type": "conversion",
+    "mutual": false
+  },
+  {
+    "from": "martin-luther",
+    "to": "argula-von-grumbach",
+    "label": "corresponded with, and through his writings shaped the faith of",
+    "type": "influence",
+    "mutual": false
+  },
+  {
+    "from": "selina-hastings",
+    "to": "george-whitefield",
+    "label": "appointed as her chaplain and opened her London home to the preaching of",
+    "type": "collaboration",
+    "mutual": false
+  },
+  {
+    "from": "selina-hastings",
+    "to": "john-wesley",
+    "label": "joined the first Methodist society in London and befriended",
+    "type": "milieu",
+    "mutual": false
+  },
+  {
+    "from": "selina-hastings",
+    "to": "charles-wesley",
+    "label": "was a friend of",
+    "type": "milieu",
+    "mutual": true
+  },
+  {
+    "from": "selina-hastings",
+    "to": "isaac-watts",
+    "label": "was a friend of",
+    "type": "milieu",
+    "mutual": true
+  },
+  {
+    "from": "selina-hastings",
+    "to": "philip-doddridge",
+    "label": "was a friend of",
+    "type": "milieu",
+    "mutual": true
+  },
+  {
+    "from": "selina-hastings",
+    "to": "augustus-toplady",
+    "label": "was a friend of",
+    "type": "milieu",
+    "mutual": true
+  },
+  {
+    "from": "hannah-more",
+    "to": "william-wilberforce",
+    "label": "was a close friend of, and wrote against the slave trade alongside,",
+    "type": "collaboration",
+    "mutual": true
+  },
+  {
+    "from": "john-newton",
+    "to": "hannah-more",
+    "label": "deeply impressed, through his published letters,",
+    "type": "influence",
+    "mutual": false
+  },
+  {
+    "from": "hannah-more",
+    "to": "ann-judson",
+    "label": "moved, through her writing, to a public profession of faith",
+    "type": "influence",
+    "mutual": false
+  },
+  {
+    "from": "william-booth",
+    "to": "catherine-booth",
+    "label": "married",
+    "type": "family",
+    "mutual": true
+  },
+  {
+    "from": "charles-wesley",
+    "to": "catherine-booth",
+    "label": "brought assurance of salvation, through one of his hymns, to",
+    "type": "influence",
+    "mutual": false
+  },
+  {
+    "from": "martin-luther",
+    "to": "johann-sebastian-bach",
+    "label": "wrote the catechism taught by",
+    "type": "influence",
+    "mutual": false
   }
 ]

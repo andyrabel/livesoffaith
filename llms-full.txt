@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-12-07. 205 people.
+Generated 2026-12-26. 212 people.
 
 ---
 
@@ -259,6 +259,21 @@ On May 27, 1974, Eritrean Liberation Front fighters stormed the hospital and sei
 
 ---
 
+## Anne Bradstreet (1612–1672)
+
+URL: https://livesoffaith.org/person.html?id=anne-bradstreet
+Wikipedia: https://en.wikipedia.org/wiki/Anne_Bradstreet
+Nationality: English / American · Tradition: Puritan (Congregationalist) · Region: North America · Era: 17th Century
+Topics: suffering, hope, providence, marriage and family, faith, perseverance
+
+Anne Dudley was born in England in 1612 to a Puritan family and married Simon Bradstreet at sixteen. In 1630 they sailed for Massachusetts, where many colonists had died of sickness or hunger the winter before. She later admitted that at first her "heart rose" against this new world, until she was convinced it was God's way and submitted to it.
+
+Amid frequent illness and the raising of eight children, Anne wrote poetry. In 1650 her brother-in-law had her poems published in London as The Tenth Muse Lately Sprung Up in America, making her the first published writer from England's North American colonies. Her finest later poems, including "To My Dear and Loving Husband," speak of marriage, children, loss and faith.
+
+On the night of July 10, 1666, she woke to the cry of fire and watched her home burn. In the poem that followed she did not hide her grief for what she had lost. But she blessed the God who "gave and took," and lifted her eyes to another house, permanent in heaven: "It's purchased and paid for too / By him who hath enough to do." It was a prize beyond price, she wrote, "yet by his gift is made thine own." Anne's hope lay in what Christ had bought, and it could not burn.
+
+---
+
 ## Anne Steele (1717–1778)
 
 URL: https://livesoffaith.org/person.html?id=anne-steele
@@ -287,6 +302,21 @@ Anthony Norris Groves (1795–1853) was an English dentist with a thriving pract
 Groves gave up his dental practice and offered himself to the Church Missionary Society for Baghdad, but concluded he could not in good conscience be ordained under any denomination's authority. He went anyway — one of the first independent faith missionaries in Protestant history. In Baghdad from 1829, he faced catastrophe: plague, war, and famine. His wife Mary died in 1831; two of his children died. He then worked in India for a further seventeen years until his death in 1853.
 
 Groves is called the father of faith missions — not for the scale of his results, but for what he demonstrated: that it was possible to go without institutional salary, trusting God for daily provision. Hudson Taylor, a generation later, shaped the China Inland Mission on this principle. Groves's life was shadowed by loss. He did not interpret that as God's desertion. He had cast himself entirely on God — and the casting did not make suffering lighter, but it made it bearable.
+
+---
+
+## Argula von Grumbach (1492–c. 1554)
+
+URL: https://livesoffaith.org/person.html?id=argula-von-grumbach
+Wikipedia: https://en.wikipedia.org/wiki/Argula_von_Grumbach
+Nationality: German · Tradition: Lutheran · Region: Europe · Era: Reformation
+Topics: Scripture, courage, conscience, faithfulness, persecution, reformation
+
+Argula von Stauff was born into the Bavarian nobility in 1492. When she was ten her father gave her a costly German Bible, although Franciscan preachers warned that Scripture would "only confuse her." She learned much of it by heart. Orphaned by plague in 1509, she married Friedrich von Grumbach in 1516, and by 1522 she was reading and corresponding with Martin Luther.
+
+She became the first Protestant woman writer. In 1523 the University of Ingolstadt had Arsacius Seehofer, a young teacher, arrested and forced to recant his evangelical beliefs. When no one else would object, Argula did. Her letter to the faculty cited more than 80 Scriptures and went through fourteen editions in two months. "I send you not a woman's ranting," she wrote, "but the Word of God."
+
+The cost was real. Her husband lost his post, preachers insulted her publicly, and some of her own family shunned her. Yet her confidence did not rest on her own courage, or on Seehofer's. Of the young man who had given way under threat of the stake, she wrote that the Lord would forgive him "as he forgave Peter, who denied his master." That is the gospel she defended: Christ receives those who fail him, by grace, and his Word stands when his people falter.
 
 ---
 
@@ -502,6 +532,21 @@ His conversion was gradual and intellectual. He found the atheist position requi
 Mere Christianity presented a reasoned case for belief to educated sceptics. The Screwtape Letters explored the Christian life through satirical inversion. The Chronicles of Narnia communicated the shape of the gospel through fiction. Millions have found their way to faith through his work.
 
 Note: Lewis held some Anglo-Catholic views, including belief in purgatory, not shared by most Protestants.
+
+---
+
+## Catherine Booth (1829–1890)
+
+URL: https://livesoffaith.org/person.html?id=catherine-booth
+Wikipedia: https://en.wikipedia.org/wiki/Catherine_Booth
+Nationality: English · Tradition: Methodist / Salvation Army · Region: UK/Ireland · Era: 19th Century
+Topics: assurance, preaching, evangelism, compassion, holiness, social reform
+
+Catherine Mumford was born in Derbyshire in 1829 to Methodist parents and is said to have read the Bible through eight times before she was twelve. Yet as a teenager she agonised over whether she was saved, pacing her room late into the night. One morning she opened her hymn book at a line by Charles Wesley: "My God, I am Thine! What a comfort Divine." The words she had often sung came home to her. "I no longer hoped that I was saved," she recalled, "I was certain of it."
+
+In 1855 she married William Booth. Together they began The Christian Mission in London's East End in 1865, which became the Salvation Army in 1878. She helped to shape its beliefs, designed its flag, organised cheap meals for the poor and pressed Queen Victoria for laws to protect girls. She is remembered as the "Mother of The Salvation Army."
+
+Catherine was extremely nervous of speaking. But in 1860, as William finished preaching at Gateshead, she rose and asked to "say a word," confessing that timidity had kept her from her calling. She preached that same evening, and went on to become one of the best-known preachers of her day. Her confidence was not in herself. It was in the Saviour who had made her certain, and who receives all who trust him.
 
 ---
 
@@ -1221,6 +1266,21 @@ When his friend and fellow pastor Mehdi Dibaj was sentenced to death for leaving
 
 ---
 
+## Hannah More (1745–1833)
+
+URL: https://livesoffaith.org/person.html?id=hannah-more
+Wikipedia: https://en.wikipedia.org/wiki/Hannah_More
+Nationality: English · Tradition: Anglican evangelical · Region: UK/Ireland · Era: 18th Century
+Topics: education, social reform, justice, conversion, Scripture, service
+
+Hannah More was born near Bristol in 1745, a schoolmaster's daughter. By her thirties she was a celebrated London playwright, a friend of David Garrick and Samuel Johnson. In 1780 she read the letters of John Newton and was deeply impressed. Over the following years she turned from the theatre towards a life shaped by evangelical faith.
+
+She became a close friend of William Wilberforce, and her poem Slavery appeared in 1788 as the campaign against the slave trade was gathering strength. Her Cheap Repository Tracts, short and lively stories for ordinary readers, sold more than two million copies within about a year. Later books such as Practical Piety pressed readers beyond respectable religion. She commended writing that shows us "our absolute need of a Redeemer" and that there is "no other refuge, no other salvation."
+
+In August 1789 Wilberforce visited Cheddar with Hannah and her sisters. The sisters resolved to open Sunday schools in the district. Despite opposition from farmers and clergy, they had some five hundred children learning by the end of the year. Hannah shared the class assumptions of her age and would not have the poor taught to write. But she wanted them to read the Bible, and there to meet the Redeemer she knew she needed as much as they did.
+
+---
+
 ## Haralan Popov (1907–1988)
 
 URL: https://livesoffaith.org/person.html?id=haralan-popov
@@ -1672,6 +1732,21 @@ Elisabeth Elliot and Rachel Saint eventually went to live among the Waodani. The
 
 ---
 
+## Johann Sebastian Bach (1685–1750)
+
+URL: https://livesoffaith.org/person.html?id=johann-sebastian-bach
+Wikipedia: https://en.wikipedia.org/wiki/Johann_Sebastian_Bach
+Nationality: German · Tradition: Lutheran · Region: Europe · Era: 18th Century
+Topics: worship, cross, praise, Scripture, devotion, grace
+
+Johann Sebastian Bach was born in Eisenach, Germany, in 1685, into a family of musicians, and was orphaned at ten. He worked as a church organist and court musician before becoming director of church music in Leipzig in 1723. There he also taught Martin Luther's Small Catechism to the boys of St Thomas School. Sorrow marked his home: his first wife died suddenly in 1720, and several of his children died young.
+
+In Leipzig he composed cantatas for Sunday after Sunday, setting Scripture and Lutheran hymns to music. His St Matthew Passion, first performed on Good Friday 1727, leads the listener through the suffering and death of Christ. With the St John Passion and the Mass in B minor, it is counted among the greatest sacred music ever written.
+
+The clearest window into Bach's heart may be his own Bible commentary, which he marked in red and black ink. Beside the account of the temple being filled with God's glory, he wrote: "Where there is devotional music, God with his grace is always present." That grace, not Bach's genius, is what his church music proclaims. The hymns he set teach sinners to trust the crucified Saviour, whose death does for them what no human work, however beautiful, could ever do.
+
+---
+
 ## John Bunyan (1628–1688)
 
 URL: https://livesoffaith.org/person.html?id=john-bunyan
@@ -1996,6 +2071,21 @@ Joseph Parker was born in 1830 in Hexham, Northumberland, the son of a stonemaso
 Parker's preaching — vivid, extemporaneous, delivered without notes — drew such crowds that his congregation built the City Temple on Holborn Viaduct, opened in 1874, one of the great nonconformist pulpits of Victorian London. He was a contemporary and, at times, public rival of Charles Haddon Spurgeon — the two sparred in print over points of doctrine and style. Yet Spurgeon later praised Parker's originality generously, and Parker was a guest of honor at Spurgeon's fiftieth birthday celebration, the two having set aside their earlier friction. Historians remember Parker as “a pillar of orthodoxy” — a description that mattered more after his death, when his own successor at City Temple embraced the theological liberalism (“New Theology”) that Parker himself had never taught.
 
 Parker's 25-volume The People's Bible preached through the whole of Scripture verse by verse. Whatever his combative streak in argument, the substance he defended in his years at the City Temple never moved: that the Bible's authority stood, and that sinners are reconciled to God only through Christ. He died in 1902.
+
+---
+
+## Katharina Zell (c. 1498–1562)
+
+URL: https://livesoffaith.org/person.html?id=katharina-zell
+Wikipedia: https://en.wikipedia.org/wiki/Katharina_Zell
+Nationality: Alsatian · Tradition: Protestant Reformer (Strasbourg) · Region: Europe · Era: Reformation
+Topics: grace, assurance, compassion, service, Scripture, reformation
+
+Katharina Schütz was born in Strasbourg around 1498, into an artisan family that educated its daughters. Devout and anxious, she attended the sacraments and did good works, yet found no assurance that she was saved. Then, in the early 1520s, she heard Martin Luther's teaching through the preaching of the pastor Matthew Zell. She came to believe that God freely accepts those who trust in his Son alone, and that even this trust is his gift.
+
+In December 1523 she married Zell, when clergy marriage was still a scandal, and defended it in print from Scripture. Her pamphlets made her one of the Reformation's notable women writers. She also published the hymns of the Bohemian Brethren for ordinary people to sing, calling the collection a "teaching, prayer, and praise book."
+
+In July 1524, 150 men were driven from nearby Kentzingen for their Protestant faith. The Zells took 80 of them into their parsonage and helped feed them for four weeks, while Katharina wrote to console the wives left behind. Both her children died very young, and she was widowed in 1548. She went on caring for refugees and the sick, visiting a friend isolated with leprosy. None of this was done to earn God's favour. She had already received that in Christ, the only Saviour.
 
 ---
 
@@ -2894,6 +2984,22 @@ Samuel Marinus Zwemer was born in 1867 in Vriesland, Michigan, into a Dutch Refo
 Remembered as "the Apostle to Islam," Zwemer wrote almost a book a year for half a century. He founded the quarterly The Moslem World in 1911 and edited it until 1947, worked with a Christian press in Cairo from 1912, and later taught missions at Princeton Theological Seminary. His own converts probably numbered fewer than a dozen, yet his preaching moved thousands of students towards the Muslim world, among them William Borden, who heard him at a 1906 Student Volunteer convention.
 
 Zwemer did not measure faithfulness by results. "The chief end of missions," he wrote, "is not the salvation of men but the glory of God." In July 1904 two of his little daughters died in Bahrain within a week of each other. Their gravestone carries words from Revelation: "Worthy is the Lamb that was slain to receive riches." To Zwemer, the cross was the message Muslims most needed to hear: Christ crucified for sinners, received by faith alone.
+
+---
+
+## Selina, Countess of Huntingdon (1707–1791)
+
+URL: https://livesoffaith.org/person.html?id=selina-hastings
+Wikipedia: https://en.wikipedia.org/wiki/Selina_Hastings,_Countess_of_Huntingdon
+Nationality: English · Tradition: Calvinistic Methodist (Countess of Huntingdon's Connexion) · Region: UK/Ireland · Era: 18th Century
+Topics: revival, conversion, generosity, stewardship, gospel, preaching
+Note: The Countess became a slave owner in 1770, when she inherited George Whitefield’s estates in Georgia and South Carolina, including the Bethesda orphanage, and she bought more enslaved people to work for the orphanage’s benefit. She did so while helping to publish the writings of Phillis Wheatley, Ukawsaw Gronniosaw and Olaudah Equiano, all of whom had been enslaved. Holding people made in God’s image as property was a grave moral failure at odds with the gospel she gave her fortune to spread, and it is acknowledged here plainly alongside her part in the Evangelical Revival.
+
+Selina Shirley was born into the English aristocracy in 1707 and married the Earl of Huntingdon in 1728. She was known for her charity, but it gave her no peace. Then her sister-in-law Lady Margaret Hastings remarked that since she had known the Lord Jesus Christ for salvation, she had been "as happy as an angel." During an illness Selina turned to Christ in prayer for that same joy. In 1739 she joined the first Methodist society in London, and she befriended John and Charles Wesley.
+
+After her husband died in 1746, she gave herself to the revival. She made George Whitefield her chaplain and opened her London house so that he could preach to the nobility. Isaac Watts, Philip Doddridge and Augustus Toplady were among her friends. She founded 64 chapels and, in 1768, Trevecca College in Wales to train preachers.
+
+In 1761 she sold her jewels to pay for her first regular chapel, at Brighton. In all she is thought to have spent over £100,000 on gospel work. Yet her record is not spotless: she also owned enslaved people in America, a grave wrong. Her hope, like ours, could never rest on generosity or rank, but only on the Saviour she had trusted, whose grace is for sinners.
 
 ---
 

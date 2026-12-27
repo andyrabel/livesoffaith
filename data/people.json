@@ -13180,7 +13180,7 @@
     "hymns": [],
     "wikipedia_url": "https://en.wikipedia.org/wiki/Ann_Hasseltine_Judson",
     "source_summary": "Ann Hasseltine Judson (1789-1826) was an American Baptist missionary to Burma, one of the first American women to serve as an overseas missionary, and wife of Adoniram Judson. Converted at sixteen during an 1806 revival at Bradford Academy, she married Judson in 1812 and sailed with him to Asia, adopting Baptist convictions during the voyage. In Burma she became fluent in Burmese, wrote a catechism, and in 1819 became the first Protestant to translate any Scripture into Thai (the Gospel of Matthew). During the Anglo-Burmese War (1824-26) she sustained her imprisoned husband and their infant daughter through seventeen months of his captivity, before dying of smallpox in October 1826 at Amherst (Kyaikkami), aged 36. Her widely read letters and journals helped establish the missionary calling as a vocation open to women.",
-    "adult_story": "Ann Hasseltine was born in Bradford, Massachusetts, in 1789, the daughter of a church deacon. At sixteen, moved by a reading of Hannah More's writing on female usefulness, she made a public profession of faith during a revival at Bradford Academy. In 1812 she married the missionary [[Adoniram Judson|adoniram-judson]]; within two weeks the couple sailed for Asia, adopting Baptist convictions on the voyage after studying the question of baptism.\n\nIn Burma, Ann quickly outpaced her husband in learning the language, writing a Burmese catechism and, in 1819, becoming the first Protestant to translate any Scripture into Thai when she rendered the Gospel of Matthew. When the Anglo-Burmese War broke out in 1824, Adoniram was arrested as a suspected spy and imprisoned for seventeen months in brutal conditions. Ann, though pregnant and unwell herself, moved near the prison gates, bribed guards for access, and carried food and pleas for mercy to her husband and his fellow captives.\n\nAdoniram was finally released, but Ann's health, already broken by years of privation, did not recover. She died of smallpox in October 1826, aged thirty-six, and was buried beneath a hopia tree in Amherst; her infant daughter Maria died weeks later. Ann's letters home, read across America, taught a generation that suffering for Christ was not tragedy wasted but the ordinary cost of a gospel worth every loss, grace sufficient not because trial was avoided, but because Christ was present within it.",
+    "adult_story": "Ann Hasseltine was born in Bradford, Massachusetts, in 1789, the daughter of a church deacon. At sixteen, moved by a reading of [[Hannah More|hannah-more]]'s writing on female usefulness, she made a public profession of faith during a revival at Bradford Academy. In 1812 she married the missionary [[Adoniram Judson|adoniram-judson]]; within two weeks the couple sailed for Asia, adopting Baptist convictions on the voyage after studying the question of baptism.\n\nIn Burma, Ann quickly outpaced her husband in learning the language, writing a Burmese catechism and, in 1819, becoming the first Protestant to translate any Scripture into Thai when she rendered the Gospel of Matthew. When the Anglo-Burmese War broke out in 1824, Adoniram was arrested as a suspected spy and imprisoned for seventeen months in brutal conditions. Ann, though pregnant and unwell herself, moved near the prison gates, bribed guards for access, and carried food and pleas for mercy to her husband and his fellow captives.\n\nAdoniram was finally released, but Ann's health, already broken by years of privation, did not recover. She died of smallpox in October 1826, aged thirty-six, and was buried beneath a hopia tree in Amherst; her infant daughter Maria died weeks later. Ann's letters home, read across America, taught a generation that suffering for Christ was not tragedy wasted but the ordinary cost of a gospel worth every loss, grace sufficient not because trial was avoided, but because Christ was present within it.",
     "family_story": "Ann Hasseltine grew up in Massachusetts. At sixteen she gave her life to Jesus during a school revival. In 1812 she married missionary [[Adoniram Judson|adoniram-judson]], and two weeks later they sailed to Asia to share the gospel.\n\nIn Burma, Ann quickly learned the language and helped translate the Bible. In 1824 war broke out, and Adoniram was thrown into a harsh prison for over a year. Though sick herself, Ann walked to the prison daily, bringing food and begging for his life.\n\nAdoniram was finally freed, but Ann never recovered. She died in 1826 and was buried under a tree in Burma. Her letters home taught many Americans that following Jesus is always worth the cost.",
     "image": null,
     "memorials": [
@@ -16692,6 +16692,596 @@
     "family_story": "Haralan Popov grew up in a small village in Bulgaria. As a boy he did not believe in God, but as a teenager he came to trust in Jesus, and later he became a pastor.\n\nIn 1948 Bulgaria's communist rulers arrested him and accused him of spying. He was forced to confess and spent more than thirteen years in prison.\n\nWhen at last he was set free, he joined his family in Sweden and later moved to America. There he started a ministry to send Bibles and help to Christians in countries where they were persecuted, so that many more could hear of the Saviour who saves everyone who trusts in him.",
     "image": null,
     "memorials": [],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
+  },
+  {
+    "id": "katharina-zell",
+    "name": "Katharina Zell",
+    "born": 1498,
+    "born_approximate": true,
+    "died": 1562,
+    "died_approximate": false,
+    "significant_dates": [
+      {
+        "date": "c. 1498",
+        "event": "birth",
+        "details": "Born Katharina Schütz in Strasbourg, to an artisan family."
+      },
+      {
+        "date": "Dec 3, 1523",
+        "event": "marriage",
+        "details": "Married the pastor Matthew Zell; Martin Bucer officiated."
+      },
+      {
+        "date": "1524",
+        "event": "published",
+        "details": "Published her letter of consolation to the suffering women of Kentzingen."
+      },
+      {
+        "date": "Sep 5, 1562",
+        "event": "death",
+        "details": "Died in Strasbourg."
+      }
+    ],
+    "nationality": "Alsatian",
+    "era": "Reformation",
+    "region": "Europe",
+    "tradition": "Protestant Reformer (Strasbourg)",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "grace",
+      "assurance",
+      "compassion",
+      "service",
+      "Scripture",
+      "reformation"
+    ],
+    "hymns": [],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Katharina_Zell",
+    "source_summary": "Katharina Schütz Zell (1497/98 – 5 September 1562), Strasbourg reformer and writer. Married the pastor Matthew Zell on 3 December 1523, Martin Bucer officiating; two children died very young; widowed January 1548. Wrote pamphlets including the letter to the women of Kentzingen; edited a four-part edition of the Bohemian Brethren's hymns. Supplementary (not Wikipedia): Elsie McKee, 'She would follow only Christ', Christian History 131 (2019), for her early search for assurance, conversion to justification by faith alone c. 1521–22, the 80 Kentzingen refugees housed for four weeks, her visits to Felix Armbruster, and her 1553 letter declining to be claimed by Schwenckfeld's party. McKee notes the first-generation reformers never doubted the orthodoxy of her faith.",
+    "adult_story": "Katharina Schütz was born in Strasbourg around 1498, into an artisan family that educated its daughters. Devout and anxious, she attended the sacraments and did good works, yet found no assurance that she was saved. Then, in the early 1520s, she heard [[Martin Luther|martin-luther]]'s teaching through the preaching of the pastor Matthew Zell. She came to believe that God freely accepts those who trust in his Son alone, and that even this trust is his gift.\n\nIn December 1523 she married Zell, when clergy marriage was still a scandal, and defended it in print from Scripture. Her pamphlets made her one of the Reformation's notable women writers. She also published the hymns of the Bohemian Brethren for ordinary people to sing, calling the collection a \"teaching, prayer, and praise book.\"\n\nIn July 1524, 150 men were driven from nearby Kentzingen for their Protestant faith. The Zells took 80 of them into their parsonage and helped feed them for four weeks, while Katharina wrote to console the wives left behind. Both her children died very young, and she was widowed in 1548. She went on caring for refugees and the sick, visiting a friend isolated with leprosy. None of this was done to earn God's favour. She had already received that in Christ, the only Saviour.",
+    "family_story": "Katharina grew up in the city of Strasbourg, trying hard to be good enough for God. She went to church and did kind things, but she never felt sure that God had forgiven her. Then she heard the good news that Jesus saves everyone who trusts in him, as a free gift.\n\nShe married a pastor, Matthew Zell. One day 150 men arrived in the city, chased from their homes because of their faith. Katharina and Matthew welcomed 80 of them into their own house! She also wrote a letter to comfort their wives.\n\nKatharina didn't help people to make God love her. She helped because Jesus already did.",
+    "image": null,
+    "memorials": [
+      {
+        "type": "church",
+        "name": "Strasbourg Cathedral — where Matthew Zell was pastor of St Lawrence's parish",
+        "address": "Place de la Cathédrale, 67000 Strasbourg, France",
+        "lat": 48.5819,
+        "lng": 7.7511
+      },
+      {
+        "type": "gravestone",
+        "name": "Burial place of Katharina Zell — Cimetière Saint-Urbain (no surviving marker confirmed)",
+        "address": "Cimetière Saint-Urbain, Neudorf, 67100 Strasbourg, France",
+        "lat": 48.572,
+        "lng": 7.758
+      }
+    ],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
+  },
+  {
+    "id": "argula-von-grumbach",
+    "name": "Argula von Grumbach",
+    "born": 1492,
+    "born_approximate": false,
+    "died": 1554,
+    "died_approximate": true,
+    "significant_dates": [
+      {
+        "date": "1492",
+        "event": "birth",
+        "details": "Born Argula von Stauff near Regensburg, Bavaria."
+      },
+      {
+        "date": "1516",
+        "event": "marriage",
+        "details": "Married Friedrich von Grumbach."
+      },
+      {
+        "date": "1523",
+        "event": "published",
+        "details": "Wrote to the University of Ingolstadt defending the imprisoned Arsacius Seehofer."
+      },
+      {
+        "date": "1530",
+        "event": "other",
+        "details": "Met Martin Luther face to face."
+      },
+      {
+        "date": "c. 1554",
+        "event": "death",
+        "details": "A local chronicle reports her death in 1554; she may have lived until 1563."
+      }
+    ],
+    "nationality": "German",
+    "era": "Reformation",
+    "region": "Europe",
+    "tradition": "Lutheran",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "Scripture",
+      "courage",
+      "conscience",
+      "faithfulness",
+      "persecution",
+      "reformation"
+    ],
+    "hymns": [],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Argula_von_Grumbach",
+    "source_summary": "Argula von Grumbach (née von Stauff; 1492 – c. 1554), Bavarian noblewoman and the first Protestant woman writer. Given a German Koberger Bible by her father at ten; lady-in-waiting at the Munich court from sixteen; parents died of plague in 1509; married Friedrich von Grumbach 1516. Corresponded with Luther by 1522 and met him in 1530. In 1523 wrote to the University of Ingolstadt over the arrest and forced recantation of Arsacius Seehofer, citing over 80 Scriptures; fourteen editions in two months. Her husband lost his post at Dietfurt. Correspondence of the Munich council suggests she may have been alive as late as 1563.",
+    "adult_story": "Argula von Stauff was born into the Bavarian nobility in 1492. When she was ten her father gave her a costly German Bible, although Franciscan preachers warned that Scripture would \"only confuse her.\" She learned much of it by heart. Orphaned by plague in 1509, she married Friedrich von Grumbach in 1516, and by 1522 she was reading and corresponding with [[Martin Luther|martin-luther]].\n\nShe became the first Protestant woman writer. In 1523 the University of Ingolstadt had Arsacius Seehofer, a young teacher, arrested and forced to recant his evangelical beliefs. When no one else would object, Argula did. Her letter to the faculty cited more than 80 Scriptures and went through fourteen editions in two months. \"I send you not a woman's ranting,\" she wrote, \"but the Word of God.\"\n\nThe cost was real. Her husband lost his post, preachers insulted her publicly, and some of her own family shunned her. Yet her confidence did not rest on her own courage, or on Seehofer's. Of the young man who had given way under threat of the stake, she wrote that the Lord would forgive him \"as he forgave Peter, who denied his master.\" That is the gospel she defended: Christ receives those who fail him, by grace, and his Word stands when his people falter.",
+    "family_story": "When Argula was ten, her father gave her a beautiful Bible in her own language, German. Some preachers said it would only confuse her. Argula read it anyway and learned much of it by heart.\n\nYears later, a young teacher was arrested for his Protestant beliefs and forced to take them back. Nobody spoke up for him, so Argula did. She wrote a bold letter to the university, full of Bible verses, and thousands of people read it.\n\nArgula was sure Jesus would forgive the frightened young man, just as he forgave Peter. Jesus doesn't save us because we are brave. He saves us because he is kind, and we can trust him.",
+    "image": {
+      "file": "argula-von-grumbach.jpg",
+      "prompt_used": "Portrait of Argula von Grumbach, Bavarian noblewoman and Reformation writer, circa 1520, beautiful young woman in her late twenties in left-facing profile, small straight delicate nose, soft natural facial features, smooth youthful skin, braided hair in an ornamented hairnet under a broad flat Renaissance hat, necklaces and square-necked early 16th-century German gown, calm resolute expression",
+      "prompt_image_source": "https://commons.wikimedia.org/wiki/File:Argula_von_Grumbach.jpg — portrait medal by Hans Schwarz, c. 1520; public domain",
+      "caption": "AI-generated image — no copyright claimed",
+      "redistribution_safe": false,
+      "redistribution_note": "The medal is centuries old, but the photograph is 391×400 px and its public-domain release is only asserted 'acc. to website' — not clear enough to republish."
+    },
+    "memorials": [
+      {
+        "type": "plaque",
+        "name": "Plaque to Argula von Grumbach — site of the former Pflegerschloss",
+        "address": "Dietfurt an der Altmühl, 92345, Bavaria, Germany (town-centre location approximate)",
+        "lat": 49.035,
+        "lng": 11.5878
+      }
+    ],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
+  },
+  {
+    "id": "selina-hastings",
+    "name": "Selina, Countess of Huntingdon",
+    "born": 1707,
+    "born_approximate": false,
+    "died": 1791,
+    "died_approximate": false,
+    "significant_dates": [
+      {
+        "date": "Aug 24, 1707",
+        "event": "birth",
+        "details": "Born Selina Shirley at Astwell Castle, Northamptonshire."
+      },
+      {
+        "date": "Jun 3, 1728",
+        "event": "marriage",
+        "details": "Married Theophilus Hastings, 9th Earl of Huntingdon."
+      },
+      {
+        "date": "1761",
+        "event": "founded",
+        "details": "Opened her first regular chapel, at Brighton, paid for by selling her jewels."
+      },
+      {
+        "date": "Aug 24, 1768",
+        "event": "founded",
+        "details": "Trevecca College, her school for training preachers, opened by George Whitefield."
+      },
+      {
+        "date": "Jun 17, 1791",
+        "event": "death",
+        "details": "Died at her house in Spa Fields, London, aged 83."
+      }
+    ],
+    "nationality": "English",
+    "era": "18th Century",
+    "region": "UK/Ireland",
+    "tradition": "Calvinistic Methodist (Countess of Huntingdon's Connexion)",
+    "flagged": true,
+    "footnote": "The Countess became a slave owner in 1770, when she inherited George Whitefield’s estates in Georgia and South Carolina, including the Bethesda orphanage, and she bought more enslaved people to work for the orphanage’s benefit. She did so while helping to publish the writings of Phillis Wheatley, Ukawsaw Gronniosaw and Olaudah Equiano, all of whom had been enslaved. Holding people made in God’s image as property was a grave moral failure at odds with the gospel she gave her fortune to spread, and it is acknowledged here plainly alongside her part in the Evangelical Revival.",
+    "topics": [
+      "revival",
+      "conversion",
+      "generosity",
+      "stewardship",
+      "gospel",
+      "preaching"
+    ],
+    "hymns": [],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Selina_Hastings,_Countess_of_Huntingdon",
+    "source_summary": "Selina Hastings, née Shirley (24 August 1707 – 17 June 1791), English Methodist leader. Married the 9th Earl of Huntingdon 1728; joined the first Methodist society at Fetter Lane 1739; widowed 1746. Whitefield was her chaplain. Founded 64 chapels (first at Brighton 1761) and Trevecca College (1768); estimated to have spent over £100,000. Supported publication of Phillis Wheatley, Gronniosaw and Equiano, yet inherited Whitefield's Georgia and South Carolina estates in 1770, became a slave owner and bought more enslaved people. Supplementary: DNB (Overton, 1891) for marriage date, conversion through Lady Margaret Hastings, sale of jewels, deaths of two sons from smallpox in 1743, Trevecca opening and burial at Ashby-de-la-Zouch; Evangelical Times for Lady Margaret's words.",
+    "adult_story": "Selina Shirley was born into the English aristocracy in 1707 and married the Earl of Huntingdon in 1728. She was known for her charity, but it gave her no peace. Then her sister-in-law Lady Margaret Hastings remarked that since she had known the Lord Jesus Christ for salvation, she had been \"as happy as an angel.\" During an illness Selina turned to Christ in prayer for that same joy. In 1739 she joined the first Methodist society in London, and she befriended [[John|john-wesley]] and [[Charles Wesley|charles-wesley]].\n\nAfter her husband died in 1746, she gave herself to the revival. She made [[George Whitefield|george-whitefield]] her chaplain and opened her London house so that he could preach to the nobility. [[Isaac Watts|isaac-watts]], [[Philip Doddridge|philip-doddridge]] and [[Augustus Toplady|augustus-toplady]] were among her friends. She founded 64 chapels and, in 1768, Trevecca College in Wales to train preachers.\n\nIn 1761 she sold her jewels to pay for her first regular chapel, at Brighton. In all she is thought to have spent over £100,000 on gospel work. Yet her record is not spotless: she also owned enslaved people in America, a grave wrong. Her hope, like ours, could never rest on generosity or rank, but only on the Saviour she had trusted, whose grace is for sinners.",
+    "family_story": "Selina was a countess, with a grand house and beautiful jewels. She did many kind things, but she wasn't happy inside. Then her sister-in-law told her that knowing Jesus had made her \"as happy as an angel.\" When Selina was ill in bed, she prayed and trusted Jesus too.\n\nAfter that she wanted everyone to hear about him. She invited lords and ladies to her home to hear [[George Whitefield|george-whitefield]] preach. She even sold her jewels to build a chapel!\n\nSelina also did something very wrong: she owned enslaved people in America. Being rich or generous could not make her right with God. Only Jesus can, and he saves everyone who trusts in him.",
+    "image": {
+      "file": "selina-hastings.jpg",
+      "prompt_used": "Portrait of Selina Hastings, Countess of Huntingdon, English Methodist leader, circa 1770, older woman with long oval face and dark hair under a white lace-trimmed cap, white neckerchief and dark shawl, thoughtful direct gaze, historically accurate Georgian dress",
+      "prompt_image_source": "https://commons.wikimedia.org/wiki/File:Selina_Hastings_Countess_of_Huntington_npg_4224.jpg — unidentified painter, c. 1770, National Portrait Gallery (NPG 4224); public domain",
+      "caption": "AI-generated image — no copyright claimed",
+      "redistribution_safe": true,
+      "redistribution_note": "Painting c. 1770 by an unidentified artist — clear public-domain claim on Commons, no caveat."
+    },
+    "memorials": [
+      {
+        "type": "gravestone",
+        "name": "Burial place of the Countess of Huntingdon — St Helen's Church",
+        "address": "St Helen's Church, Church Yard, Ashby-de-la-Zouch, Leicestershire LE65 1AA, England",
+        "lat": 52.7474,
+        "lng": -1.4668
+      },
+      {
+        "type": "church",
+        "name": "Countess of Huntingdon's Chapel, Bath — opened 1765",
+        "address": "The Paragon, Bath BA1 5NA, England",
+        "lat": 51.3868,
+        "lng": -2.3605
+      },
+      {
+        "type": "archive",
+        "name": "Papers of Selina, Countess of Huntingdon — Westminster College, Cambridge (Cheshunt Foundation Archives)",
+        "address": "Westminster College, Madingley Road, Cambridge CB3 0AA, England",
+        "lat": 52.2107,
+        "lng": 0.1116,
+        "open_to_public": false
+      }
+    ],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
+  },
+  {
+    "id": "hannah-more",
+    "name": "Hannah More",
+    "born": 1745,
+    "born_approximate": false,
+    "died": 1833,
+    "died_approximate": false,
+    "significant_dates": [
+      {
+        "date": "Feb 2, 1745",
+        "event": "birth",
+        "details": "Born at Fishponds, near Bristol."
+      },
+      {
+        "date": "1788",
+        "event": "published",
+        "details": "Published Slavery, a poem against the slave trade."
+      },
+      {
+        "date": "1789",
+        "event": "founded",
+        "details": "Began Sunday schools at Cheddar with her sister Martha."
+      },
+      {
+        "date": "1795",
+        "event": "published",
+        "details": "Launched the Cheap Repository Tracts; over two million sold by March 1796."
+      },
+      {
+        "date": "Sep 7, 1833",
+        "event": "death",
+        "details": "Died at Clifton, Bristol, aged 88."
+      }
+    ],
+    "nationality": "English",
+    "era": "18th Century",
+    "region": "UK/Ireland",
+    "tradition": "Anglican evangelical",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "education",
+      "social reform",
+      "justice",
+      "conversion",
+      "Scripture",
+      "service"
+    ],
+    "hymns": [],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hannah_More",
+    "source_summary": "Hannah More (2 February 1745 – 7 September 1833), English writer, philanthropist and evangelical. Playwright in the circle of Garrick and Johnson (Percy, 1777). Moved to graver, evangelical writing in the 1780s; associated with Wilberforce, Macaulay and the Clapham Sect; Slavery, a Poem (1788); Cheap Repository Tracts (1795–98). Founded schools in Somerset with her sister Martha; the schools taught reading but 'no writing for the poor'. Left about £30,000, chiefly to charitable and religious societies; buried at Wrington. Supplementary: DNB (Leslie Stephen, 1894) for the 1780 influence of Newton's Cardiphonia, the August 1789 Cheddar visit with Wilberforce and the 500 children; quotation from More, Practical Piety (1811), checked against the archive.org text.",
+    "adult_story": "Hannah More was born near Bristol in 1745, a schoolmaster's daughter. By her thirties she was a celebrated London playwright, a friend of David Garrick and Samuel Johnson. In 1780 she read the letters of [[John Newton|john-newton]] and was deeply impressed. Over the following years she turned from the theatre towards a life shaped by evangelical faith.\n\nShe became a close friend of [[William Wilberforce|william-wilberforce]], and her poem Slavery appeared in 1788 as the campaign against the slave trade was gathering strength. Her Cheap Repository Tracts, short and lively stories for ordinary readers, sold more than two million copies within about a year. Later books such as Practical Piety pressed readers beyond respectable religion. She commended writing that shows us \"our absolute need of a Redeemer\" and that there is \"no other refuge, no other salvation.\"\n\nIn August 1789 Wilberforce visited Cheddar with Hannah and her sisters. The sisters resolved to open Sunday schools in the district. Despite opposition from farmers and clergy, they had some five hundred children learning by the end of the year. Hannah shared the class assumptions of her age and would not have the poor taught to write. But she wanted them to read the Bible, and there to meet the Redeemer she knew she needed as much as they did.",
+    "family_story": "Hannah More was a famous writer in London. Crowds came to see her plays. But as she read the letters of [[John Newton|john-newton]], who wrote Amazing Grace, she began to care about something far better than being famous: knowing Jesus.\n\nHannah used her writing to speak out against the slave trade with her friend [[William Wilberforce|william-wilberforce]]. Then she and her sisters started schools in the villages around Cheddar. Some farmers grumbled, but soon five hundred children were learning about the Bible!\n\nHannah knew that being clever, famous or even kind can't save anyone. She wrote that we all need a Redeemer. His name is Jesus, and there is no other way to be saved.",
+    "image": {
+      "file": "hannah-more.jpg",
+      "prompt_used": "Portrait of Hannah More, English evangelical writer, circa 1821, very elderly woman aged 76, white-grey hair in soft pale curls, deeply lined wrinkled kind face, frilled white lace bonnet cap, ruffled white collar and dark Regency gown, gentle intelligent expression",
+      "prompt_image_source": "https://commons.wikimedia.org/wiki/File:Henry_William_Pickersgill_(1782-1875)_-_Hannah_More_(1745%E2%80%931833)_-_922269_-_National_Trust.jpg — Henry William Pickersgill, 1821, National Trust; public domain",
+      "caption": "AI-generated image — no copyright claimed",
+      "redistribution_safe": true,
+      "redistribution_note": "Painted 1821 by H. W. Pickersgill (d. 1875) — clear public-domain claim on Commons, no caveat."
+    },
+    "memorials": [
+      {
+        "type": "gravestone",
+        "name": "Grave of Hannah More and her sisters — All Saints' Church, Wrington (with a bust of her in the south porch)",
+        "address": "All Saints' Church, Wrington, North Somerset BS40 5LF, England",
+        "lat": 51.361,
+        "lng": -2.7657
+      },
+      {
+        "type": "archive",
+        "name": "Papers of Hannah More — William Andrews Clark Memorial Library, UCLA (Hannah More Collection)",
+        "address": "2520 Cimarron Street, Los Angeles, CA 90018, USA",
+        "lat": 34.0333,
+        "lng": -118.3148,
+        "open_to_public": false
+      }
+    ],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
+  },
+  {
+    "id": "catherine-booth",
+    "name": "Catherine Booth",
+    "born": 1829,
+    "born_approximate": false,
+    "died": 1890,
+    "died_approximate": false,
+    "significant_dates": [
+      {
+        "date": "Jan 17, 1829",
+        "event": "birth",
+        "details": "Born Catherine Mumford in Ashbourne, Derbyshire."
+      },
+      {
+        "date": "Jun 16, 1855",
+        "event": "marriage",
+        "details": "Married William Booth at Stockwell Green Congregational Church, London."
+      },
+      {
+        "date": "1859",
+        "event": "published",
+        "details": "Published Female Ministry, defending women's right to preach the gospel."
+      },
+      {
+        "date": "1865",
+        "event": "founded",
+        "details": "Began The Christian Mission in London's East End with her husband William."
+      },
+      {
+        "date": "Oct 4, 1890",
+        "event": "death",
+        "details": "Died of breast cancer at Clacton-on-Sea, aged 61."
+      }
+    ],
+    "nationality": "English",
+    "era": "19th Century",
+    "region": "UK/Ireland",
+    "tradition": "Methodist / Salvation Army",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "assurance",
+      "preaching",
+      "evangelism",
+      "compassion",
+      "holiness",
+      "social reform"
+    ],
+    "hymns": [],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Catherine_Booth",
+    "source_summary": "Catherine Booth, née Mumford (17 January 1829 – 4 October 1890), co-founder with William Booth of The Salvation Army and known as its 'Mother'. Read the Bible through eight times before twelve; spinal curvature in adolescence; met William 1851, married 16 June 1855; eight children. Female Ministry (1859); first preached at Gateshead 1860; The Christian Mission 1865, renamed The Salvation Army 1878. Died of breast cancer; buried Abney Park. Supplementary: Booth-Tucker, The Life of Catherine Booth (1892), for her own account of finding assurance through a Charles Wesley hymn. Sources conflict on the year of that experience (DNB: 1844; others 1845 or 1846), so no 'saved' date is given.",
+    "adult_story": "Catherine Mumford was born in Derbyshire in 1829 to Methodist parents and is said to have read the Bible through eight times before she was twelve. Yet as a teenager she agonised over whether she was saved, pacing her room late into the night. One morning she opened her hymn book at a line by [[Charles Wesley|charles-wesley]]: \"My God, I am Thine! What a comfort Divine.\" The words she had often sung came home to her. \"I no longer hoped that I was saved,\" she recalled, \"I was certain of it.\"\n\nIn 1855 she married [[William Booth|william-booth]]. Together they began The Christian Mission in London's East End in 1865, which became the Salvation Army in 1878. She helped to shape its beliefs, designed its flag, organised cheap meals for the poor and pressed Queen Victoria for laws to protect girls. She is remembered as the \"Mother of The Salvation Army.\"\n\nCatherine was extremely nervous of speaking. But in 1860, as William finished preaching at Gateshead, she rose and asked to \"say a word,\" confessing that timidity had kept her from her calling. She preached that same evening, and went on to become one of the best-known preachers of her day. Her confidence was not in herself. It was in the Saviour who had made her certain, and who receives all who trust him.",
+    "family_story": "Catherine loved the Bible. People say she had read it all the way through eight times before she was twelve! But she still worried: was she really saved? One morning she read a hymn that began, \"My God, I am Thine.\" Suddenly she was sure. Jesus was her Saviour, and she ran to tell her mother.\n\nCatherine married [[William Booth|william-booth]], and together they started the Salvation Army to help poor people and tell them about Jesus. Catherine was very shy, but one day she stood up in church and asked to speak. God used her words to help many people trust in Jesus, who welcomes everyone who comes to him.",
+    "image": {
+      "file": "catherine-booth.jpg",
+      "prompt_used": "Portrait of Catherine Booth, co-founder of the Salvation Army, circa 1880s, woman in her fifties with a gentle strong-featured face, dark curled hair, wearing a Victorian Salvation Army bonnet tied with a ribbon bow and a high-collared dark dress with brooch, warm steady expression",
+      "prompt_image_source": "https://commons.wikimedia.org/wiki/File:Catherinebooth.jpg — unknown photographer, dated 1890; public domain",
+      "caption": "AI-generated image — no copyright claimed",
+      "redistribution_safe": false,
+      "redistribution_note": "Commons marks it public domain, but the photographer is unknown and the file is only 381×480 px."
+    },
+    "memorials": [
+      {
+        "type": "gravestone",
+        "name": "Grave of Catherine and William Booth — Abney Park Cemetery",
+        "address": "Abney Park Cemetery, Stoke Newington High Street, London N16 0LH, England",
+        "lat": 51.5626,
+        "lng": -0.0778
+      },
+      {
+        "type": "statue",
+        "name": "Catherine Booth statue — Mile End Road",
+        "address": "Mile End Road, Stepney, London E1 4UJ, England",
+        "lat": 51.5204,
+        "lng": -0.0543
+      },
+      {
+        "type": "statue",
+        "name": "Catherine Booth statue — William Booth College",
+        "address": "Champion Park, Denmark Hill, London SE5 8BQ, England",
+        "lat": 51.4675,
+        "lng": -0.0878
+      },
+      {
+        "type": "archive",
+        "name": "Papers of Catherine Booth — Salvation Army International Heritage Centre",
+        "address": "William Booth College, Champion Park, London SE5 8BQ, England",
+        "lat": 51.4675,
+        "lng": -0.0878,
+        "open_to_public": false
+      }
+    ],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
+  },
+  {
+    "id": "anne-bradstreet",
+    "name": "Anne Bradstreet",
+    "born": 1612,
+    "born_approximate": false,
+    "died": 1672,
+    "died_approximate": false,
+    "significant_dates": [
+      {
+        "date": "Mar 8, 1612",
+        "event": "birth",
+        "details": "Born Anne Dudley in England, to a Puritan family."
+      },
+      {
+        "date": "Jun 14, 1630",
+        "event": "other",
+        "details": "Arrived at Salem, Massachusetts, with the Winthrop Fleet."
+      },
+      {
+        "date": "1650",
+        "event": "published",
+        "details": "The Tenth Muse Lately Sprung Up in America published in London."
+      },
+      {
+        "date": "Jul 10, 1666",
+        "event": "other",
+        "details": "Her home in North Andover burned down, prompting one of her best-known poems."
+      },
+      {
+        "date": "Sep 16, 1672",
+        "event": "death",
+        "details": "Died in North Andover, Massachusetts, aged 60."
+      }
+    ],
+    "nationality": "English / American",
+    "era": "17th Century",
+    "region": "North America",
+    "tradition": "Puritan (Congregationalist)",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "suffering",
+      "hope",
+      "providence",
+      "marriage and family",
+      "faith",
+      "perseverance"
+    ],
+    "hymns": [],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Anne_Bradstreet",
+    "source_summary": "Anne Bradstreet, née Dudley (March 8, 1612 – September 16, 1672), Puritan poet and the first writer in England's North American colonies to be published. Married Simon Bradstreet at sixteen; emigrated on the Arbella 1630; eight children. The Tenth Muse was published in London in 1650; Several Poems appeared posthumously in 1678. Her home burned July 10, 1666. Her grave's location is uncertain, probably the Old Burying Ground, North Andover. No life portrait is known. Quotations from 'Upon the Burning of Our House' and her letter to her children checked against the texts printed in Helen Campbell, Anne Bradstreet and Her Time (1891), chapters XVI–XVII (Wikisource); spelling modernised.",
+    "adult_story": "Anne Dudley was born in England in 1612 to a Puritan family and married Simon Bradstreet at sixteen. In 1630 they sailed for Massachusetts, where many colonists had died of sickness or hunger the winter before. She later admitted that at first her \"heart rose\" against this new world, until she was convinced it was God's way and submitted to it.\n\nAmid frequent illness and the raising of eight children, Anne wrote poetry. In 1650 her brother-in-law had her poems published in London as The Tenth Muse Lately Sprung Up in America, making her the first published writer from England's North American colonies. Her finest later poems, including \"To My Dear and Loving Husband,\" speak of marriage, children, loss and faith.\n\nOn the night of July 10, 1666, she woke to the cry of fire and watched her home burn. In the poem that followed she did not hide her grief for what she had lost. But she blessed the God who \"gave and took,\" and lifted her eyes to another house, permanent in heaven: \"It's purchased and paid for too / By him who hath enough to do.\" It was a prize beyond price, she wrote, \"yet by his gift is made thine own.\" Anne's hope lay in what Christ had bought, and it could not burn.",
+    "family_story": "Anne Bradstreet sailed from England to America in 1630, when she was just eighteen. Life there was hard. She was often ill, and she had eight children to care for. But Anne loved writing poems, and she became the first person in England's American colonies to have a book of poetry published!\n\nOne night in 1666 she woke to shouts of \"Fire!\" Her house burned to the ground. Anne was very sad, and she wrote a poem about it. She remembered that she had another home, in heaven, that no fire could touch. She hadn't earned it. Jesus had paid for it, and he gives it freely to all who trust him.",
+    "image": null,
+    "memorials": [
+      {
+        "type": "monument",
+        "name": "Anne Bradstreet memorial marker — Old Burying Ground (her grave's exact location is uncertain)",
+        "address": "Academy Road and Osgood Street, North Andover, MA 01845, USA",
+        "lat": 42.688,
+        "lng": -71.116
+      },
+      {
+        "type": "monument",
+        "name": "Bradstreet Gate — Harvard Yard",
+        "address": "Beside Canaday Hall, Harvard Yard, Cambridge, MA 02138, USA",
+        "lat": 42.3756,
+        "lng": -71.116
+      }
+    ],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
+  },
+  {
+    "id": "johann-sebastian-bach",
+    "name": "Johann Sebastian Bach",
+    "born": 1685,
+    "born_approximate": false,
+    "died": 1750,
+    "died_approximate": false,
+    "significant_dates": [
+      {
+        "date": "Mar 31, 1685",
+        "event": "birth",
+        "details": "Born in Eisenach, Germany (21 March in the Old Style calendar)."
+      },
+      {
+        "date": "1723",
+        "event": "other",
+        "details": "Appointed Thomaskantor, directing music for Leipzig's main churches."
+      },
+      {
+        "date": "Apr 11, 1727",
+        "event": "other",
+        "details": "St Matthew Passion first performed, on Good Friday, in Leipzig."
+      },
+      {
+        "date": "Jul 28, 1750",
+        "event": "death",
+        "details": "Died in Leipzig, aged 65, after complications from eye surgery."
+      }
+    ],
+    "nationality": "German",
+    "era": "18th Century",
+    "region": "Europe",
+    "tradition": "Lutheran",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "worship",
+      "cross",
+      "praise",
+      "Scripture",
+      "devotion",
+      "grace"
+    ],
+    "hymns": [],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+    "source_summary": "Johann Sebastian Bach (31 March [O.S. 21 March] 1685 – 28 July 1750), German composer. Orphaned at ten; church posts at Arnstadt and Mühlhausen; courts of Weimar and Köthen; Thomaskantor in Leipzig from 1723. Composed hundreds of cantatas, the St John and St Matthew Passions and the Mass in B minor (completed in his last years; a Kyrie–Gloria was presented to the Catholic Dresden court in 1733). A committed Lutheran who taught Luther's Small Catechism; estate included 52 sacred books. First wife died 1720; four of twenty children became composers. Supplementary: Robin A. Leaver, 'Bach and the Bible', Christian History 95 (2007), for the marginal notes in his Calov Bible.",
+    "adult_story": "Johann Sebastian Bach was born in Eisenach, Germany, in 1685, into a family of musicians, and was orphaned at ten. He worked as a church organist and court musician before becoming director of church music in Leipzig in 1723. There he also taught [[Martin Luther|martin-luther]]'s Small Catechism to the boys of St Thomas School. Sorrow marked his home: his first wife died suddenly in 1720, and several of his children died young.\n\nIn Leipzig he composed cantatas for Sunday after Sunday, setting Scripture and Lutheran hymns to music. His St Matthew Passion, first performed on Good Friday 1727, leads the listener through the suffering and death of Christ. With the St John Passion and the Mass in B minor, it is counted among the greatest sacred music ever written.\n\nThe clearest window into Bach's heart may be his own Bible commentary, which he marked in red and black ink. Beside the account of the temple being filled with God's glory, he wrote: \"Where there is devotional music, God with his grace is always present.\" That grace, not Bach's genius, is what his church music proclaims. The hymns he set teach sinners to trust the crucified Saviour, whose death does for them what no human work, however beautiful, could ever do.",
+    "family_story": "Johann Sebastian Bach grew up in Germany in a family full of musicians. By the time he was ten, both his parents had died, and his big brother took him in.\n\nJohann became one of the greatest composers who ever lived. He wrote new music for church again and again, so that people could hear the Bible's message in song. One of his most famous pieces tells how Jesus suffered and died on the cross.\n\nJohann also wrote notes in his Bible. One says that when people worship with music, God is there with his grace. Grace is God's free gift: Jesus died to save us, and we simply trust him.",
+    "image": {
+      "file": "johann-sebastian-bach.jpg",
+      "prompt_used": "Portrait of Johann Sebastian Bach, German Lutheran composer, circa 1748, stout man in his early sixties with a full face, strong brow and dark eyes, wearing a curled white powdered wig, white cravat and dark buttoned coat, stern focused expression, historically accurate Baroque dress",
+      "prompt_image_source": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg — Elias Gottlob Haussmann, 1748; public domain",
+      "caption": "AI-generated image — no copyright claimed",
+      "redistribution_safe": true,
+      "redistribution_note": "Painted 1748 by E. G. Haussmann — clear public-domain claim on Commons, no caveat."
+    },
+    "memorials": [
+      {
+        "type": "gravestone",
+        "name": "Grave of Johann Sebastian Bach — St Thomas Church (Thomaskirche)",
+        "address": "Thomaskirchhof 18, 04109 Leipzig, Germany",
+        "lat": 51.3393,
+        "lng": 12.3726
+      },
+      {
+        "type": "museum",
+        "name": "Bach Museum Leipzig",
+        "address": "Thomaskirchhof 15/16, 04109 Leipzig, Germany",
+        "lat": 51.3388,
+        "lng": 12.3723,
+        "open_to_public": true
+      },
+      {
+        "type": "museum",
+        "name": "Bachhaus Eisenach",
+        "address": "Frauenplan 21, 99817 Eisenach, Germany",
+        "lat": 50.9714,
+        "lng": 10.3224,
+        "open_to_public": true
+      },
+      {
+        "type": "church",
+        "name": "Johann-Sebastian-Bach-Kirche, Arnstadt — where he was organist from 1703",
+        "address": "An der Neuen Kirche, 99310 Arnstadt, Germany",
+        "lat": 50.8343,
+        "lng": 10.9464
+      }
+    ],
     "review": {
       "human_reviewed": false,
       "reviewed_by": "",
