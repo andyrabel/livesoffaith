@@ -3707,5 +3707,25 @@
     "answer": "Martin Luther",
     "person_id": "johann-sebastian-bach",
     "difficulty": 5
+  },
+  {
+    "question": "Who wrote the hymn \"Now Thank We All Our God\"?",
+    "answer": "Martin Rinkart",
+    "person_id": "martin-rinkart",
+    "difficulty": 5,
+    "hymn_id": "now-thank-we-all-our-god"
+  },
+  {
+    "question": "\"Now Thank We All Our God\" was first printed as a prayer for what daily occasion?",
+    "answer": "Mealtimes (a table grace)",
+    "person_id": "martin-rinkart",
+    "difficulty": 5,
+    "hymn_id": "now-thank-we-all-our-god"
+  },
+  {
+    "question": "During which war did Martin Rinkart serve as a pastor in the walled town of Eilenburg?",
+    "answer": "The Thirty Years' War",
+    "person_id": "martin-rinkart",
+    "difficulty": 5
   }
 ]

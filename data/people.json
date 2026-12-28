@@ -17290,5 +17290,98 @@
       "reviewed_by": "",
       "reviewed_date": ""
     }
+  },
+  {
+    "id": "martin-rinkart",
+    "name": "Martin Rinkart",
+    "born": 1586,
+    "born_approximate": false,
+    "died": 1649,
+    "died_approximate": false,
+    "significant_dates": [
+      {
+        "date": "Apr 23, 1586",
+        "event": "birth",
+        "details": "Born in Eilenburg, Saxony (some sources give 23 or 24 April)."
+      },
+      {
+        "date": "1617",
+        "event": "other",
+        "details": "Returned to Eilenburg as archdeacon, serving there until his death."
+      },
+      {
+        "date": "1636",
+        "event": "published",
+        "details": "Published \"Nun danket alle Gott\" (Now Thank We All Our God) as a mealtime prayer."
+      },
+      {
+        "date": "Feb 24, 1639",
+        "event": "other",
+        "details": "Led a prayer service in Eilenburg as Swedish forces threatened to plunder the town."
+      },
+      {
+        "date": "Dec 8, 1649",
+        "event": "death",
+        "details": "Died in Eilenburg, aged 63."
+      }
+    ],
+    "nationality": "German",
+    "era": "17th Century",
+    "region": "Europe",
+    "tradition": "Lutheran",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "suffering",
+      "faithfulness",
+      "perseverance",
+      "praise",
+      "prayer",
+      "hymn writing"
+    ],
+    "hymns": [
+      "Now Thank We All Our God"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Martin_Rinkart",
+    "source_summary": "Martin Rinkart or Rinckart (23 or 24 April 1586 – 8 December 1649), German Lutheran pastor, poet and musician. Son of a cooper; pupil at St Thomas School, Leipzig, from 1601 and theology student at Leipzig. Cantor (1610) and deacon (1611) at Eisleben, pastor at Erdeborn (1613), archdeacon at Eilenburg from 1617 through the whole Thirty Years' War. In the 1637 plague he was for a time the only clergyman left and buried over 4,000 people (about 4,480 per Julian), including his first wife; famine followed. In 1639 his intercession helped reduce a Swedish ransom demand. Wrote 'Nun danket alle Gott', printed 1636 (NDB dates it c. 1630), and a cycle of seven planned Luther dramas, three printed. Sources: English and German Wikipedia (Martin Rinkart; Now Thank We All Our God; Nikolaikirche Eilenburg); Julian's Dictionary of Hymnology via Hymnary.org; Neue Deutsche Biographie; Catherine Winkworth's account via Hymnology Archive.",
+    "adult_story": "Martin Rinkart was born in 1586 in Eilenburg, Saxony, a cooper's son. He studied at St Thomas School and the university in Leipzig, and served churches around Eisleben before returning to his home town as archdeacon in 1617. The Thirty Years' War broke out the next year. He stayed at his post through all of it.\n\nA gifted musician and poet, Rinkart planned seven plays about [[Martin Luther|martin-luther]] and the Reformation, but he is remembered for one hymn, \"Now Thank We All Our God.\" [[Johann Sebastian Bach|johann-sebastian-bach]] later set it to music several times.\n\nEilenburg was a walled town, crowded with refugees. When plague struck in 1637, Rinkart was for a time the only clergyman left. He sometimes buried forty or fifty people in a day, and more than 4,000 in all. His own wife was among the dead. Famine came next, and he gave away almost everything he had to feed the hungry. In 1639 Swedish troops demanded a crushing ransom. When his pleas failed, Rinkart led the people in prayer, and the demand was greatly reduced.\n\nHis hymn had been printed the year before the plague. He did not thank God because life was easy, nor did his labours earn God's favour. His thanks rested on the Father who gives his Son and keeps his people \"in his grace,\" in this world and the next.",
+    "family_story": "Martin Rinkart was a pastor in Eilenburg, a German town with high walls. During a long and terrible war, frightened people crowded inside to be safe.\n\nIn 1637 a deadly sickness spread through the town. The other pastors died or went away, but Martin stayed. He comforted the dying and buried thousands of people, even his own wife. When food ran out, he shared nearly all he had.\n\nMartin also wrote a thank-you prayer for mealtimes. It became the hymn \"Now Thank We All Our God.\"\n\nHow could he be thankful in such hard times? He knew that God's love had not changed. God gave his own Son, Jesus, to save everyone who trusts in him, and no war or sickness can take that away.",
+    "image": {
+      "file": "martin-rinkart.jpg",
+      "prompt_used": "Portrait of Martin Rinkart, German Lutheran pastor, circa 1640, man in his fifties with short dark hair combed forward, furrowed brow, moustache and full greying beard, wearing a white pleated ruff collar and plain black clerical gown, solemn steadfast expression, historically accurate early 17th century dress",
+      "prompt_image_source": "https://commons.wikimedia.org/wiki/File:Martin_Rinckart.jpg — painting, artist and date not stated; marked public domain (PD-old-100) on Commons",
+      "caption": "AI-generated image — no copyright claimed",
+      "redistribution_safe": false,
+      "redistribution_note": "Commons marks it PD-old-100 but gives no artist or painting date (the \"1586\" date is his birth year), so public-domain status cannot be confirmed. Reference only."
+    },
+    "memorials": [
+      {
+        "type": "gravestone",
+        "name": "Grave of Martin Rinkart — Nikolaikirche, the church he served from 1617 to 1649",
+        "address": "Nikolaiplatz 1, 04838 Eilenburg, Germany",
+        "lat": 51.4593,
+        "lng": 12.6335
+      },
+      {
+        "type": "museum",
+        "name": "Stadtmuseum Eilenburg (Roter Hirsch) — town museum with Rinkart items in its collection",
+        "address": "Torgauer Straße 40, 04838 Eilenburg, Germany",
+        "lat": 51.4605,
+        "lng": 12.6348,
+        "open_to_public": true
+      },
+      {
+        "type": "church",
+        "name": "Annenkirche, Eisleben — where he was deacon from 1611",
+        "address": "Annenkirchplatz, 06295 Lutherstadt Eisleben, Germany",
+        "lat": 51.5291,
+        "lng": 11.537
+      }
+    ],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
   }
 ]

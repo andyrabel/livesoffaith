@@ -852,5 +852,19 @@
     "label": "wrote the catechism taught by",
     "type": "influence",
     "mutual": false
+  },
+  {
+    "from": "martin-luther",
+    "to": "martin-rinkart",
+    "label": "inspired a cycle of plays by",
+    "type": "influence",
+    "mutual": false
+  },
+  {
+    "from": "martin-rinkart",
+    "to": "johann-sebastian-bach",
+    "label": "wrote a hymn later set to music by",
+    "type": "influence",
+    "mutual": false
   }
 ]

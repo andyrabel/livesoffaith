@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-12-27. 212 people.
+Generated 2026-12-27. 213 people.
 
 ---
 
@@ -2345,6 +2345,24 @@ He died in Eisleben in February 1546 — in the town where he was born. He left 
 
 ---
 
+## Martin Rinkart (1586–1649)
+
+URL: https://livesoffaith.org/person.html?id=martin-rinkart
+Wikipedia: https://en.wikipedia.org/wiki/Martin_Rinkart
+Nationality: German · Tradition: Lutheran · Region: Europe · Era: 17th Century
+Topics: suffering, faithfulness, perseverance, praise, prayer, hymn writing
+Hymns: Now Thank We All Our God
+
+Martin Rinkart was born in 1586 in Eilenburg, Saxony, a cooper's son. He studied at St Thomas School and the university in Leipzig, and served churches around Eisleben before returning to his home town as archdeacon in 1617. The Thirty Years' War broke out the next year. He stayed at his post through all of it.
+
+A gifted musician and poet, Rinkart planned seven plays about Martin Luther and the Reformation, but he is remembered for one hymn, "Now Thank We All Our God." Johann Sebastian Bach later set it to music several times.
+
+Eilenburg was a walled town, crowded with refugees. When plague struck in 1637, Rinkart was for a time the only clergyman left. He sometimes buried forty or fifty people in a day, and more than 4,000 in all. His own wife was among the dead. Famine came next, and he gave away almost everything he had to feed the hungry. In 1639 Swedish troops demanded a crushing ransom. When his pleas failed, Rinkart led the people in prayer, and the demand was greatly reduced.
+
+His hymn had been printed the year before the plague. He did not thank God because life was easy, nor did his labours earn God's favour. His thanks rested on the Father who gives his Son and keeps his people "in his grace," in this world and the next.
+
+---
+
 ## Martyn Lloyd-Jones (1899–1981)
 
 URL: https://livesoffaith.org/person.html?id=martyn-lloyd-jones
@@ -3409,7 +3427,7 @@ His faith was not incidental to his political work — it was its source. His li
 
 # Hymn Stories
 
-The documented history behind 96 individual hymns — who wrote them, when, and the Scripture that shaped them.
+The documented history behind 97 individual hymns — who wrote them, when, and the Scripture that shaped them.
 
 ---
 
@@ -4362,6 +4380,26 @@ Robert Lowry wrote both the words and the music of "Nothing But the Blood of Jes
 The hymn is built for a crowd to learn quickly. It asks a question, "What can wash away my sin?", and gives the answer, "Nothing but the blood of Jesus." Then it asks another, and the answer does not change. Verse by verse Lowry sets aside every other hope, including "naught of good that I have done," until only Christ is left.
 
 Behind it stands Hebrews 9, which compares the sacrifices of the old covenant with the death of Christ and declares that "without shedding of blood is no remission." Those sacrifices were repeated year after year. Christ offered himself once, and his offering was enough. The hymn's repetition therefore makes a serious point. Pardon, cleansing, peace and righteousness do not come from different places, some from Christ and some from our own efforts. They all come from him, and they are received by faith.
+
+---
+
+## Now Thank We All Our God (c. 1630-1636)
+
+URL: https://livesoffaith.org/hymn.html?id=now-thank-we-all-our-god
+Writer: Martin Rinkart (https://livesoffaith.org/person.html?id=martin-rinkart)
+Scripture basis: Ecclesiasticus (Sirach) 50:22-24, Apocrypha; 1 Thessalonians 5:18 (thematic)
+Wikipedia: https://en.wikipedia.org/wiki/Now_Thank_We_All_Our_God
+Topics: praise, worship, faithfulness
+
+It is often said that Martin Rinkart wrote "Now Thank We All Our God" to celebrate the peace that ended the Thirty Years' War in 1648. In fact it was in print by 1636, in his Jesu Hertz-Büchlein, under the heading "little table prayer." It began as grace at mealtimes, written while the war still raged.
+
+The next year plague swept through Eilenburg, where Rinkart was a pastor. He buried more than 4,000 people, his wife among them. By the time peace came, his table prayer was widely sung.
+
+Its first two verses follow a passage in Ecclesiasticus, a book of the Apocrypha, that calls people to bless God for his care from the womb onward and to ask him for peace. Lutherans did not count the book as Scripture but valued it for reading. The third verse gives praise to the Father, the Son and the Holy Spirit. The tune was published by Johann Crüger in 1647 and is usually credited to him. Catherine Winkworth made the familiar English translation in the nineteenth century.
+
+A famous story that the whole Prussian army sang it after the Battle of Leuthen in 1757 is doubted by historians.
+
+The hymn does not pretend that life is painless. It asks God to "keep us in his grace, and guide us when perplexed." Such thanks rests on God's grace, given to us in Christ, and not on our circumstances.
 
 ---
 

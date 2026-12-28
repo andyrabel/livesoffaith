@@ -1929,6 +1929,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://livesoffaith.org/person.html?id=martin-rinkart</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://livesoffaith.org/images/portraits/martin-rinkart.jpg</image:loc>
+      <image:caption>Portrait of Martin Rinkart</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://livesoffaith.org/hymn.html?id=amazing-grace</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
@@ -2500,6 +2510,12 @@
   </url>
   <url>
     <loc>https://livesoffaith.org/hymn.html?id=five-oclock-in-the-morning-in-china</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://livesoffaith.org/hymn.html?id=now-thank-we-all-our-god</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
