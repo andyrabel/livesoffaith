@@ -11,6 +11,7 @@ For worship leaders, Bible teachers, and families seeking Christ-centred biograp
 - [Memorial map](https://livesoffaith.org/map.html): interactive map of gravestones, statues, plaques, and monuments, with a heritage tour planner.
 - [Full plain-text biographies](https://livesoffaith.org/llms-full.txt): every person's full story text in one file, for deep grounding.
 - [Hymn stories](https://livesoffaith.org/hymns.html): the documented history behind individual hymns — who wrote them, when, and the Scripture that shaped them.
+- [Christmas carols](https://livesoffaith.org/carols.html): the stories behind well-known Christmas carols.
 - [Timeline](https://livesoffaith.org/timeline.html): interactive lifespan comparison of every profiled person, set against major events in church and world history.
 - [Connections](https://livesoffaith.org/connections.html): an interactive graph of documented relationships between profiled people — conversions, mentorships, marriages, collaborations, and shared martyrdoms — centered on a person you choose.
 - [Quiz](https://livesoffaith.org/quiz.html): a build-your-own 10-question quiz about the people and hymns on the site, printable for worship, Sunday school, or family use.
@@ -242,6 +243,8 @@ For worship leaders, Bible teachers, and families seeking Christ-centred biograp
 - [Amazing Grace (1772/1773)](https://livesoffaith.org/hymn.html?id=amazing-grace): written by John Newton, grounded in 1 Chronicles 17:16-17.
 - [Amazing Love (And Can It Be) (1738)](https://livesoffaith.org/hymn.html?id=amazing-love): written by Charles Wesley, grounded in Acts 12:6-11.
 - [Angels from the Realms of Glory (1816)](https://livesoffaith.org/hymn.html?id=angels-from-the-realms-of-glory): written by James Montgomery, grounded in Luke 2:8-14.
+- [As with Gladness Men of Old (1859)](https://livesoffaith.org/hymn.html?id=as-with-gladness-men-of-old): written by William Chatterton Dix, grounded in Matthew 2:1-12.
+- [Away in a Manger (c. 1882)](https://livesoffaith.org/hymn.html?id=away-in-a-manger): written by Unknown, grounded in Luke 2:7.
 - [Beauty for Brokenness (God of the Poor) (1993)](https://livesoffaith.org/hymn.html?id=beauty-for-brokenness): written by Graham Kendrick, grounded in Isaiah 61:1-3.
 - [Blessed Assurance (1873)](https://livesoffaith.org/hymn.html?id=blessed-assurance): written by Fanny Crosby, grounded in Romans 8:16.
 - [Brightest and Best (1811)](https://livesoffaith.org/hymn.html?id=brightest-and-best): written by Reginald Heber, grounded in Matthew 2:1-12.
@@ -256,6 +259,7 @@ For worship leaders, Bible teachers, and families seeking Christ-centred biograp
 - [From Heaven Above to Earth I Come (1534/1535)](https://livesoffaith.org/hymn.html?id=from-heaven-above-to-earth-i-come): written by Martin Luther, grounded in Luke 2:8-18.
 - [Give Me Jesus (1879)](https://livesoffaith.org/hymn.html?id=give-me-jesus): written by Fanny Crosby, grounded in Philippians 3:8.
 - [Glorious Things of Thee Are Spoken (1779)](https://livesoffaith.org/hymn.html?id=glorious-things-of-thee-are-spoken): written by John Newton, grounded in Psalm 87.
+- [Go Tell It on the Mountain (Traditional (printed early 1900s))](https://livesoffaith.org/hymn.html?id=go-tell-it-on-the-mountain): written by African American spiritual, grounded in Luke 2:8-20.
 - [God Moves in a Mysterious Way (1773)](https://livesoffaith.org/hymn.html?id=god-moves-in-a-mysterious-way): written by William Cowper, grounded in Romans 11:33.
 - [Hail to the Lord's Anointed (1821)](https://livesoffaith.org/hymn.html?id=hail-to-the-lords-anointed): written by James Montgomery, grounded in Psalm 72.
 - [Hark the Glad Sound! (c. 1735 (posthumous 1755))](https://livesoffaith.org/hymn.html?id=hark-the-glad-sound): written by Philip Doddridge, grounded in Luke 4:18-19.
@@ -293,9 +297,11 @@ For worship leaders, Bible teachers, and families seeking Christ-centred biograp
 - [Near to the Heart of God (1901)](https://livesoffaith.org/hymn.html?id=near-to-the-heart-of-god): written by Cleland Boyd McAfee, grounded in Psalm 73:28.
 - [Nothing But the Blood of Jesus (1876)](https://livesoffaith.org/hymn.html?id=nothing-but-the-blood-of-jesus): written by Robert Lowry, grounded in Hebrews 9:22.
 - [Now Thank We All Our God (c. 1630-1636)](https://livesoffaith.org/hymn.html?id=now-thank-we-all-our-god): written by Martin Rinkart, grounded in Ecclesiasticus (Sirach) 50:22-24, Apocrypha; 1 Thessalonians 5:18 (thematic).
+- [O Come, O Come, Emmanuel (1710 (English 1851))](https://livesoffaith.org/hymn.html?id=o-come-o-come-emmanuel): written by Unknown; translated by John Mason Neale, grounded in Isaiah 7:14; Matthew 1:23.
 - [O God of Bethel (c. 1736 (posthumous 1755; revised 1781))](https://livesoffaith.org/hymn.html?id=o-god-of-bethel): written by Philip Doddridge, grounded in Genesis 28:20-22.
 - [O God, Our Help in Ages Past (1708/1719)](https://livesoffaith.org/hymn.html?id=o-god-our-help-in-ages-past): written by Isaac Watts, grounded in Psalm 90.
 - [O Happy Day (c. 1755 (posthumous))](https://livesoffaith.org/hymn.html?id=o-happy-day): written by Philip Doddridge, grounded in Acts 8:35-39.
+- [O Little Town of Bethlehem (1868)](https://livesoffaith.org/hymn.html?id=o-little-town-of-bethlehem): written by Phillips Brooks, grounded in Micah 5:2; Luke 2:4-7.
 - [O Love That Wilt Not Let Me Go (1882)](https://livesoffaith.org/hymn.html?id=o-love-that-wilt-not-let-me-go): written by George Matheson, grounded in Romans 8:38-39.
 - [O for a Closer Walk with God (1769)](https://livesoffaith.org/hymn.html?id=o-for-a-closer-walk-with-god): written by William Cowper, grounded in Genesis 5:24.
 - [Oh Lord, You're Beautiful (1980)](https://livesoffaith.org/hymn.html?id=oh-lord-youre-beautiful): written by Keith Green, grounded in Psalm 27:4.
@@ -326,7 +332,9 @@ For worship leaders, Bible teachers, and families seeking Christ-centred biograp
 - [There Is a Higher Throne (2003)](https://livesoffaith.org/hymn.html?id=there-is-a-higher-throne): written by Kristyn Getty, grounded in Revelation 7:9-10.
 - [There Is a Redeemer (1977/1982)](https://livesoffaith.org/hymn.html?id=there-is-a-redeemer): written by Keith Green, grounded in Job 19:25; John 1:29.
 - [To God Be the Glory (1875)](https://livesoffaith.org/hymn.html?id=to-god-be-the-glory): written by Fanny Crosby, grounded in John 3:16.
+- [We Three Kings (1857 (published 1863))](https://livesoffaith.org/hymn.html?id=we-three-kings): written by John Henry Hopkins Jr., grounded in Matthew 2:1-12.
 - [What Are They Doing in Heaven? (1901)](https://livesoffaith.org/hymn.html?id=what-are-they-doing-in-heaven): written by Charles Albert Tindley, grounded in Revelation 21:4.
+- [What Child Is This? (1865 (published 1871))](https://livesoffaith.org/hymn.html?id=what-child-is-this): written by William Chatterton Dix, grounded in Luke 2:8-20; Matthew 2:1-12.
 - [What a Friend We Have in Jesus (1855)](https://livesoffaith.org/hymn.html?id=what-a-friend-we-have-in-jesus): written by Joseph M. Scriven, grounded in John 15:14-15.
 - [When I Survey the Wondrous Cross (1707)](https://livesoffaith.org/hymn.html?id=when-i-survey-the-wondrous-cross): written by Isaac Watts, grounded in Galatians 6:14.
 - [Your Love Broke Through (1977)](https://livesoffaith.org/hymn.html?id=your-love-broke-through): written by Keith Green, grounded in Luke 15:4-6.

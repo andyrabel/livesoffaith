@@ -507,13 +507,13 @@ function renderHymnOfDay() {
   const today = new Date();
   const seed = `hymn-${today.getFullYear()}-${today.getMonth()}-${today.getDate()}`;
   const hymn = allHymns[seededIndex(seed, allHymns.length)];
-  const writer = hymnWriter(hymn);
+  const writerName = hymnWriterName(hymn);
 
   container.innerHTML = `
     <a class="hymn-of-day" href="hymn.html?id=${escapeHtml(hymn.id)}">
       <span class="hymn-of-day__label">Hymn of the Day</span>
       <span class="hymn-of-day__title">&#8220;${escapeHtml(hymn.title)}&#8221;</span>
-      ${writer ? `<span class="hymn-of-day__writer">${escapeHtml(writer.name)}</span>` : ''}
+      ${writerName ? `<span class="hymn-of-day__writer">${escapeHtml(writerName)}</span>` : ''}
     </a>
   `;
 }
@@ -1951,13 +1951,17 @@ function injectPeopleSeo(people) {
 }
 
 function injectHymnsIndexSeo(hymns) {
-  const pageUrl = `${SITE_URL}/hymns.html`;
+  const carols = hymnIndexIsCarolsOnly();
+  const pageUrl = `${SITE_URL}/${carols ? 'carols' : 'hymns'}.html`;
+  const pageName = carols ? 'Christmas Carol Stories' : 'Hymn Stories';
 
   const itemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    'name': 'Hymn Stories',
-    'description': 'The documented history behind individual hymns — who wrote them, when, and the Scripture that shaped them.',
+    'name': pageName,
+    'description': carols
+      ? 'The documented history behind well-known Christmas carols, and the Scripture that shaped them.'
+      : 'The documented history behind individual hymns — who wrote them, when, and the Scripture that shaped them.',
     'url': pageUrl,
     'numberOfItems': hymns.length,
     'itemListElement': hymns.map((h, i) => ({
@@ -1973,7 +1977,7 @@ function injectHymnsIndexSeo(hymns) {
     '@type': 'BreadcrumbList',
     'itemListElement': [
       { '@type': 'ListItem', 'position': 1, 'name': 'Lives of Faith', 'item': `${SITE_URL}/` },
-      { '@type': 'ListItem', 'position': 2, 'name': 'Hymn Stories', 'item': pageUrl },
+      { '@type': 'ListItem', 'position': 2, 'name': pageName, 'item': pageUrl },
     ],
   };
 
@@ -2212,6 +2216,7 @@ function hymnTitleLinkHtml(title, personId) {
 const hymnFilterState = {
   search: '',
   topic: '',
+  collection: '',
   sort: 'title-az',
 };
 
@@ -2219,9 +2224,26 @@ function hymnWriter(hymn) {
   return allPeople.find(p => p.id === hymn.person_id) || null;
 }
 
-function hymnCardHtml(hymn) {
+// Carols may be by a writer who has no profile on the site (person_id is
+// null); those carry a plain-text writer_name instead. See "Christmas
+// Carols" in CLAUDE.md.
+function hymnWriterName(hymn) {
   const writer = hymnWriter(hymn);
-  const writerName = writer ? writer.name : '';
+  return writer ? writer.name : (hymn.writer_name || '');
+}
+
+// carols.html reuses the hymn index, limited to carols, by putting
+// data-carols-only on its #hymn-grid.
+function hymnIndexIsCarolsOnly() {
+  return Boolean(document.querySelector('#hymn-grid[data-carols-only]'));
+}
+
+function hymnIndexPool() {
+  return hymnIndexIsCarolsOnly() ? allHymns.filter(h => h.carol) : allHymns;
+}
+
+function hymnCardHtml(hymn) {
+  const writerName = hymnWriterName(hymn);
   const badge = hymn.review.human_reviewed
     ? `<span class="badge badge-reviewed" title="Reviewed">&#10003; Reviewed for accuracy</span>`
     : '';
@@ -2254,10 +2276,11 @@ function hymnCardHtml(hymn) {
 function updateHymnResultsCount(count) {
   const el = document.getElementById('hymn-results-count');
   if (!el) return;
-  const total = allHymns.length;
+  const total = hymnIndexPool().length;
+  const kind = hymnIndexIsCarolsOnly() ? 'carol' : 'hymn';
   el.textContent = count === total
-    ? `Showing all ${total} hymn ${total === 1 ? 'story' : 'stories'}`
-    : `Showing ${count} of ${total} hymn stories`;
+    ? `Showing all ${total} ${kind} ${total === 1 ? 'story' : 'stories'}`
+    : `Showing ${count} of ${total} ${kind} stories`;
 }
 
 function applyHymnSortOrder(hymns) {
@@ -2265,11 +2288,7 @@ function applyHymnSortOrder(hymns) {
   if (sort === 'title-az') return hymns.slice().sort((a, b) => a.title.localeCompare(b.title));
   if (sort === 'title-za') return hymns.slice().sort((a, b) => b.title.localeCompare(a.title));
   if (sort === 'writer-az') {
-    return hymns.slice().sort((a, b) => {
-      const wa = hymnWriter(a);
-      const wb = hymnWriter(b);
-      return (wa ? wa.name : '').localeCompare(wb ? wb.name : '');
-    });
+    return hymns.slice().sort((a, b) => hymnWriterName(a).localeCompare(hymnWriterName(b)));
   }
   if (sort === 'popularity') return hymns.slice().sort((a, b) => (hymnPageviews[b.id] || 0) - (hymnPageviews[a.id] || 0));
   return hymns;
@@ -2294,13 +2313,13 @@ function renderHymnCards(hymns) {
 }
 
 function applyHymnFilters() {
-  const { search, topic } = hymnFilterState;
+  const { search, topic, collection } = hymnFilterState;
 
-  const filtered = allHymns.filter(hymn => {
+  const filtered = hymnIndexPool().filter(hymn => {
+    if (collection === 'carols' && !hymn.carol) return false;
     if (search) {
       const q = search.toLowerCase();
-      const writer = hymnWriter(hymn);
-      const writerName = writer ? writer.name.toLowerCase() : '';
+      const writerName = hymnWriterName(hymn).toLowerCase();
       if (!hymn.title.toLowerCase().includes(q) && !writerName.includes(q)) return false;
     }
     if (topic) {
@@ -2315,10 +2334,11 @@ function applyHymnFilters() {
 function initHymnsIndexPage() {
   const searchInput = document.getElementById('hymn-search-input');
   const topicSel = document.getElementById('hymn-filter-topic');
+  const collectionSel = document.getElementById('hymn-filter-collection');
   const sortSel = document.getElementById('hymn-sort-order');
   const clearBtn = document.getElementById('hymn-clear-filters');
 
-  injectHymnsIndexSeo(allHymns);
+  injectHymnsIndexSeo(hymnIndexPool());
   applyHymnFilters();
 
   let searchTimer;
@@ -2340,6 +2360,13 @@ function initHymnsIndexPage() {
     });
   }
 
+  if (collectionSel) {
+    collectionSel.addEventListener('change', () => {
+      hymnFilterState.collection = collectionSel.value;
+      applyHymnFilters();
+    });
+  }
+
   if (sortSel) {
     sortSel.addEventListener('change', () => {
       hymnFilterState.sort = sortSel.value;
@@ -2351,9 +2378,11 @@ function initHymnsIndexPage() {
     clearBtn.addEventListener('click', () => {
       hymnFilterState.search = '';
       hymnFilterState.topic = '';
+      hymnFilterState.collection = '';
       hymnFilterState.sort = 'title-az';
       if (searchInput) searchInput.value = '';
       if (topicSel) topicSel.value = '';
+      if (collectionSel) collectionSel.value = '';
       if (sortSel) sortSel.value = 'title-az';
       applyHymnFilters();
     });
@@ -2363,7 +2392,7 @@ function initHymnsIndexPage() {
 function injectHymnSeo(hymn, writer) {
   const pageUrl = `${SITE_URL}/hymn.html?id=${encodeURIComponent(hymn.id)}`;
   const hymnsUrl = `${SITE_URL}/hymns.html`;
-  const writerName = writer ? writer.name : 'an unknown writer';
+  const writerName = hymnWriterName(hymn) || 'an unknown writer';
   const description = `The story behind "${hymn.title}" (${hymn.year}), written by ${writerName} — grounded in ${hymn.scripture_basis}. Lives of Faith.`;
   const fullTitle = `${hymn.title} — The Story Behind the Hymn — Lives of Faith`;
 
@@ -2443,6 +2472,8 @@ function injectHymnSeo(hymn, writer) {
       'name': writer.name,
       'url': `${SITE_URL}/person.html?id=${encodeURIComponent(writer.id)}`,
     };
+  } else if (hymn.writer_name) {
+    musicCompositionLd['creditText'] = hymn.writer_name;
   }
 
   const articleLd = {
@@ -2540,7 +2571,18 @@ function initHymnPage() {
 
   const writerHtml = writer
     ? `<a href="person.html?id=${escapeHtml(writer.id)}" class="person-link">${escapeHtml(writer.name)}</a>`
-    : 'Unknown';
+    : escapeHtml(hymn.writer_name || 'Unknown');
+  const writerNoteHtml = hymn.writer_note
+    ? `<span class="hymn-writer-note">${escapeHtml(hymn.writer_note)}</span>`
+    : '';
+
+  if (hymn.carol) {
+    const backLink = document.querySelector('.person-page-actions .back-link');
+    if (backLink) {
+      backLink.insertAdjacentHTML('afterend',
+        '<a href="carols.html" class="back-link">All Christmas carols &#8594;</a>');
+    }
+  }
 
   const topics = (hymn.topics || [])
     .map(t => `<span class="topic-tag">${escapeHtml(t)}</span>`)
@@ -2561,7 +2603,7 @@ function initHymnPage() {
         <p class="person-dates">${escapeHtml(hymn.year)}</p>
         <div class="person-meta-grid">
           <span class="person-meta-label">Writer</span>
-          <span class="person-meta-value">${writerHtml}</span>
+          <span class="person-meta-value">${writerHtml}${writerNoteHtml}</span>
           <span class="person-meta-label">Scripture</span>
           <span class="person-meta-value">${escapeHtml(hymn.scripture_basis)}</span>
         </div>

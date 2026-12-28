@@ -230,7 +230,8 @@
       "human_reviewed": false,
       "reviewed_by": "",
       "reviewed_date": ""
-    }
+    },
+    "carol": true
   },
   {
     "id": "jesus-shall-reign",
@@ -391,7 +392,8 @@
       "human_reviewed": true,
       "reviewed_by": "Andrew",
       "reviewed_date": "2026-07-08"
-    }
+    },
+    "carol": true
   },
   {
     "id": "hark-the-herald-angels-sing",
@@ -416,7 +418,8 @@
       "human_reviewed": false,
       "reviewed_by": "",
       "reviewed_date": ""
-    }
+    },
+    "carol": true
   },
   {
     "id": "oh-for-a-thousand-tongues-to-sing",
@@ -1065,7 +1068,8 @@
       "human_reviewed": true,
       "reviewed_by": "Andrew",
       "reviewed_date": "2026-07-08"
-    }
+    },
+    "carol": true
   },
   {
     "id": "hail-to-the-lords-anointed",
@@ -1086,7 +1090,8 @@
       "human_reviewed": false,
       "reviewed_by": "",
       "reviewed_date": ""
-    }
+    },
+    "carol": true
   },
   {
     "id": "o-happy-day",
@@ -1127,7 +1132,8 @@
       "human_reviewed": false,
       "reviewed_by": "",
       "reviewed_date": ""
-    }
+    },
+    "carol": true
   },
   {
     "id": "o-god-of-bethel",
@@ -1351,7 +1357,8 @@
       "human_reviewed": false,
       "reviewed_by": "",
       "reviewed_date": ""
-    }
+    },
+    "carol": true
   },
   {
     "id": "there-is-a-green-hill-far-away",
@@ -1904,7 +1911,8 @@
       "human_reviewed": false,
       "reviewed_by": "",
       "reviewed_date": ""
-    }
+    },
+    "carol": true
   },
   {
     "id": "brightest-and-best",
@@ -1925,7 +1933,8 @@
       "human_reviewed": false,
       "reviewed_by": "",
       "reviewed_date": ""
-    }
+    },
+    "carol": true
   },
   {
     "id": "take-your-burden-to-the-lord",
@@ -2109,6 +2118,174 @@
     "wikipedia_url": "https://en.wikipedia.org/wiki/Now_Thank_We_All_Our_God",
     "adult_story": "It is often said that [[Martin Rinkart|martin-rinkart]] wrote \"Now Thank We All Our God\" to celebrate the peace that ended the Thirty Years' War in 1648. In fact it was in print by 1636, in his Jesu Hertz-Büchlein, under the heading \"little table prayer.\" It began as grace at mealtimes, written while the war still raged.\n\nThe next year plague swept through Eilenburg, where Rinkart was a pastor. He buried more than 4,000 people, his wife among them. By the time peace came, his table prayer was widely sung.\n\nIts first two verses follow a passage in Ecclesiasticus, a book of the Apocrypha, that calls people to bless God for his care from the womb onward and to ask him for peace. Lutherans did not count the book as Scripture but valued it for reading. The third verse gives praise to the Father, the Son and the Holy Spirit. The tune was published by Johann Crüger in 1647 and is usually credited to him. Catherine Winkworth made the familiar English translation in the nineteenth century.\n\nA famous story that the whole Prussian army sang it after the Battle of Leuthen in 1757 is doubted by historians.\n\nThe hymn does not pretend that life is painless. It asks God to \"keep us in his grace, and guide us when perplexed.\" Such thanks rests on God's grace, given to us in Christ, and not on our circumstances.",
     "family_story": "Does your family thank God before you eat? This famous hymn began as a mealtime prayer! [[Martin Rinkart|martin-rinkart]], a German pastor, had it printed in 1636.\n\nIt was not an easy time. A long war was going on, and the next year a terrible sickness came to his town. Yet people kept singing his prayer, \"Now thank we all our God, with heart and hands and voices.\"\n\nAbout 200 years later, Catherine Winkworth put the German words into English.\n\nWe can thank God even on hard days. That doesn't mean pretending to be happy. It means remembering that God is good, and that he gave us Jesus, who saves all who trust in him.",
+    "audio": null,
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
+  },
+  {
+    "id": "o-little-town-of-bethlehem",
+    "title": "O Little Town of Bethlehem",
+    "person_id": null,
+    "writer_name": "Phillips Brooks",
+    "writer_note": "Episcopal minister, later Bishop of Massachusetts, known for a liberal theology. The tune \"St. Louis\" is by his organist, Lewis Redner.",
+    "carol": true,
+    "year": "1868",
+    "scripture_basis": "Micah 5:2; Luke 2:4-7",
+    "topics": [
+      "worship",
+      "grace",
+      "redemption"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/O_Little_Town_of_Bethlehem",
+    "adult_story": "In 1865 Phillips Brooks, rector of the Church of the Holy Trinity in Philadelphia, visited the village of Bethlehem. Three years later the memory became a carol, written for his church's Christmas Sunday-school service.\n\nHe asked his organist, Lewis Redner, for a tune. Redner later recalled that by the Saturday night before it was needed he still had nothing. He woke in the night with a melody in his mind, jotted down the treble, and filled in the harmony before church on Sunday morning. Neither man expected the carol to outlive that Christmas of 1868. In Britain it is usually sung to \"Forest Green,\" a folk tune collected by Ralph Vaughan Williams and published with these words in 1906.\n\nThe carol begins with a sleeping village and ends with a prayer. Micah had foretold that a ruler would come from little Bethlehem, and Brooks says that \"the hopes and fears of all the years\" meet there in Christ. How does anyone receive him? Not by achievement: \"where meek souls will receive him still, the dear Christ enters in.\" The last verse asks him to do what we cannot do for ourselves: \"Cast out our sin, and enter in; be born in us today.\" The child of Bethlehem came to save sinners, and he is received by faith as a gift.",
+    "family_story": "In 1865 an American minister named Phillips Brooks visited Bethlehem, the little town where Jesus was born. Three years later he wrote a carol about it for the Sunday school at his church.\n\nHe asked Lewis Redner, who played the organ, to write the music. By Saturday night Redner still had no tune! Then he woke up in the night with a melody in his head and quickly wrote it down. It was ready just in time for Sunday!\n\nThe last verse is a prayer. It asks Jesus to \"cast out our sin, and enter in.\" We cannot take away our own sin. Jesus came to do that for us, and he welcomes everyone who trusts him.",
+    "audio": null,
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
+  },
+  {
+    "id": "what-child-is-this",
+    "title": "What Child Is This?",
+    "person_id": null,
+    "writer_name": "William Chatterton Dix",
+    "writer_note": "English insurance manager and high-church Anglican layman. The tune is the traditional \"Greensleeves.\"",
+    "carol": true,
+    "year": "1865 (published 1871)",
+    "scripture_basis": "Luke 2:8-20; Matthew 2:1-12",
+    "topics": [
+      "cross",
+      "worship",
+      "gospel"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/What_Child_Is_This%3F",
+    "adult_story": "William Chatterton Dix was not a clergyman but the manager of an insurance company. In 1865 he wrote a poem called \"The Manger Throne.\" The carol is usually connected with a severe illness that left him confined to bed and deeply depressed, and with the spiritual renewal and Bible reading that followed, though accounts differ about the dates.\n\nThree stanzas of the poem were set to the old English tune \"Greensleeves\" and published in 1871 in Christmas Carols New and Old, edited by Henry Ramsden Bramley and John Stainer. It is not certain who first joined the words to the tune.\n\nThe carol asks the question the shepherds might have asked: who is this child, asleep on Mary's lap? The answer is \"Christ the King.\" A second question follows. Why does a king lie \"in such mean estate,\" where animals feed? Dix answers by looking from the manger to the cross: \"Nails, spear shall pierce him through, the cross be borne for me, for you.\"\n\nThat is why the last verse can invite everyone, \"peasant, king, to own him.\" Rich and poor come on the same terms, because \"the King of kings salvation brings.\" He does not wait for us to earn it. He was born to bear the cross in the place of sinners, and he asks to be welcomed by \"loving hearts.\"",
+    "family_story": "William Chatterton Dix worked for an insurance company, but he also loved to write poems about Jesus. In 1865 he wrote one about the baby in the manger. Later, part of it was joined to an old English tune called \"Greensleeves,\" and it became this carol.\n\nThe carol asks a question: \"What child is this?\" The answer is wonderful. This baby is Christ the King!\n\nThen it asks why a king would be lying where animals eat. The answer is that Jesus came to save us. One day he would die on the cross \"for me, for you.\" So the carol invites everyone, rich or poor, to welcome him and trust him as their King.",
+    "audio": null,
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
+  },
+  {
+    "id": "as-with-gladness-men-of-old",
+    "title": "As with Gladness Men of Old",
+    "person_id": null,
+    "writer_name": "William Chatterton Dix",
+    "writer_note": "English insurance agent and high-church Anglican layman. The tune, later named \"Dix,\" was adapted by William Henry Monk from one by Conrad Kocher.",
+    "carol": true,
+    "year": "1859",
+    "scripture_basis": "Matthew 2:1-12",
+    "topics": [
+      "worship",
+      "praise",
+      "redemption"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/As_with_Gladness_Men_of_Old",
+    "adult_story": "On 6 January 1859 William Chatterton Dix was too ill to go to church. It was Epiphany, the day when many churches remember the wise men's journey to Christ, and he was in the middle of a recovery that took months. So he read the story for himself in Matthew's Gospel. He began to write down his thoughts, kept at it all day, and by the end had a hymn.\n\nDix kept it private for about a year. It was then printed for St Raphael's Church in Bristol, his home town, and in 1861 it appeared in Hymns Ancient and Modern. Most Church of England hymn writers at that time were clergymen, but Dix was a layman who worked in marine insurance. William Henry Monk adapted the tune from one by Conrad Kocher. Dix did not like it, yet it was later named \"Dix\" after him.\n\nEach of the first verses looks at the wise men, then turns into a prayer: as they followed the star, knelt and gave, so may we. The hymn never says that our gifts win God's favour. It asks Jesus to keep us in the narrow way and to bring our \"ransomed souls\" home at last. A ransomed person has been set free at another's cost. Christ paid that cost himself, and in his presence, Dix wrote, we will need \"no star to guide.\"",
+    "family_story": "One January day in 1859, William Chatterton Dix was sick in bed and could not go to church. It was Epiphany, the day when many churches remember the wise men who followed a star to find Jesus.\n\nSo William read the story in his Bible at home. He thought about it and wrote all day long. By the end he had written this hymn!\n\nThe hymn says that the wise men were glad to follow the star, and it asks Jesus to lead us to him too. It calls us \"ransomed,\" which means that someone else paid to set us free. Jesus did that when he died for our sins. We come to him by trusting him.",
+    "audio": null,
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
+  },
+  {
+    "id": "we-three-kings",
+    "title": "We Three Kings",
+    "person_id": null,
+    "writer_name": "John Henry Hopkins Jr.",
+    "writer_note": "American Episcopal clergyman; he wrote both words and music.",
+    "carol": true,
+    "year": "1857 (published 1863)",
+    "scripture_basis": "Matthew 2:1-12",
+    "topics": [
+      "worship",
+      "cross",
+      "resurrection"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/We_Three_Kings",
+    "adult_story": "John Henry Hopkins Jr. was the first music teacher at the General Theological Seminary in New York. In 1857 he wrote \"Three Kings of Orient\" for a Christmas pageant, and unusually he wrote both the words and the music. It was printed in his Carols, Hymns, and Songs in 1863, and it became the first widely popular Christmas carol written in America.\n\nThe carol follows tradition in some of its details. Matthew's Gospel speaks of wise men from the east. It does not call them kings, or name them, or say how many there were. It does name their three gifts, and Hopkins built his carol on those.\n\nThree singers each bring a gift, and each gift says something about the child. Gold is for a King who will reign for ever. Frankincense, used in worship, is for God himself. Myrrh, a burial spice, points ahead to a Saviour \"sorrowing, sighing, bleeding, dying, sealed in the stone-cold tomb.\"\n\nIt is striking to find Good Friday in a children's Christmas pageant. But the carol does not stop at the tomb. In the last verse all three sing, \"Glorious now behold him arise, King, and God, and Sacrifice.\" That line holds the whole gospel. The greatest gift in the story is not the one the wise men carried. It is Christ, who gave himself for sinners and rose again.",
+    "family_story": "In 1857 John Henry Hopkins, a music teacher in New York, wrote this song for a Christmas play. He wrote the words and the tune himself.\n\nThe Bible does not say that the visitors were kings, or that there were three of them. It calls them wise men. But it does tell us about their three gifts, and in the song each gift teaches us something about Jesus.\n\nGold is for a king, and Jesus is the King for ever. Frankincense was used in worship, because Jesus is God. Myrrh was used for burials, because Jesus would die for our sins.\n\nBut listen to the last verse. Jesus rises again! He is God's best gift to us, and we receive him by faith.",
+    "audio": null,
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
+  },
+  {
+    "id": "away-in-a-manger",
+    "title": "Away in a Manger",
+    "person_id": null,
+    "writer_name": "Unknown",
+    "writer_note": "American in origin and long credited, wrongly, to Martin Luther. The best-known tunes are by James R. Murray (1887) and William J. Kirkpatrick (1895).",
+    "carol": true,
+    "year": "c. 1882",
+    "scripture_basis": "Luke 2:7",
+    "topics": [
+      "children",
+      "prayer",
+      "worship"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Away_in_a_Manger",
+    "adult_story": "For decades \"Away in a Manger\" was printed as \"Luther's Cradle Hymn,\" with the claim that [[Martin Luther|martin-luther]] had composed it for his own children. It is a lovely story, but it is not true. Nothing in Luther's known writings matches the carol, and no German version has been found from before 1934.\n\nThe carol is now thought to be American. An early printing of its first two verses is in a children's column of March 1882, where the writer was not named. Richard Hill, who studied it closely in 1945, suggested it might have come from a children's play or story about Luther's Christmas, perhaps linked with the four hundredth anniversary of his birth in 1883. The third verse, \"Be near me, Lord Jesus,\" first appears in an 1892 songbook, and its author is unknown too.\n\nLuther did write a Christmas hymn for children, \"From Heaven Above to Earth I Come.\"\n\nSo nobody can say whose words these are. Perhaps that suits a carol about a King who came without fanfare, with no crib for a bed. The last verse turns the scene into a child's prayer, asking the Lord Jesus to stay close and to make his children ready for heaven. We do not make ourselves fit for that home. The Saviour who was laid in a manger does it for all who trust him.",
+    "family_story": "Who wrote \"Away in a Manger\"? For many years people said it was [[Martin Luther|martin-luther]], who lived in Germany five hundred years ago. Songbooks even called it \"Luther's Cradle Hymn.\"\n\nBut that was a mistake! The carol was probably written in America. It was printed in a children's column in 1882, and nobody wrote down the author's name.\n\nThe carol tells how Jesus, the Lord of all, had a manger for a bed. Then it becomes a prayer. It asks Jesus to stay close to us, to love us, and to get us ready for heaven. We cannot make ourselves ready. Jesus does that for everyone who trusts him, and even a small child can ask him.",
+    "audio": null,
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
+  },
+  {
+    "id": "go-tell-it-on-the-mountain",
+    "title": "Go Tell It on the Mountain",
+    "person_id": null,
+    "writer_name": "African American spiritual",
+    "writer_note": "Passed on by word of mouth; preserved and published by John Wesley Work Jr. of Fisk University.",
+    "carol": true,
+    "year": "Traditional (printed early 1900s)",
+    "scripture_basis": "Luke 2:8-20",
+    "topics": [
+      "missions",
+      "gospel",
+      "praise"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Go_Tell_It_on_the_Mountain_(song)",
+    "adult_story": "Nobody knows who first sang \"Go Tell It on the Mountain.\" It is an African American spiritual, most likely handed down by word of mouth before anyone put it on paper.\n\nThat it was preserved owes much to the Work family of Nashville. John Wesley Work Jr., the son of a choir director, taught Latin and history at Fisk University. With his wife, Agnes, and his brother Frederick he collected the songs of enslaved people and other spirituals, and he led the Fisk Jubilee Singers on tour. \"Go Tell It on the Mountain\" was printed in one of these early twentieth-century collections. Work may have had a hand in shaping it. Not everyone at Fisk welcomed black folk music, and that hostility forced him out of his post in 1923.\n\nThe song retells Luke 2, where shepherds keeping watch hear that Christ is born. Its chorus takes up what the shepherds did next. They \"made known abroad\" what they had been told. Good news is for telling, \"over the hills and everywhere.\"\n\nAnd the news is about what God has done. In one familiar verse, the \"humble Christ\" is born in a lowly manger, and \"God sent us salvation that blessed Christmas morn.\" Salvation is sent, not earned. A people who knew deep suffering passed on a song about a Saviour who came low to bring it.",
+    "family_story": "This Christmas song is a spiritual, a kind of song first sung by African Americans. Nobody knows who made it up. People learned it by hearing it and singing it to one another.\n\nJohn Wesley Work Jr. was a teacher at Fisk University in Tennessee. He did not want songs like this to be forgotten, so he and his family collected them and printed them in books.\n\nThe song tells how the shepherds heard that Jesus was born. When they had seen him, they could not keep quiet! They told everyone.\n\nWhat is the good news? God sent us salvation. We did not earn it. Jesus came to save everyone who trusts in him, and that is news worth telling everywhere.",
+    "audio": null,
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
+  },
+  {
+    "id": "o-come-o-come-emmanuel",
+    "title": "O Come, O Come, Emmanuel",
+    "person_id": null,
+    "writer_name": "Unknown; translated by John Mason Neale",
+    "writer_note": "The Latin text was first printed in a German Catholic hymnal. Neale was a high-church Anglican clergyman and hymn translator.",
+    "carol": true,
+    "year": "1710 (English 1851)",
+    "scripture_basis": "Isaiah 7:14; Matthew 1:23",
+    "topics": [
+      "hope",
+      "redemption",
+      "prayer"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/O_Come,_O_Come,_Emmanuel",
+    "adult_story": "This Advent hymn has deep roots. In the eighth or ninth century, monasteries began singing short prayers called the \"O Antiphons\" in the days before Christmas. Each one calls on Christ by a title from the Old Testament, such as Root of Jesse, Key of David or Emmanuel.\n\nThe hymn based on them is often said to be medieval, but there is not enough evidence to prove it. The Latin verses are first found in print in a hymnal published in Cologne in 1710. John Mason Neale, an English clergyman who translated many old hymns, published an English version in 1851. It began \"Draw nigh, draw nigh, Emmanuel.\" The wording we know came in 1861. The tune had a separate history, and in 1966 it was traced to a fifteenth-century French manuscript.\n\nThe hymn puts us among God's people as they wait. Israel is captive and mourning \"in lonely exile here,\" and cannot free itself. So every verse is a plea for God to come: to ransom, to save from the grave, to scatter the darkness.\n\nThe name Emmanuel, \"God with us,\" is the answer. Isaiah promised it, and Matthew says that it was fulfilled when Jesus was born. We sing the hymn knowing that he has come and has paid the ransom himself. And we sing it still waiting, because he is coming again.",
+    "family_story": "\"Emmanuel\" means \"God with us.\" It is one of the names the Bible gives to Jesus.\n\nThis hymn grew from very old prayers that were sung in the days before Christmas. Each prayer used a different Bible name for Jesus. Later someone turned them into a Latin hymn, which was printed in 1710. In 1851 an Englishman named John Mason Neale put it into English.\n\nThe hymn helps us imagine what it was like to wait for the Saviour. God's people were like prisoners far from home, and they could not rescue themselves. They needed God to come.\n\nAnd he did! Jesus was born to set us free from sin. Everyone who trusts him can sing, \"Rejoice!\"",
     "audio": null,
     "review": {
       "human_reviewed": false,

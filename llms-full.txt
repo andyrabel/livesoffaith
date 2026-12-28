@@ -3427,7 +3427,7 @@ His faith was not incidental to his political work — it was its source. His li
 
 # Hymn Stories
 
-The documented history behind 97 individual hymns — who wrote them, when, and the Scripture that shaped them.
+The documented history behind 104 individual hymns — who wrote them, when, and the Scripture that shaped them.
 
 ---
 
@@ -3572,6 +3572,40 @@ James Montgomery, editor of the Sheffield Iris newspaper, first published "Angel
 Montgomery had himself been imprisoned twice as a young newspaper editor for his political writing, and remained throughout his life an advocate for causes including the abolition of slavery and the British Bible Society; his hymn writing was one part of a public life spent, as he saw it, in service of both social justice and the gospel.
 
 The hymn's final verse addresses "Saviour, since Thou art come to us" directly, moving the Christmas story from ancient narrative to present address -- the same worship offered by angels and shepherds two millennia earlier, offered again by whoever sings it now.
+
+---
+
+## As with Gladness Men of Old (1859)
+
+URL: https://livesoffaith.org/hymn.html?id=as-with-gladness-men-of-old
+Writer: William Chatterton Dix (English insurance agent and high-church Anglican layman. The tune, later named "Dix," was adapted by William Henry Monk from one by Conrad Kocher.)
+Scripture basis: Matthew 2:1-12
+Wikipedia: https://en.wikipedia.org/wiki/As_with_Gladness_Men_of_Old
+Topics: worship, praise, redemption
+
+On 6 January 1859 William Chatterton Dix was too ill to go to church. It was Epiphany, the day when many churches remember the wise men's journey to Christ, and he was in the middle of a recovery that took months. So he read the story for himself in Matthew's Gospel. He began to write down his thoughts, kept at it all day, and by the end had a hymn.
+
+Dix kept it private for about a year. It was then printed for St Raphael's Church in Bristol, his home town, and in 1861 it appeared in Hymns Ancient and Modern. Most Church of England hymn writers at that time were clergymen, but Dix was a layman who worked in marine insurance. William Henry Monk adapted the tune from one by Conrad Kocher. Dix did not like it, yet it was later named "Dix" after him.
+
+Each of the first verses looks at the wise men, then turns into a prayer: as they followed the star, knelt and gave, so may we. The hymn never says that our gifts win God's favour. It asks Jesus to keep us in the narrow way and to bring our "ransomed souls" home at last. A ransomed person has been set free at another's cost. Christ paid that cost himself, and in his presence, Dix wrote, we will need "no star to guide."
+
+---
+
+## Away in a Manger (c. 1882)
+
+URL: https://livesoffaith.org/hymn.html?id=away-in-a-manger
+Writer: Unknown (American in origin and long credited, wrongly, to Martin Luther. The best-known tunes are by James R. Murray (1887) and William J. Kirkpatrick (1895).)
+Scripture basis: Luke 2:7
+Wikipedia: https://en.wikipedia.org/wiki/Away_in_a_Manger
+Topics: children, prayer, worship
+
+For decades "Away in a Manger" was printed as "Luther's Cradle Hymn," with the claim that Martin Luther had composed it for his own children. It is a lovely story, but it is not true. Nothing in Luther's known writings matches the carol, and no German version has been found from before 1934.
+
+The carol is now thought to be American. An early printing of its first two verses is in a children's column of March 1882, where the writer was not named. Richard Hill, who studied it closely in 1945, suggested it might have come from a children's play or story about Luther's Christmas, perhaps linked with the four hundredth anniversary of his birth in 1883. The third verse, "Be near me, Lord Jesus," first appears in an 1892 songbook, and its author is unknown too.
+
+Luther did write a Christmas hymn for children, "From Heaven Above to Earth I Come."
+
+So nobody can say whose words these are. Perhaps that suits a carol about a King who came without fanfare, with no crib for a bed. The last verse turns the scene into a child's prayer, asking the Lord Jesus to stay close and to make his children ready for heaven. We do not make ourselves fit for that home. The Saviour who was laid in a manger does it for all who trust him.
 
 ---
 
@@ -3798,6 +3832,24 @@ Newton wrote "Glorious Things of Thee Are Spoken" as a paraphrase of Psalm 87, a
 The hymn pictures the church as a city built not by human hands but by God himself, fed from "the streams of living water, springing from eternal love" -- an image drawn from Christ's promise of living water in John's Gospel. Where merit-based religion asks what the worshipper has done, Newton's hymn asks instead what God has done: chosen, called, and kept his people by grace, "on the Rock of Ages founded."
 
 Set to Haydn's stately tune "Austria," the hymn became a fixture of English congregational worship, sung by generations who -- like Newton himself, a former slave-trader remade by grace -- found in it a picture of belonging that owed nothing to their own record and everything to Christ.
+
+---
+
+## Go Tell It on the Mountain (Traditional (printed early 1900s))
+
+URL: https://livesoffaith.org/hymn.html?id=go-tell-it-on-the-mountain
+Writer: African American spiritual (Passed on by word of mouth; preserved and published by John Wesley Work Jr. of Fisk University.)
+Scripture basis: Luke 2:8-20
+Wikipedia: https://en.wikipedia.org/wiki/Go_Tell_It_on_the_Mountain_(song)
+Topics: missions, gospel, praise
+
+Nobody knows who first sang "Go Tell It on the Mountain." It is an African American spiritual, most likely handed down by word of mouth before anyone put it on paper.
+
+That it was preserved owes much to the Work family of Nashville. John Wesley Work Jr., the son of a choir director, taught Latin and history at Fisk University. With his wife, Agnes, and his brother Frederick he collected the songs of enslaved people and other spirituals, and he led the Fisk Jubilee Singers on tour. "Go Tell It on the Mountain" was printed in one of these early twentieth-century collections. Work may have had a hand in shaping it. Not everyone at Fisk welcomed black folk music, and that hostility forced him out of his post in 1923.
+
+The song retells Luke 2, where shepherds keeping watch hear that Christ is born. Its chorus takes up what the shepherds did next. They "made known abroad" what they had been told. Good news is for telling, "over the hills and everywhere."
+
+And the news is about what God has done. In one familiar verse, the "humble Christ" is born in a lowly manger, and "God sent us salvation that blessed Christmas morn." Salvation is sent, not earned. A people who knew deep suffering passed on a song about a Saviour who came low to bring it.
 
 ---
 
@@ -4403,6 +4455,24 @@ The hymn does not pretend that life is painless. It asks God to "keep us in his 
 
 ---
 
+## O Come, O Come, Emmanuel (1710 (English 1851))
+
+URL: https://livesoffaith.org/hymn.html?id=o-come-o-come-emmanuel
+Writer: Unknown; translated by John Mason Neale (The Latin text was first printed in a German Catholic hymnal. Neale was a high-church Anglican clergyman and hymn translator.)
+Scripture basis: Isaiah 7:14; Matthew 1:23
+Wikipedia: https://en.wikipedia.org/wiki/O_Come,_O_Come,_Emmanuel
+Topics: hope, redemption, prayer
+
+This Advent hymn has deep roots. In the eighth or ninth century, monasteries began singing short prayers called the "O Antiphons" in the days before Christmas. Each one calls on Christ by a title from the Old Testament, such as Root of Jesse, Key of David or Emmanuel.
+
+The hymn based on them is often said to be medieval, but there is not enough evidence to prove it. The Latin verses are first found in print in a hymnal published in Cologne in 1710. John Mason Neale, an English clergyman who translated many old hymns, published an English version in 1851. It began "Draw nigh, draw nigh, Emmanuel." The wording we know came in 1861. The tune had a separate history, and in 1966 it was traced to a fifteenth-century French manuscript.
+
+The hymn puts us among God's people as they wait. Israel is captive and mourning "in lonely exile here," and cannot free itself. So every verse is a plea for God to come: to ransom, to save from the grave, to scatter the darkness.
+
+The name Emmanuel, "God with us," is the answer. Isaiah promised it, and Matthew says that it was fulfilled when Jesus was born. We sing the hymn knowing that he has come and has paid the ransom himself. And we sing it still waiting, because he is coming again.
+
+---
+
 ## O God of Bethel (c. 1736 (posthumous 1755; revised 1781))
 
 URL: https://livesoffaith.org/hymn.html?id=o-god-of-bethel
@@ -4448,6 +4518,22 @@ Philip Doddridge wrote "O Happy Day, That Fixed My Choice" to commemorate his ow
 Its refrain -- "happy day, happy day, when Jesus washed my sins away" -- was added later by an American editor and is not part of Doddridge's original text, but it captures accurately what Doddridge's verses already describe: a specific, remembered turning point rather than a vague general faith. The hymn treats the moment of committing to Christ as worth marking and remembering by name, not because of anything achieved on that day but because of what Christ had done in response to it.
 
 It should not be confused with the very different, much later gospel song "Oh Happy Day," popularised by Edwin Hawkins in 1967 -- a distinct composition sharing only the phrase.
+
+---
+
+## O Little Town of Bethlehem (1868)
+
+URL: https://livesoffaith.org/hymn.html?id=o-little-town-of-bethlehem
+Writer: Phillips Brooks (Episcopal minister, later Bishop of Massachusetts, known for a liberal theology. The tune "St. Louis" is by his organist, Lewis Redner.)
+Scripture basis: Micah 5:2; Luke 2:4-7
+Wikipedia: https://en.wikipedia.org/wiki/O_Little_Town_of_Bethlehem
+Topics: worship, grace, redemption
+
+In 1865 Phillips Brooks, rector of the Church of the Holy Trinity in Philadelphia, visited the village of Bethlehem. Three years later the memory became a carol, written for his church's Christmas Sunday-school service.
+
+He asked his organist, Lewis Redner, for a tune. Redner later recalled that by the Saturday night before it was needed he still had nothing. He woke in the night with a melody in his mind, jotted down the treble, and filled in the harmony before church on Sunday morning. Neither man expected the carol to outlive that Christmas of 1868. In Britain it is usually sung to "Forest Green," a folk tune collected by Ralph Vaughan Williams and published with these words in 1906.
+
+The carol begins with a sleeping village and ends with a prayer. Micah had foretold that a ruler would come from little Bethlehem, and Brooks says that "the hopes and fears of all the years" meet there in Christ. How does anyone receive him? Not by achievement: "where meek souls will receive him still, the dear Christ enters in." The last verse asks him to do what we cannot do for ourselves: "Cast out our sin, and enter in; be born in us today." The child of Bethlehem came to save sinners, and he is received by faith as a gift.
 
 ---
 
@@ -4935,6 +5021,24 @@ Its refrain repeats a single conviction three times over: that "the vilest offen
 
 ---
 
+## We Three Kings (1857 (published 1863))
+
+URL: https://livesoffaith.org/hymn.html?id=we-three-kings
+Writer: John Henry Hopkins Jr. (American Episcopal clergyman; he wrote both words and music.)
+Scripture basis: Matthew 2:1-12
+Wikipedia: https://en.wikipedia.org/wiki/We_Three_Kings
+Topics: worship, cross, resurrection
+
+John Henry Hopkins Jr. was the first music teacher at the General Theological Seminary in New York. In 1857 he wrote "Three Kings of Orient" for a Christmas pageant, and unusually he wrote both the words and the music. It was printed in his Carols, Hymns, and Songs in 1863, and it became the first widely popular Christmas carol written in America.
+
+The carol follows tradition in some of its details. Matthew's Gospel speaks of wise men from the east. It does not call them kings, or name them, or say how many there were. It does name their three gifts, and Hopkins built his carol on those.
+
+Three singers each bring a gift, and each gift says something about the child. Gold is for a King who will reign for ever. Frankincense, used in worship, is for God himself. Myrrh, a burial spice, points ahead to a Saviour "sorrowing, sighing, bleeding, dying, sealed in the stone-cold tomb."
+
+It is striking to find Good Friday in a children's Christmas pageant. But the carol does not stop at the tomb. In the last verse all three sing, "Glorious now behold him arise, King, and God, and Sacrifice." That line holds the whole gospel. The greatest gift in the story is not the one the wise men carried. It is Christ, who gave himself for sinners and rose again.
+
+---
+
 ## What Are They Doing in Heaven? (1901)
 
 URL: https://livesoffaith.org/hymn.html?id=what-are-they-doing-in-heaven
@@ -4950,6 +5054,24 @@ The verses leave the question open. Tindley does not claim to know the details o
 Washington Phillips made the first known recording in 1928. Many gospel, blues and bluegrass singers have recorded it since, sometimes crediting it to Phillips or to no one, and it has appeared in at least sixteen hymnals.
 
 Tindley's father had been enslaved, and Tindley knew the kind of people he was singing about. Yet suffering does not earn anyone a place in heaven. Scripture gives that hope to those who trust in Christ, who died for sinners and rose again. Because he lives, Christians can remember those who died trusting him with grief, and also with hope.
+
+---
+
+## What Child Is This? (1865 (published 1871))
+
+URL: https://livesoffaith.org/hymn.html?id=what-child-is-this
+Writer: William Chatterton Dix (English insurance manager and high-church Anglican layman. The tune is the traditional "Greensleeves.")
+Scripture basis: Luke 2:8-20; Matthew 2:1-12
+Wikipedia: https://en.wikipedia.org/wiki/What_Child_Is_This%3F
+Topics: cross, worship, gospel
+
+William Chatterton Dix was not a clergyman but the manager of an insurance company. In 1865 he wrote a poem called "The Manger Throne." The carol is usually connected with a severe illness that left him confined to bed and deeply depressed, and with the spiritual renewal and Bible reading that followed, though accounts differ about the dates.
+
+Three stanzas of the poem were set to the old English tune "Greensleeves" and published in 1871 in Christmas Carols New and Old, edited by Henry Ramsden Bramley and John Stainer. It is not certain who first joined the words to the tune.
+
+The carol asks the question the shepherds might have asked: who is this child, asleep on Mary's lap? The answer is "Christ the King." A second question follows. Why does a king lie "in such mean estate," where animals feed? Dix answers by looking from the manger to the cross: "Nails, spear shall pierce him through, the cross be borne for me, for you."
+
+That is why the last verse can invite everyone, "peasant, king, to own him." Rich and poor come on the same terms, because "the King of kings salvation brings." He does not wait for us to earn it. He was born to bear the cross in the place of sinners, and he asks to be welcomed by "loving hearts."
 
 ---
 

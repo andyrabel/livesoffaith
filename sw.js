@@ -15,7 +15,7 @@
 
    Bump CACHE_VERSION on any change to the precached shell.
    ============================================================ */
-const CACHE_VERSION = 'v1';
+const CACHE_VERSION = 'v2';
 const PRECACHE = `laf-precache-${CACHE_VERSION}`;
 const RUNTIME = `laf-runtime-${CACHE_VERSION}`;
 const IMAGE_CACHE = `laf-images-${CACHE_VERSION}`;
@@ -30,6 +30,7 @@ const SHELL = [
   'person.html',
   'hymns.html',
   'hymn.html',
+  'carols.html',
   'connections.html',
   'timeline.html',
   'map.html',

@@ -677,7 +677,8 @@ sole authorship where none exists.
 }
 ```
 
-- `person_id` must match an existing entry in `people.json` — this is the only
+- `person_id` must match an existing entry in `people.json` (or be `null` for
+  a carol, see Christmas Carols below) — this is the only
   link between a hymn and its writer; `people.json` itself is never modified
   to add a reverse reference. `js/app.js` computes the reverse lookup at
   render time (`hymnWriter()`, `hymnTitleLinkHtml()`), so a person's `hymns`
@@ -696,6 +697,29 @@ sole authorship where none exists.
   invented dialogue).
 - Hymns do not have portrait images, `flagged`/`footnote`, `memorials`, or
   `significant_dates` fields — those are person-specific.
+
+### Christmas Carols
+
+Carols live in `data/hymns.json` like any other hymn, marked `"carol": true`,
+and are listed on `carols.html` (the hymn index limited by `data-carols-only`
+on `#hymn-grid`) and through the Collection filter on `hymns.html`.
+
+**Carols only:** a carol may have a story page even when its writer has no
+`people.json` entry (doesn't qualify, or is unknown). Then set
+`"person_id": null` and add:
+- `writer_name`: plain text, never linked (e.g. `"Phillips Brooks"`, `"Unknown"`).
+- `writer_note`: one short factual line, naming any theological concern plainly
+  and crediting the tune.
+
+The story stays on the carol, its Scripture and Christ, and does not become a
+profile of the writer. This exception (Andrew, 2026-12-27) does not extend to
+other hymns, which still need a writer in `people.json`. A writer from an
+excluded group is a case-by-case decision for Andrew.
+
+A carol needs a real story behind it. Good words alone are not enough (Andrew,
+2026-12-27). On that basis Silent Night, O Come All Ye Faithful, O Holy Night,
+I Heard the Bells on Christmas Day, In the Bleak Midwinter and While Shepherds
+Watched Their Flocks were considered and declined.
 
 ### Adding a New Hymn Story
 
@@ -814,6 +838,7 @@ no server-side code. All data lives in JSON files. All filtering is client-side 
 ├── person.html          ← single person template page
 ├── hymns.html           ← hymn story index + search/filter UI
 ├── hymn.html            ← single hymn story template page
+├── carols.html          ← Christmas carols index (see Christmas Carols above)
 ├── connections.html     ← relationship graph UI
 ├── timeline.html        ← chronological timeline of significant_dates across people
 ├── map.html             ← memorials + places map
@@ -873,7 +898,7 @@ meta, and `<script src="js/pwa.js" defer>`):
   `background_color` (`#f9f8f5`), `theme_color` (`#1c3d5a`), the icon set, and
   four `shortcuts` (Today / People / Hymns / Quiz). All URLs are relative to the
   site root.
-- **`sw.js`** — the service worker. Precaches the app shell (all 10 HTML pages,
+- **`sw.js`** — the service worker. Precaches the app shell (all 11 HTML pages,
   `css/style.css`, the three `js/*.js` files, header logo, app icons) on install.
   At runtime: HTML navigations are **network-first** (so daily content stays
   current, falling back to cache then to the cached home page when offline);

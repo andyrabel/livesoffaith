@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The stories behind well-known Christmas carols: how they were written, and the Scripture that shaped them. From Lives of Faith.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Lives of Faith">
+  <meta name="keywords" content="Christmas carols, carol stories, carol history, Advent hymns, Christmas worship, Lives of Faith" id="meta-keywords">
+  <title>Christmas Carol Stories — Lives of Faith</title>
+  <link rel="canonical" href="https://livesoffaith.org/carols.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://livesoffaith.org/carols.html">
+  <meta property="og:title" content="Christmas Carol Stories — Lives of Faith">
+  <meta property="og:description" content="The stories behind well-known Christmas carols: how they were written, and the Scripture that shaped them.">
+  <meta property="og:site_name" content="Lives of Faith">
+  <meta property="og:image" content="https://livesoffaith.org/images/logos/livesoffaith_logo_1024.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Christmas Carol Stories — Lives of Faith">
+  <meta name="twitter:description" content="The stories behind well-known Christmas carols: how they were written, and the Scripture that shaped them.">
+  <meta name="twitter:image" content="https://livesoffaith.org/images/logos/livesoffaith_logo_1024.png">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1c3d5a">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Lives of Faith">
+  <script src="js/pwa.js" defer></script>
+
+  <!-- Google Analytics — gated behind cookie consent, see js/consent.js -->
+  <script src="js/consent.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="site-header__inner">
+        <a href="/" class="site-title" aria-label="Lives of Faith — Home">
+          <img src="images/logos/livesoffaith_logo_128.png" alt="" class="site-logo" width="44" height="44">
+          <span class="site-title__text">
+            <span class="site-title__main">Lives of Faith</span>
+            <span class="site-title__sub">Christians Throughout History</span>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Site navigation">
+          <div class="site-nav-links">
+            <a href="index.html">Home</a>
+            <a href="people.html">People</a>
+            <a href="hymns.html">Hymns</a>
+            <a href="timeline.html">Timeline</a>
+            <a href="connections.html">Connections</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="map.html" class="site-nav-cta">Tour Planner</a>
+            <a href="about.html">About</a>
+          </div>
+          <div class="site-nav-mobile">
+            <a href="map.html" class="site-nav-cta">Tour Planner</a>
+            <input type="checkbox" id="nav-menu-toggle" class="site-nav-toggle-input sr-only">
+            <label for="nav-menu-toggle" class="site-nav-hamburger" aria-label="Open menu">
+              <span></span><span></span><span></span>
+            </label>
+            <div class="site-nav-dropdown">
+              <a href="index.html">Home</a>
+              <a href="people.html">People</a>
+              <a href="hymns.html">Hymns</a>
+              <a href="timeline.html">Timeline</a>
+              <a href="connections.html">Connections</a>
+              <a href="quiz.html">Quiz</a>
+              <a href="map.html">Tour Planner</a>
+              <a href="about.html">About</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <section class="intro" aria-label="Section description">
+        <h1>Christmas Carols</h1>
+        <p>How these carols came to be written, and the good news of Christ they sing. Some writers have no profile on this site; their names are given for accuracy, not as a commendation of everything they taught. <a href="hymns.html">See all hymn stories</a>.</p>
+      </section>
+
+      <div class="toolbar-row">
+        <div class="results-summary" aria-live="polite">
+          <p id="hymn-results-count"></p>
+        </div>
+
+        <details id="hymn-search-filter-details" class="search-filter-toggle">
+          <summary class="search-filter-summary">
+            <span class="search-filter-summary__icon" aria-hidden="true">&#128269;</span>
+            Search &amp; Filter
+          </summary>
+          <section class="search-filter" aria-label="Search and filter">
+            <div class="search-row">
+              <label for="hymn-search-input" class="sr-only">Search by carol or writer name</label>
+              <input
+                type="search"
+                id="hymn-search-input"
+                class="search-input"
+                placeholder="Search by carol or writer name…"
+                autocomplete="off"
+                aria-label="Search by carol or writer name"
+              >
+            </div>
+            <div class="filter-row">
+              <label for="hymn-sort-order" class="sr-only">Sort order</label>
+              <select id="hymn-sort-order" class="filter-select" aria-label="Sort order">
+                <option value="title-az" selected>Title A–Z</option>
+                <option value="title-za">Title Z–A</option>
+                <option value="writer-az">Writer A–Z</option>
+                <option value="popularity">Most Viewed</option>
+              </select>
+
+              <button id="hymn-clear-filters" class="btn btn-secondary" type="button">Clear Filters</button>
+            </div>
+          </section>
+        </details>
+      </div>
+
+      <div id="hymn-grid" class="person-grid" role="list" aria-label="Christmas carol stories" data-carols-only>
+        <div class="loading">Loading…</div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Lives of Faith — Christ-centred biographies for worship and teaching.</p>
+      <p>All biographical and hymn-story content is AI-generated from verified sources. <a href="about.html">Read about our methodology</a> and human review process.</p>
+      <p class="footer-social"><a href="https://www.facebook.com/profile.php?id=61591251525310" aria-label="Follow us on Facebook"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 12.06C22 6.51 17.52 2 12 2S2 6.51 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.44 2.91h-2.34V22c4.78-.79 8.44-4.94 8.44-9.94z"/></svg></a></p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

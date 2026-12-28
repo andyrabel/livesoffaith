@@ -1850,6 +1850,14 @@ main {
   display: block;
 }
 
+/* Plain-text note under a carol writer who has no profile page */
+.hymn-writer-note {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.85em;
+  color: var(--text-muted);
+}
+
 /* --- Back Link --------------------------------------------- */
 .back-link {
   display: inline-block;
