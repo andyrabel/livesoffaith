@@ -3727,5 +3727,17 @@
     "answer": "The Thirty Years' War",
     "person_id": "martin-rinkart",
     "difficulty": 5
+  },
+  {
+    "question": "What injury led the carpenter Krishna Pal to meet the missionary doctor who told him about Christ?",
+    "answer": "A dislocated arm",
+    "person_id": "krishna-pal",
+    "difficulty": 5
+  },
+  {
+    "question": "Which Bengali carpenter, baptised in December 1800, was the first Hindu convert of the Baptist mission at Serampore?",
+    "answer": "Krishna Pal",
+    "person_id": "krishna-pal",
+    "difficulty": 5
   }
 ]

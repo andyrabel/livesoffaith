@@ -2,7 +2,7 @@
 
 > Complete plain-text biographies for every person on livesoffaith.org, for AI assistants and search tools that cannot execute the JavaScript that renders these pages in a browser. Canonical, interactive versions of each page (with portraits, timelines, memorials, and copy-to-clipboard tools) are linked below. All content is Christ-centred and grace-focused — see the summary in llms.txt for full editorial scope and exclusions.
 
-Generated 2026-12-27. 213 people.
+Generated 2026-12-29. 214 people.
 
 ---
 
@@ -2150,6 +2150,22 @@ Taylor and his wife, Margaret, raised ten children, and each evening the family 
 When publishers repeatedly declined the manuscript, Taylor and his wife used their own savings in 1962 to found Tyndale House Publishers and print it themselves as Living Letters, a paraphrase of the New Testament epistles. The complete Living Bible followed in 1971, becoming the best-selling book in the United States in 1972 and 1973 and eventually selling more than forty million copies worldwide.
 
 Taylor never intended the Living Bible to replace careful study of Scripture in its original languages; he described it simply as a paraphrase meant to make the Bible's meaning clear to ordinary readers, especially children — an aim that began, and never really left, his own living room.
+
+---
+
+## Krishna Pal (c. 1764–1822)
+
+URL: https://livesoffaith.org/person.html?id=krishna-pal
+Wikipedia: https://en.wikipedia.org/wiki/Krishna_Pal
+Nationality: Indian · Tradition: Baptist · Region: Asia · Era: 19th Century
+Topics: conversion, evangelism, missions, grace, courage, hymn writing
+Hymns: O Thou, My Soul, Forget No More
+
+Krishna Pal was a Bengali carpenter, born around 1764, who lived near the Baptist mission at Serampore in India. On 25 November 1800 he slipped while going to bathe and dislocated his arm. The missionary doctor John Thomas set it, then spoke to him of a deeper sickness, sin, and of the remedy God had provided. A paper the missionaries left told him that whoever forsakes sin and trusts in the righteousness of Christ obtains salvation. Krishna believed it. He broke caste by eating publicly with the missionaries, and an angry crowd gathered against him.
+
+On 28 December William Carey baptised him in the river at Serampore, the mission's first Hindu convert after seven years of labour. Ordained in 1804, he preached in Calcutta and as far away as Sylhet and the Khasi hills. He also wrote Bengali hymns. The best known in English, through Joshua Marshman's translation, is "O Thou, My Soul, Forget No More."
+
+In August 1822 he fell ill with cholera. Asked on his deathbed about his attachment to Christ, he answered, "Where can a sinner go, but unto Christ?" He had no merit of his own to offer. Years before, he had written to believers in England, "I was the vilest of sinners: He hath saved me."
 
 ---
 

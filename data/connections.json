@@ -866,5 +866,12 @@
     "label": "wrote a hymn later set to music by",
     "type": "influence",
     "mutual": false
+  },
+  {
+    "from": "william-carey",
+    "to": "krishna-pal",
+    "label": "baptised",
+    "type": "mentorship",
+    "mutual": false
   }
 ]

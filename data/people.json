@@ -17383,5 +17383,74 @@
       "reviewed_by": "",
       "reviewed_date": ""
     }
+  },
+  {
+    "id": "krishna-pal",
+    "name": "Krishna Pal",
+    "born": 1764,
+    "born_approximate": true,
+    "died": 1822,
+    "significant_dates": [
+      {
+        "date": "c. 1764",
+        "event": "birth",
+        "details": "Born in Bengal, India, into the carpenter caste."
+      },
+      {
+        "date": "1800",
+        "event": "saved",
+        "details": "Came to faith in Christ after Dr John Thomas treated his dislocated arm at Serampore."
+      },
+      {
+        "date": "Dec 28, 1800",
+        "event": "baptism",
+        "details": "Baptised by William Carey in the river at Serampore."
+      },
+      {
+        "date": "Feb 1804",
+        "event": "ordained",
+        "details": "Set apart for the ministry at Serampore by prayer and the laying on of hands."
+      },
+      {
+        "date": "Aug 22, 1822",
+        "event": "death",
+        "details": "Died of cholera at Serampore."
+      }
+    ],
+    "nationality": "Indian",
+    "era": "19th Century",
+    "region": "Asia",
+    "tradition": "Baptist",
+    "flagged": false,
+    "footnote": "",
+    "topics": [
+      "conversion",
+      "evangelism",
+      "missions",
+      "grace",
+      "courage",
+      "hymn writing"
+    ],
+    "hymns": [
+      "O Thou, My Soul, Forget No More"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Krishna_Pal",
+    "source_summary": "Krishna Pal (c. 1764–1822), a Bengali carpenter, was the first Hindu convert of the Baptist mission at Serampore. He came to faith after the missionary doctor John Thomas treated his dislocated arm in November 1800, renounced caste, and was baptised by William Carey on 28 December 1800. Ordained in 1804, he preached in Serampore, Calcutta, Sylhet and elsewhere, and wrote Bengali hymns, some translated into English by Joshua Marshman. He died of cholera in August 1822. Sources: Wikipedia; The First Hindoo Convert: A Memoir of Krishna Pal (American Baptist Publication Society, 1852); David W. Music, Baylor University paper on his hymn; Hymnary.org.",
+    "adult_story": "Krishna Pal was a Bengali carpenter, born around 1764, who lived near the Baptist mission at Serampore in India. On 25 November 1800 he slipped while going to bathe and dislocated his arm. The missionary doctor John Thomas set it, then spoke to him of a deeper sickness, sin, and of the remedy God had provided. A paper the missionaries left told him that whoever forsakes sin and trusts in the righteousness of Christ obtains salvation. Krishna believed it. He broke caste by eating publicly with the missionaries, and an angry crowd gathered against him.\n\nOn 28 December [[William Carey|william-carey]] baptised him in the river at Serampore, the mission's first Hindu convert after seven years of labour. Ordained in 1804, he preached in Calcutta and as far away as Sylhet and the Khasi hills. He also wrote Bengali hymns. The best known in English, through Joshua Marshman's translation, is \"O Thou, My Soul, Forget No More.\"\n\nIn August 1822 he fell ill with cholera. Asked on his deathbed about his attachment to Christ, he answered, \"Where can a sinner go, but unto Christ?\" He had no merit of his own to offer. Years before, he had written to believers in England, \"I was the vilest of sinners: He hath saved me.\"",
+    "family_story": "Krishna Pal was a carpenter in India. One day in 1800 he slipped on his way to bathe and dislocated his arm. A missionary doctor named John Thomas put it right. Then he told Krishna that Jesus could heal something worse: his sin.\n\nKrishna trusted in Jesus. Many neighbours were furious, but he was not ashamed. [[William Carey|william-carey]] baptised him in the river that December. Krishna became a preacher, travelled long distances to share the good news, and wrote hymns in his own Bengali language.\n\nWhen he was dying, someone asked him about his love for Christ. He replied, \"Where can a sinner go, but unto Christ?\"",
+    "image": {
+      "file": "krishna-pal.jpg",
+      "prompt_used": "Portrait of Krishna Pal, Bengali Indian Christian preacher and former carpenter, early 19th century, man in his fifties with shaven head and clean-shaven face, dark brown skin, plain white cotton shawl draped over both shoulders, calm and thoughtful expression, historically accurate",
+      "prompt_image_source": "https://commons.wikimedia.org/wiki/File:Krishna_Pal.jpg — engraving from The First Hindoo Convert: A Memoir of Krishna Pal (Philadelphia: American Baptist Publication Society, 1852), public domain",
+      "caption": "AI-generated image — no copyright claimed",
+      "redistribution_safe": true,
+      "redistribution_note": "Published in 1852 — clear public-domain claim, no caveat."
+    },
+    "memorials": [],
+    "review": {
+      "human_reviewed": false,
+      "reviewed_by": "",
+      "reviewed_date": ""
+    }
   }
 ]
